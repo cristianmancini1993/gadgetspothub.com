@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,7 +24,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Nordvel — Smartwatch resistente a los golpes | 49,00€</title>
-<meta name="description" content="Nordvel: smartwatch resistente a los golpes con IA, llamadas, GPS y hasta 45 días de autonomía. Pago contra reembolso. Hoy 49,00€.">
+<meta name="description" content="Nordvel: smartwatch con llamadas, GPS y seguimiento de actividad y bienestar. No es un dispositivo médico. Pago contra reembolso. 49,00€.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#cf2e2e">
 <link rel="canonical" href="https://gadgetspothub.com/smartwatch-es/">
@@ -46,10 +58,8 @@ window.SITE_CONFIG = {
       </div>
 
       <h1>
-        Smartwatch de nueva generación, resistente a los golpes.
-        <span class="trim-green-highlight">
-          IA que analiza tu día. Hasta 45 días de autonomía.
-        </span>
+        Smartwatch con llamadas y notificaciones.
+        <span class="trim-green-highlight">Actividad y bienestar en la muñeca. No es un dispositivo médico.</span>
       </h1>
 
       <p class="trim-subtitle">
@@ -88,8 +98,8 @@ window.SITE_CONFIG = {
         <li>
           <span>❤️</span>
           <div>
-            <strong>IA que lee tu cuerpo las 24 horas.</strong>
-            Frecuencia cardíaca, sueño, pasos y entrenamientos en una sola pantalla. Consejos personalizados, no números sueltos.
+            <strong>Seguimiento de actividad y bienestar.</strong>
+            Pasos, entrenamientos y sueño en una sola pantalla. No es un dispositivo médico.
           </div>
         </li>
 
@@ -104,8 +114,8 @@ window.SITE_CONFIG = {
         <li>
           <span>🔋</span>
           <div>
-            <strong>Hasta 45 días de autonomía y GPS que calcula las rutas.</strong>
-            Batería de 1000 mAh. Menos cargas. Rutas, distancia y desplazamientos desde la muñeca.
+            <strong>GPS para registrar las rutas.</strong>
+            Rutas, distancia y desplazamientos desde la muñeca.
           </div>
         </li>
 
@@ -123,7 +133,7 @@ window.SITE_CONFIG = {
 
       <div class="trim-trust">
         <span>💵 Pagas al recibir</span>
-        <span>↩️ 30 días de prueba</span>
+        <span>↩️ Devolución 30 días</span>
         <span>🚚 Envío gratis</span>
       </div>
     </div>
@@ -158,14 +168,14 @@ window.SITE_CONFIG = {
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
         <strong>Compra protegida</strong><br>
-        Tus datos personales están protegidos al 100%
+        Tus datos se tratan según la Política de privacidad
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Garantía 2 años</strong><br>
-        Puedes devolverlo sin preocupaciones en 30 días
+        Devolución en 30 días: gastos de devolución a cargo del cliente, salvo producto defectuoso
       </div>
     </div>
   </div>
@@ -242,45 +252,36 @@ window.SITE_CONFIG = {
 <section class="t77bx-sec">
   <div class="t77bx-wrap">
 
-    <div class="t77bx-media">
-      <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/orvexis/meccanismo.webp?v=2" alt="Nordvel analiza frecuencia cardíaca, sueño, pasos y entrenamientos">
-        <span class="t77bx-chip">⚙️ Sistema de IA</span>
-      </div>
-    </div>
+    <div class="t77bx-media">⚙️ Actividad y bienestar</div>
 
     <div class="t77bx-body">
-      <div class="t77bx-eyebrow"><span></span>Tu salud bajo control las 24 horas</div>
+      <div class="t77bx-eyebrow">Actividad y bienestar en la muñeca</div>
 
-      <h2>Basta de suposiciones: consulta los datos reales de tu cuerpo</h2>
+      <h2>Consulta los datos de tu actividad</h2>
 
-      <p class="t77bx-lead">
-        Un reloj tradicional solo enseña números. Frecuencia, pasos, sueño… y tú tienes que adivinar qué hacer con ellos. Nordvel los junta en una sola pantalla y la IA los convierte en consejos pensados para tu organismo.
-      </p>
+      <p class="t77bx-lead">Nordvel reúne pasos, entrenamientos y sueño en una sola pantalla. No es un dispositivo médico.</p>
 
       <div class="t77bx-cards">
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">✅</div>
           <div class="t77bx-txt">
-            <strong>Sensores + IA, no una app llena de gráficos.</strong>
-            Entiendes enseguida cuándo moverte más, cuándo bajar el ritmo y cuándo priorizar el descanso.
+            <strong>Actividad, sueño y entrenamientos.</strong>
+            
           </div>
         </div>
 
         <div class="t77bx-card">
           <div class="t77bx-ic">🔧</div>
           <div class="t77bx-txt">
-            <strong>Frecuencia cardíaca, calidad del sueño y actividad diaria.</strong>
+            <strong>Sueño y actividad diaria.</strong>
             Todo en la muñeca. Sin adivinar. Sin abrir tres aplicaciones distintas.
           </div>
         </div>
       </div>
 
-      <p class="t77bx-note">
-        Es el mismo razonamiento que separa un gadget que enseña datos de uno que te dice qué hacer con ellos: menos suposiciones, más control, menos fricción.
-      </p>
+      
 
-      <div class="t77bx-final">Aquí no es publicidad. <b>Es el sistema el que lee tu día.</b></div>
+      
     </div>
 
   </div>
@@ -291,7 +292,7 @@ window.SITE_CONFIG = {
     <div class="t77bn-head">
       <div class="t77bn-label">✅ Las ventajas concretas</div>
       <h2>Este es el smartwatch que aguanta tu día de verdad</h2>
-      <p>Más protección, el teléfono en el bolsillo, menos cargas. Y la salud, las llamadas y las rutas en la misma muñeca.</p>
+      <p>Llamadas, notificaciones y rutas en la misma muñeca.</p>
     </div>
 
     <div class="t77bn-rows">
@@ -324,13 +325,13 @@ window.SITE_CONFIG = {
 
       <div class="t77bn-row">
         <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/orvexis/benefit3.webp?v=2" alt="Nordvel: GPS y hasta 45 días de autonomía">
+          <img decoding="async" loading="lazy" src="/assets/img/products/orvexis/benefit3.webp?v=2" alt="Nordvel: GPS">
         </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔋</div>
-          <h3>Hasta 45 días de autonomía y GPS que calcula las rutas</h3>
-          <p>Una batería de 1000 mAh te da días y días de uso sin enchufarlo cada noche. El GPS integrado detecta tu posición, registra la ruta y guarda la distancia recorrida.</p>
-          <div class="t77bn-hl">1000 mAh · GPS · cálculo de rutas.</div>
+          <h3>Batería recargable y GPS que calcula las rutas</h3>
+          <p>El GPS integrado detecta tu posición, registra la ruta y guarda la distancia recorrida.</p>
+          <div class="t77bn-hl">GPS · rutas.</div>
           <p>Organiza caminatas, carreras, bicicleta y desplazamientos directamente desde la muñeca.</p>
         </div>
       </div>
@@ -344,7 +345,7 @@ window.SITE_CONFIG = {
     <div class="t77bn-trust">
       <span>💵 Pagas cuando llega</span>
       <span>🚚 Entrega en 24/48h</span>
-      <span>↩️ Pruébalo 30 días</span>
+      <span>↩️ Devolución 30 días</span>
     </div>
 
   </div>
@@ -386,9 +387,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           📊 Solo muestra datos básicos
         </div>
-        <div class="kit-benefit">
-          La IA analiza y te da consejos
-        </div>
+        <div class="kit-benefit">Actividad y entrenamientos en la muñeca</div>
       </div>
 
       <div class="kit-row">
@@ -413,9 +412,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🔌 Recargas cada noche
         </div>
-        <div class="kit-benefit">
-          Hasta 45 días de autonomía
-        </div>
+        <div class="kit-benefit">Batería recargable</div>
       </div>
 
       <div class="kit-row">
@@ -465,9 +462,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           ⌚ Smartwatch Nordvel
         </div>
-        <div class="kit-benefit">
-          El reloj: IA, llamadas, GPS y salud
-        </div>
+        <div class="kit-benefit">El reloj: llamadas, GPS y actividad</div>
       </div>
 
       <div class="kit-row">
@@ -483,9 +478,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🔌 Cable de carga
         </div>
-        <div class="kit-benefit">
-          Lo enchufas de vez en cuando — hasta 45 días
-        </div>
+        <div class="kit-benefit">Para la recarga</div>
       </div>
 
       <div class="kit-row">
@@ -584,9 +577,7 @@ window.SITE_CONFIG = {
           <span>¿Y si luego no me convence?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Tienes 30 días para pedir la devolución, según las condiciones de reembolso. No arriesgas nada.
-        </div>
+        <div class="faq-answer">30 días para la devolución; los gastos de devolución corren a cargo del cliente, salvo producto defectuoso.</div>
       </details>
 
     </div>
@@ -598,9 +589,7 @@ window.SITE_CONFIG = {
       <div>
         🚚 Entrega en 24/48h
       </div>
-      <div>
-        ↩️ Pruébalo 30 días
-      </div>
+      <div>↩️ Devolución 30 días</div>
     </div>
 
   </div>

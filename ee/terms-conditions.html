@@ -2,6 +2,18 @@
 
 <html lang="et">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -44,18 +56,16 @@
 <h2>4. Makse - sularahas kättetoimetamise ajal</h2>
 <p>Tasumine toimub sularahas toote kohaletoimetamisel (COD). Ostja tasub paki kättesaamisel otse kullerile kogu tellimuse summa. Ettemaksu ei nõuta.</p>
 <h2>5. Kohaletoimetamine</h2>
-<p>Kohaletoimetamine toimub 24-48 töötunni jooksul peale tellimuse telefoni teel kinnitamist. Kohaletoimetamine on kõikidesse Euroopa riikidesse tasuta. Müüja ei vastuta kullerist või vääramatu jõust tingitud viivituste eest.</p>
+<p>Kohaletoimetamine toimub 24-48 töötunni jooksul peale tellimuse telefoni teel kinnitamist. Tarnime 18 teenindatavasse Euroopa riiki; kohaletoimetamine on tasuta. Müüja ei vastuta kullerist või vääramatu jõust tingitud viivituste eest.</p>
 <h2>6. Taganemisõigus</h2>
-<p>Vastavalt EL tarbijaõiguste direktiivile (2011/83/EL) ja Itaalia seadusandlikule dekreedile 206/2005 on Tarbijal õigus lepingust taganeda põhjust avaldamata 14 päeva jooksul alates toote kättesaamisest. Netmart LLC pikendab seda perioodi vabatahtlikult 30 päevani. Taganemisõiguse kasutamiseks kirjutage info@gadgetspothub.com .</p>
+<p>Vastavalt EL tarbijaõiguste direktiivile (2011/83/EL) on Tarbijal õigus lepingust taganeda 14 päeva jooksul alates toote kättesaamisest. Netmart LLC pikendab seda perioodi vabatahtlikult 30 päevani. 30-päevane tagastusõigus; tagastamise saatmiskulud tasub klient, välja arvatud juhul, kui toode on defektne. Taganemisõiguse kasutamiseks kirjutage info@gadgetspothub.com .</p>
 <h2>7. Juriidiline vastavusgarantii</h2>
-<p>Toodetele kehtib Itaalia tarbijaseadustiku artiklites 128 ja järgmistes sätestatud 24-kuuline seaduslik vastavusgarantii. Garantii hõlmab üleandmise ajal esinenud vastavusdefekte.</p>
+<p>Toodetele kehtib direktiivi (EL) 2019/771 kohane 2-aastane seaduslik vastavusgarantii. Garantii hõlmab üleandmise ajal esinenud vastavusdefekte.</p>
 <h2>8. Vastutuse piiramine</h2>
-<p>Netmart LLC ei vastuta kahjude eest, mis tulenevad toodete ebaõigest kasutamisest, Ostja tehtud muudatustest või kasutusjuhiste mittejärgimisest. Müüja vastutus on igal juhul piiratud tellimuse summaga.</p>
+<p>Netmart LLC ei vastuta kahjude eest, mis tulenevad toodete ebaõigest kasutamisest, Ostja tehtud muudatustest või kasutusjuhiste mittejärgimisest.</p>
 <h2>9. Kohaldatav õigus ja jurisdiktsioon</h2>
 <p>Käesolevatele tingimustele kohaldatakse Delaware'i osariigi (Ameerika Ühendriigid) õigust; selles osariigis on Müüja registrijärgne asukoht. Kui Ostja on tarbija, kelle elukoht on Euroopa Liidus, ei saa kohaldatava õiguse valik võtta temalt kaitset, mille tagavad tema elukohariigi imperatiivsed sätted, kui need on tema jaoks soodsamad; need sätted jäävad kohaldatavaks. Tarbija võib pöörduda ka oma elukohajärgsesse kohtusse.</p>
-<h2>10. Veebipõhine vaidluste lahendamine (ODR)</h2>
-<p>Kooskõlas määrusega (EL) 524/2013 teavitame teid, et pääsete juurde Euroopa veebipõhise vaidluste lahendamise (ODR) platvormile aadressil: ec.europa.eu/consumers/odr.</p>
-<h2>11. Kontakt</h2>
+<h2>10. Kontakt</h2>
 <p>Küsimuste korral: info@gadgetspothub.com</p>
 </div>
 </main>
@@ -77,7 +87,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Kõik õigused kaitstud. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="et" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Mõned sellel lehel olevad pildid on loodud või muudetud tehisintellekti abil ja neid kasutatakse üksnes illustratiivsel eesmärgil. Need ei pruugi täpselt kajastada toote tegelikku välimust, suurust, värve, omadusi ega jõudlust.</p></footer>
 </body>
 </html>

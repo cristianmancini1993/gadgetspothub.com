@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,7 +24,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Nordvel — Smartwatch resistente agli urti | 49,00€</title>
-<meta name="description" content="Nordvel: smartwatch resistente agli urti con IA, chiamate, GPS e fino a 45 giorni di autonomia. Pagamento alla consegna. Oggi 49,00€.">
+<meta name="description" content="Nordvel: smartwatch con chiamate, GPS e monitoraggio di attività e benessere. Non è un dispositivo medico. Pagamento alla consegna. 49,00€.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#cf2e2e">
 <link rel="canonical" href="https://gadgetspothub.com/smartwatch/">
@@ -46,10 +58,8 @@ window.SITE_CONFIG = {
       </div>
 
       <h1>
-        Smartwatch di nuova generazione, resistente agli urti.
-        <span class="trim-green-highlight">
-          IA che analizza la tua giornata. Fino a 45 giorni di autonomia.
-        </span>
+        Smartwatch con chiamate e notifiche.
+        <span class="trim-green-highlight">Attività e benessere al polso. Non è un dispositivo medico.</span>
       </h1>
 
       <p class="trim-subtitle">
@@ -88,8 +98,8 @@ window.SITE_CONFIG = {
         <li>
           <span>❤️</span>
           <div>
-            <strong>IA che legge il tuo corpo 24 ore su 24.</strong>
-            Frequenza cardiaca, sonno, passi e allenamenti in un’unica schermata. Consigli personalizzati, non numeri sparsi.
+            <strong>Monitoraggio di attività e benessere.</strong>
+            Passi, allenamenti e sonno in un’unica schermata. Non è un dispositivo medico.
           </div>
         </li>
 
@@ -104,8 +114,8 @@ window.SITE_CONFIG = {
         <li>
           <span>🔋</span>
           <div>
-            <strong>Fino a 45 giorni di autonomia e GPS che calcola i percorsi.</strong>
-            Batteria da 1000 mAh. Meno ricariche. Percorsi, distanza e spostamenti dal polso.
+            <strong>GPS per registrare i percorsi.</strong>
+            Percorsi, distanza e spostamenti dal polso.
           </div>
         </li>
 
@@ -123,7 +133,7 @@ window.SITE_CONFIG = {
 
       <div class="trim-trust">
         <span>💵 Paghi alla consegna</span>
-        <span>↩️ 30 giorni di prova</span>
+        <span>↩️ Reso 30 giorni</span>
         <span>🚚 Spedizione gratuita</span>
       </div>
     </div>
@@ -158,14 +168,14 @@ window.SITE_CONFIG = {
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
         <strong>Acquisto protetto</strong><br>
-        I tuoi dati personali sono protetti al 100%
+        I tuoi dati sono trattati secondo la Privacy Policy
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Garanzia 2 anni</strong><br>
-        Puoi restituirlo senza pensieri entro 30 giorni
+        Reso entro 30 giorni: spese di reso a carico del cliente, salvo prodotto difettoso
       </div>
     </div>
   </div>
@@ -244,13 +254,13 @@ window.SITE_CONFIG = {
 
     <div class="t77bx-media">
       <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/orvexis/meccanismo.webp?v=2" alt="Nordvel analizza frequenza cardiaca, sonno, passi e allenamenti">
+        <img decoding="async" loading="lazy" src="/assets/img/products/orvexis/meccanismo.webp?v=2" alt="Nordvel: attività e benessere">
         <span class="t77bx-chip">⚙️ Sistema di IA</span>
       </div>
     </div>
 
     <div class="t77bx-body">
-      <div class="t77bx-eyebrow"><span></span>La salute sotto controllo 24 ore su 24</div>
+      <div class="t77bx-eyebrow">Attività e benessere al polso</div>
 
       <h2>Basta supposizioni: guarda i dati veri del tuo corpo</h2>
 
@@ -262,15 +272,15 @@ window.SITE_CONFIG = {
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">✅</div>
           <div class="t77bx-txt">
-            <strong>Sensori + IA, non un’app piena di grafici.</strong>
-            Capisci subito quando muoverti di più, quando rallentare e quando dare priorità al riposo.
+            <strong>Attività, sonno e allenamenti.</strong>
+            
           </div>
         </div>
 
         <div class="t77bx-card">
           <div class="t77bx-ic">🔧</div>
           <div class="t77bx-txt">
-            <strong>Frequenza cardiaca, qualità del sonno e attività quotidiana.</strong>
+            <strong>Sonno e attività quotidiana.</strong>
             Tutto al polso. Senza indovinare. Senza aprire tre app diverse.
           </div>
         </div>
@@ -280,7 +290,7 @@ window.SITE_CONFIG = {
         È lo stesso ragionamento che separa un gadget che mostra dati da uno che ti dice cosa farci: meno supposizioni, più controllo, meno frizione.
       </p>
 
-      <div class="t77bx-final">Qui non è pubblicità. <b>È il sistema che legge la tua giornata.</b></div>
+      
     </div>
 
   </div>
@@ -291,7 +301,7 @@ window.SITE_CONFIG = {
     <div class="t77bn-head">
       <div class="t77bn-label">✅ I vantaggi concreti</div>
       <h2>Questo è lo smartwatch che regge la tua giornata vera</h2>
-      <p>Più protezione, il telefono in tasca, meno ricariche. E salute, chiamate e percorsi sullo stesso polso.</p>
+      <p>Chiamate, notifiche e percorsi sullo stesso polso.</p>
     </div>
 
     <div class="t77bn-rows">
@@ -324,13 +334,13 @@ window.SITE_CONFIG = {
 
       <div class="t77bn-row">
         <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/orvexis/benefit3.webp?v=2" alt="Nordvel: GPS e fino a 45 giorni di autonomia">
+          <img decoding="async" loading="lazy" src="/assets/img/products/orvexis/benefit3.webp?v=2" alt="Nordvel: GPS">
         </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔋</div>
-          <h3>Fino a 45 giorni di autonomia e GPS che calcola i percorsi</h3>
-          <p>Una batteria da 1000 mAh ti dà giorni e giorni di uso senza metterlo in carica ogni sera. Il GPS integrato rileva la posizione, registra il percorso e salva la distanza percorsa.</p>
-          <div class="t77bn-hl">1000 mAh · GPS · calcolo dei percorsi.</div>
+          <h3>Batteria ricaricabile e GPS che calcola i percorsi</h3>
+          <p>Il GPS integrato rileva la posizione, registra il percorso e salva la distanza percorsa.</p>
+          <div class="t77bn-hl">GPS · percorsi.</div>
           <p>Organizza camminate, corse, bici e spostamenti direttamente dal polso.</p>
         </div>
       </div>
@@ -344,7 +354,7 @@ window.SITE_CONFIG = {
     <div class="t77bn-trust">
       <span>💵 Paghi quando arriva</span>
       <span>🚚 Consegna in 24/48h</span>
-      <span>↩️ Provalo 30 giorni</span>
+      <span>↩️ Reso 30 giorni</span>
     </div>
 
   </div>
@@ -413,9 +423,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🔌 Ricarica ogni sera
         </div>
-        <div class="kit-benefit">
-          Fino a 45 giorni di autonomia
-        </div>
+        <div class="kit-benefit">Batteria ricaricabile</div>
       </div>
 
       <div class="kit-row">
@@ -465,9 +473,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           ⌚ Smartwatch Nordvel
         </div>
-        <div class="kit-benefit">
-          L’orologio: IA, chiamate, GPS e salute
-        </div>
+        <div class="kit-benefit">L’orologio: chiamate, GPS e attività</div>
       </div>
 
       <div class="kit-row">
@@ -584,9 +590,7 @@ window.SITE_CONFIG = {
           <span>E se poi non mi convince?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Hai 30 giorni per chiedere il reso, secondo le condizioni di rimborso. Non rischi niente.
-        </div>
+        <div class="faq-answer">30 giorni per il reso; le spese di reso sono a carico del cliente, salvo prodotto difettoso.</div>
       </details>
 
     </div>
@@ -598,9 +602,7 @@ window.SITE_CONFIG = {
       <div>
         🚚 Consegna in 24/48h
       </div>
-      <div>
-        ↩️ Provalo 30 giorni
-      </div>
+      <div>↩️ Reso 30 giorni</div>
     </div>
 
   </div>

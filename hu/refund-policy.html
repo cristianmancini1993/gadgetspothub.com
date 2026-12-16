@@ -2,6 +2,18 @@
 
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Visszatérítési szabályzat | gadgetspothub.com</title>
-<meta content="30 napos elégedettségi garancia. Hogyan küldhet vissza egy terméket és kaphat teljes visszatérítést." name="description"/>
+<meta content="30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás. Hogyan küldhet vissza egy terméket és kaphat teljes visszatérítést." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -34,26 +46,19 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Visszatérítési és visszaküldési szabályzat</h1>
 <p class="policy-page__updated">Utolsó frissítés: 2026</p>
-<p>Az Ön elégedettsége számunkra a legfontosabb. 30 nap áll rendelkezésére a termék visszaküldésére, ha nem elégedett, a kifizetett összeg teljes visszatérítésével.</p>
+<p>30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</p>
 <h2>1. Elállási jog</h2>
-<p>Az EU Fogyasztói Jogok Irányelve (2011/83/EU) és a 206/2005 olasz törvényerejű rendelet értelmében a Fogyasztónak a kézhezvételtől számított 14 napja van elállni a szerződéstől. A Netmart LLC önként meghosszabbítja ezt az időszakot 30 napra.</p>
+<p>Az EU fogyasztói jogokról szóló 2011/83/EU irányelve értelmében a Fogyasztónak a kézhezvételtől számított 14 napja van elállni a szerződéstől. A Netmart LLC ezt az időszakot önként 30 napra hosszabbítja meg.</p>
 <h2>2. Hogyan lehet visszatérítést kérni</h2>
-<p>A visszaküldési folyamat elindításához vegye fel velünk a kapcsolatot a kézbesítéstől számított 30 napon belül az info@gadgetspothub.com címre írva. Kérjük, adja meg:</p>
+<p>A visszaküldési folyamat elindításához írjon a kézbesítéstől számított 30 napon belül az info@gadgetspothub.com címre. Kérjük, adja meg:</p>
 <ul>
 <li>Rendelési szám (a visszaigazolásban találja)</li>
 <li>Visszaküldendő termék</li>
-<li>A visszaküldés oka (nem kötelező, de hasznos a szolgáltatásunk fejlesztéséhez)</li>
-<li>IBAN a visszatérítéshez</li>
+<li>A visszaküldés oka (nem kötelező)</li>
 </ul>
-<p>24 órán belül elküldjük Önnek a részletes visszaküldési útmutatót.</p>
+<p>Ezután elküldjük a részletes visszaküldési útmutatót. Az IBAN-számlaszámot csak a visszatérítés időpontjában kérjük.</p>
 <h2>3. A termék állapota</h2>
-<p>A terméket vissza kell küldeni:</p>
-<ul>
-<li>eredeti csomagolásában</li>
-<li>minden tartozékkal (akkumulátor, töltő, kézikönyv, stb.)</li>
-<li>sértetlen állapotban</li>
-</ul>
-<p>Normál ellenőrzési jeleket elfogadunk: az elállási jog lehetővé teszi, hogy a terméket úgy „megvizsgálja”, mint egy fizikai üzletben.</p>
+<p>A terméket ugyanúgy megvizsgálhatja, mint egy üzletben. Csak az ezen túlmenő használatból eredő értékcsökkenésért felel. Kérjük, a kapott tartozékokat (akkumulátor, töltő, kézikönyv stb.) is küldje vissza.</p>
 <h2>4. Visszaküldés szállítási költségei</h2>
 <p>A visszaküldés szállítási költsége a vevőt terheli, kivéve az alábbi eseteket, amikor a Netmart LLC a visszaküldés költségeit is fedezi:</p>
 <ul>
@@ -69,7 +74,7 @@
 <li>Ingyenes csere azonos működő termékre</li>
 <li>A befizetett összeg teljes visszatérítése</li>
 </ul>
-<p>A törvényes megfelelőségi garancia a termékekre a kiszállítástól számított 24 hónapig terjed ki, az Olasz Fogyasztói Kódex 128-135. cikkei szerint.</p>
+<p>A törvényes megfelelőségi garancia a kiszállítástól számított 2 évig terjed, az (EU) 2019/771 irányelv szerint.</p>
 <h2>7. A visszaküldésre nem jogosult elemek</h2>
 <p>A törvény szerint bizonyos termékekre nem vonatkozik az elállási jog (pl. személyre szabott árucikkek, felnyitás után higiéniai okokból lepecsételve, szoftver/digitális tartalom felbontva). Ezek az esetek a legtöbb termékünkre nem vonatkoznak, de adott esetben kifejezetten megjelöljük őket a termékoldalon.</p>
 <h2>8. Egyszerűsített eljárás</h2>
@@ -102,7 +107,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Minden jog fenntartva. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hu" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Az ezen az oldalon található egyes képek mesterséges intelligencia segítségével készültek vagy módosultak, és kizárólag szemléltető célt szolgálnak. Előfordulhat, hogy nem tükrözik hűen a termék tényleges megjelenését, méretét, színeit, tulajdonságait vagy teljesítményét.</p></footer>
 </body>
 </html>

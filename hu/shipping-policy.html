@@ -2,6 +2,18 @@
 
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -34,39 +46,30 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Szállítási szabályzat</h1>
 <p class="policy-page__updated">Utolsó frissítés: 2026</p>
-<p>A <a href="/">gadgetspothub.com</a> oldalon a szállítás mindig ingyenes és gyors. Itt található minden részlet a szállítási szabályzatunkról.</p>
+<p>A <a href="/">gadgetspothub.com</a> oldalon a szállítás ingyenes. Itt található minden részlet a szállítási szabályzatunkról.</p>
 <h2>1. Szállítási idők</h2>
-<p>A kiszállítás a megrendelés telefonos visszaigazolását követően 24-48 munkaórán belül történik. Kisebb szigetekre és távoli területekre a szállítás akár 3-5 munkanapot is igénybe vehet.</p>
+<p>A kiszállítás általában a megrendelés telefonos visszaigazolását követő 24–48 munkaórán belül történik; a célországtól függően hosszabb is lehet. Kisebb szigetekre és távoli területekre a szállítás akár 3-5 munkanapot is igénybe vehet.</p>
 <h2>2. Szállítási költségek</h2>
-<p>A szállítás teljesen ingyenes minden megrendelés esetén, bárhová 18 kiszolgált európai országban, minimális rendelési érték nélkül.</p>
-<h2>3. Partner futárok</h2>
-<p>A legmegbízhatóbb európai futárokkal dolgozunk:</p>
-<ul>
-<li>BRT (Bartolini)</li>
-<li>GLS</li>
-<li>DHL</li>
-<li>DPD</li>
-<li>Royal Mail (Egyesült Királyság)</li>
-<li>InPost</li>
-</ul>
-<p>A futár kiválasztása a kézbesítési zóna alapján történik, és a vevővel közöljük.</p>
+<p>A szállítás teljesen ingyenes minden megrendelés esetén, mind a 18 kiszolgált európai országban, minimális rendelési érték nélkül.</p>
+<h2>3. Futárszolgálat</h2>
+<p>A csomagot a célország szerint kijelölt futárszolgálat kézbesíti; a futárszolgálat nevét és a nyomkövetési adatot közöljük a vevővel.</p>
 <h2>4. Megrendelés nyomon követése</h2>
 <p>A csomag feladása után SMS-t vagy e-mailt kap a nyomkövetési számmal, így valós időben követheti a küldeményt a futár honlapján.</p>
 <h2>5. Utánvét</h2>
 <p>A fizetés készpénzben történik, közvetlenül a futárnak a kiszállításkor. Nem szükséges előleg fizetés vagy hitelkártya.</p>
 <h2>6. Mi a teendő, ha nem érkezik meg a csomag?</h2>
-<p>Amennyiben a telefonos visszaigazolástól számított 5 munkanapon belül nem érkezik meg csomagja, azonnal vegye fel velünk a kapcsolatot az info@gadgetspothub.com e-mail címen a rendelési szám megadásával. 24 órán belül vizsgálatot indítunk a futárral.</p>
+<p>Amennyiben a telefonos visszaigazolástól számított 5 munkanapon belül nem érkezik meg csomagja, azonnal vegye fel velünk a kapcsolatot az info@gadgetspothub.com e-mail címen a rendelési szám megadásával. Ekkor vizsgálatot indítunk a futárral.</p>
 <h2>7. Sérült csomag</h2>
 <p>Kiszállításkor kérjük ellenőrizze a csomag sértetlenségét. Ha látható sérülést észlel:</p>
 <ul>
 <li>visszautasíthatja a szállítást, és nem fizet semmit;</li>
 <li>vagy a szállítólevélen szereplő ellenőrzés fenntartásával átveheti.</li>
 </ul>
-<p>Kérjük, 24 órán belül jelezze az info@gadgetspothub.com e-mail címen a sérült csomagról készült fényképekkel.</p>
+<p>Kérjük, mielőbb jelezze az info@gadgetspothub.com e-mail címen a sérült csomagról készült fényképekkel.</p>
 <h2>8. Elérhetetlen címek</h2>
 <p>Ha a futár hibás cím vagy a címzett távolléte miatt nem tudja befejezni a kézbesítést, felvesszük Önnel a kapcsolatot az időpont egyeztetése érdekében. Ha 7 napon belül nem történik meg az átvétel, a csomag visszakerül a feladóhoz és a rendelés törlésre kerül.</p>
-<h2>9. Nemzetközi szállítás</h2>
-<p>18 európai országba szállítunk: Olaszország, Spanyolország, Franciaország, Németország, Portugália, Görögország, Bulgária, Románia, Csehország, Lengyelország, Észtország, Lettország, Litvánia, Horvátország, Magyarország, Szlovénia, Szlovákia és az Egyesült Királyság. Az időpontok és a feltételek célországonként kissé eltérhetnek.</p>
+<h2>9. Kiszolgált országok</h2>
+<p>18 európai országba szállítunk. Az időpontok és a feltételek célországonként kissé eltérhetnek. (Olaszország, Spanyolország, Franciaország, Németország, Portugália, Görögország, Bulgária, Románia, Csehország, Lengyelország, Észtország, Lettország, Litvánia, Horvátország, Magyarország, Szlovénia, Szlovákia és Egyesült Királyság)</p>
 <h2>10. Szállítási támogatás kapcsolattartója</h2>
 <p>Bármilyen szállítással kapcsolatos kérdés esetén: info@gadgetspothub.com</p>
 </div>
@@ -89,7 +92,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Minden jog fenntartva. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hu" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Az ezen az oldalon található egyes képek mesterséges intelligencia segítségével készültek vagy módosultak, és kizárólag szemléltető célt szolgálnak. Előfordulhat, hogy nem tükrözik hűen a termék tényleges megjelenését, méretét, színeit, tulajdonságait vagy teljesítményét.</p></footer>
 </body>
 </html>

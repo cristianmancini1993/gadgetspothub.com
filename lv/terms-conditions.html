@@ -2,6 +2,18 @@
 
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -44,18 +56,16 @@
 <h2>4. Apmaksa — skaidrā naudā pēc piegādes</h2>
 <p>Apmaksa notiek skaidrā naudā preces piegādes brīdī (COD). Pircējs apmaksā kurjeram pilnu pasūtījuma summu, saņemot sūtījumu. Priekšapmaksa nav nepieciešama.</p>
 <h2>5. Piegāde</h2>
-<p>Piegāde notiek 24-48 darba stundu laikā pēc pasūtījuma apstiprināšanas pa telefonu. Piegāde ir bezmaksas visās apkalpotajās Eiropas valstīs. Pārdevējs nav atbildīgs par kavēšanos, ko izraisījis kurjers vai nepārvaramas varas apstākļi.</p>
+<p>Piegāde notiek parasti 24–48 darba stundu laikā pēc pasūtījuma apstiprināšanas pa telefonu; atkarībā no galamērķa tā var ilgt ilgāk. Piegāde ir bezmaksas visās 18 apkalpotajās Eiropas valstīs. Pārdevējs nav atbildīgs par kavēšanos, ko izraisījis kurjers vai nepārvaramas varas apstākļi.</p>
 <h2>6. Atteikuma tiesības</h2>
-<p>Saskaņā ar ES Patērētāju tiesību direktīvu (2011/83/ES) un Itālijas likumdošanas dekrētu 206/2005, Patērētājam ir tiesības atteikties no līguma 14 dienu laikā pēc preces saņemšanas, nenorādot iemeslu. Netmart LLC brīvprātīgi pagarina šo periodu līdz 30 dienām. Lai izmantotu atteikuma tiesības, rakstiet uz info@gadgetspothub.com .</p>
+<p>Saskaņā ar ES Patērētāju tiesību direktīvu (2011/83/ES) Patērētājam ir tiesības atteikties no līguma 14 dienu laikā pēc preces saņemšanas, nenorādot iemeslu. Netmart LLC brīvprātīgi pagarina šo periodu līdz 30 dienām. 30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva. Lai izmantotu atteikuma tiesības, rakstiet uz info@gadgetspothub.com .</p>
 <h2>7. Juridiskā atbilstības garantija</h2>
-<p>Uz produktiem attiecas 24 mēnešu juridiskā atbilstības garantija, kas noteikta Itālijas Patērētāju kodeksa 128. un turpmākajos pantos. Garantija attiecas uz atbilstības defektiem, kas pastāvēja piegādes brīdī.</p>
+<p>Uz produktiem attiecas 24 mēnešu juridiskā atbilstības garantija, kas noteikta Direktīvā (ES) 2019/771. Garantija attiecas uz atbilstības defektiem, kas pastāvēja piegādes brīdī.</p>
 <h2>8. Atbildības ierobežojums</h2>
-<p>Netmart LLC neuzņemas atbildību par zaudējumiem, kas radušies produktu nepareizas lietošanas, Pircēja veikto modifikāciju vai lietošanas instrukciju neievērošanas dēļ. Pārdevēja atbildība jebkurā gadījumā ir ierobežota ar pasūtījuma summu.</p>
+<p>Netmart LLC neuzņemas atbildību par zaudējumiem, kas radušies produktu nepareizas lietošanas, Pircēja veikto modifikāciju vai lietošanas instrukciju neievērošanas dēļ.</p>
 <h2>9. Piemērojamie tiesību akti un jurisdikcija</h2>
 <p>Šiem noteikumiem piemēro Delavēras štata (Amerikas Savienotās Valstis) tiesību aktus, kur atrodas Pārdevēja juridiskā adrese. Ja Pircējs ir patērētājs, kura dzīvesvieta ir Eiropas Savienībā, šī tiesību izvēle nevar viņam liegt aizsardzību, ko nodrošina viņa dzīvesvietas valsts imperatīvās normas, ja tās viņam ir labvēlīgākas; šādas normas paliek piemērojamas. Patērētājs var vērsties arī savas dzīvesvietas tiesā.</p>
-<h2>10. Tiešsaistes strīdu izšķiršana (ODR)</h2>
-<p>Saskaņā ar Regulu (ES) 524/2013 informējam, ka varat piekļūt Eiropas tiešsaistes strīdu izšķiršanas (ODR) platformai: ec.europa.eu/consumers/odr.</p>
-<h2>11. Sazināties</h2>
+<h2>10. Sazināties</h2>
 <p>Jautājumiem: info@gadgetspothub.com</p>
 </div>
 </main>
@@ -77,7 +87,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visas tiesības aizsargātas. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lv" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Daži šajā lapā redzamie attēli ir izveidoti vai pārveidoti, izmantojot mākslīgo intelektu, un tiek izmantoti tikai ilustratīviem nolūkiem. Tie var precīzi neatspoguļot izstrādājuma patieso izskatu, izmēru, krāsas, īpašības vai veiktspēju.</p></footer>
 </body>
 </html>

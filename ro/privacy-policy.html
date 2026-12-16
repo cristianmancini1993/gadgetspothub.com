@@ -2,6 +2,18 @@
 
 <html lang="ro">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -39,30 +51,30 @@
 <h2>1. Operator de date</h2>
 <p>Netmart LLC — County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 <h2>2. Datele pe care le colectăm</h2>
-<p>Colectăm următoarele date personale atunci când plasați o comandă: nume complet, număr de telefon, adresa de livrare. De asemenea, colectăm automat date tehnice (adresă IP, tip de browser, pagini vizitate) în scopuri de securitate și analiză.</p>
+<p>Colectăm următoarele date personale atunci când plasați o comandă: nume complet, număr de telefon, adresa de livrare. De asemenea, colectăm automat date tehnice (adresă IP, tip de browser, pagini vizitate) în scopuri de securitate, precum și parametrii clicului pe reclamă (de exemplu gclid, subid, utm), folosiți pentru atribuirea comenzilor.</p>
 <h2>3. Scopul prelucrarii</h2>
 <p>Datele dumneavoastră sunt prelucrate exclusiv pentru:</p>
 <ul>
 <li>procesați comanda și aranjați livrarea</li>
 <li>va contacta pentru a confirma comanda</li>
 <li>gestionează retururile sau solicitările de servicii pentru clienți</li>
-<li>îndeplini obligațiile fiscale și contabile conform legislației italiene și ale UE</li>
+<li>îndeplini obligațiile fiscale și contabile aplicabile</li>
 </ul>
 <h2>4. Temeiul juridic</h2>
-<p>Prelucrarea se bazează pe executarea unui contract de vânzare (Art. 6.1.b GDPR) și pe respectarea obligațiilor legale (Art. 6.1.c GDPR).</p>
+<p>Prelucrarea se bazează pe executarea unui contract de vânzare (Art. 6.1.b GDPR), pe respectarea obligațiilor legale (Art. 6.1.c GDPR) și, pentru cookie-urile publicitare, pe consimțământul dumneavoastră (Art. 6.1.a GDPR).</p>
 <h2>5. Păstrarea datelor</h2>
-<p>Datele legate de comenzi sunt păstrate timp de 10 ani, în conformitate cu obligațiile fiscale italiene. Datele tehnice de navigare sunt păstrate maxim 12 luni.</p>
+<p>Datele legate de comenzi sunt păstrate pe perioada cerută de legislația fiscală și contabilă aplicabilă companiei și comenzii. Datele tehnice de navigare sunt păstrate maxim 12 luni.</p>
 <h2>6. Destinatarii datelor</h2>
 <p>Datele dvs. pot fi partajate cu:</p>
 <ul>
-<li>curieri parteneri pentru expediere (de exemplu, BRT, GLS, DHL, DPD, Royal Mail)</li>
-<li>autorităților fiscale și administrative atunci când este cerut de lege</li>
+<li>curierul desemnat în funcție de țara de destinație, pentru livrare</li>
+<li>autoritățile fiscale și administrative atunci când este cerut de lege</li>
 <li>Furnizorii IT care gestionează infrastructura site-ului (în conformitate cu un anumit Acord de prelucrare a datelor în conformitate cu art. 28 GDPR)</li>
 </ul>
 <h2>7. Drepturile tale (GDPR)</h2>
-<p>În orice moment vă puteți exercita drepturile de acces, rectificare, ștergere, restricționare a prelucrării, portabilitatea datelor și opoziție scriind la info@gadgetspothub.com . De asemenea, aveți dreptul de a depune o plângere la Autoritatea Italiană pentru Protecția Datelor ( www.garanteprivacy.it ) sau la autoritatea națională de supraveghere.</p>
+<p>În orice moment vă puteți exercita drepturile de acces, rectificare, ștergere, restricționare a prelucrării, portabilitatea datelor și opoziție scriind la info@gadgetspothub.com . De asemenea, aveți dreptul de a depune o plângere la autoritatea pentru protecția datelor din țara UE în care locuiți.</p>
 <h2>8. Transferuri în afara UE</h2>
-<p>Datele dumneavoastră sunt stocate pe servere situate în Uniunea Europeană. Orice transferuri în afara UE au loc numai către țări cu o decizie de adecvare sau în conformitate cu Clauze Contractuale Standard.</p>
+<p>Operatorul are sediul în Statele Unite, astfel că datele dumneavoastră pot fi prelucrate în Statele Unite și în Uniunea Europeană, cu garanții precum Clauzele Contractuale Standard.</p>
 <h2>9. Modificări ale acestei Politici de confidențialitate</h2>
 <p>Netmart LLC își rezervă dreptul de a modifica această Politică de confidențialitate în orice moment. Actualizările vor fi publicate pe această pagină cu data modificării.</p>
 <h2>10. Contact</h2>
@@ -87,7 +99,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Toate drepturile rezervate. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="ro" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Unele imagini de pe această pagină au fost generate sau modificate cu ajutorul inteligenței artificiale și sunt utilizate exclusiv în scop ilustrativ. Este posibil să nu reprezinte fidel aspectul real, dimensiunile, culorile, caracteristicile sau performanțele produsului.</p></footer>
 </body>
 </html>

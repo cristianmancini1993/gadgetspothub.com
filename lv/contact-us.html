@@ -2,6 +2,18 @@
 
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Sazinieties ar mums | gadgetspothub.com</title>
-<meta content="Sazinieties ar gadgetspothub.com (Netmart LLC): e-pasts info@gadgetspothub.com, galvenā mītne Lewes, Delaware, Amerikas Savienotās Valstis, dzimtās valodas atbalsts no pirmdienas līdz sestdienai." name="description"/>
+<meta content="Sazinieties ar gadgetspothub.com (Netmart LLC): e-pasts info@gadgetspothub.com, galvenā mītne Lewes, Delaware, Amerikas Savienotās Valstis." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -63,21 +75,13 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Sazinieties ar mums</h1>
-<p class="policy-page__updated">Nepieciešama palīdzība saistībā ar pasūtījumu, piegādi vai naudas atmaksu? Rakstiet mums — mēs parasti atbildam 1 stundas laikā darba dienās.</p>
+<p class="policy-page__updated">Nepieciešama palīdzība saistībā ar pasūtījumu, piegādi vai naudas atmaksu? Rakstiet mums uz e-pastu. </p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-pasts</h3>
 <p>Ja rodas jautājumi, rakstiet uz:</p>
 <p><a href="mailto:info@gadgetspothub.com" style="font-size:1.125rem;font-weight:700;color:var(--color-primary)">info@gadgetspothub.com</a></p>
-<p style="font-size:0.875rem">Mēs atbildam 1 stundas laikā darba dienās, 24 stundu laikā brīvdienās.</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Zvanu centra darba laiks</h3>
-<p style="margin-bottom:0.25rem">Pirmdiena–piektdiena: 09:00–19:00 CET</p>
-<p style="margin-bottom:0.25rem">Sestdien: 09:00–13:00 CET</p>
-<p>Svētdien: slēgts</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
@@ -86,10 +90,9 @@ document.addEventListener('DOMContentLoaded', function () {
 <p>County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 </div>
 <div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Bieži uzdotie jautājumi</h3>
-<p>Pirms sazināties, apskatiet FAQ — iespējams, jūs atradīsit tūlītēju atbildi:</p>
-<p><a href="/lv/hypertrimmer/landing.html#faq" style="color:var(--color-primary);text-decoration:underline">Go to FAQ →</a></p>
+<div class="contact-card__icon">🔒</div>
+<h3>Privātums</h3>
+<p>Skatiet mūsu <a href="/lv/privacy-policy.html">Privātuma politiku</a>.</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -116,7 +119,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <textarea id="c-message" name="message" required=""></textarea>
 </div>
 <button class="cta-button" type="submit">Nosūtīt ziņu</button>
-<p style="text-align:center;margin-top:1rem;font-size:0.875rem;color:var(--color-text-muted)">🔒 We handle your data according to our <a href="/lv/privacy-policy.html" style="color:var(--color-primary)">Privacy Policy</a></p>
+<p style="text-align:center;margin-top:1rem;font-size:0.875rem;color:var(--color-text-muted)">🔒 Jūsu datus apstrādājam saskaņā ar mūsu <a href="/lv/privacy-policy.html" style="color:var(--color-primary)">Privātuma politiku</a></p>
 </form>
 </div>
 </main>
@@ -138,7 +141,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visas tiesības aizsargātas. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lv" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Daži šajā lapā redzamie attēli ir izveidoti vai pārveidoti, izmantojot mākslīgo intelektu, un tiek izmantoti tikai ilustratīviem nolūkiem. Tie var precīzi neatspoguļot izstrādājuma patieso izskatu, izmēru, krāsas, īpašības vai veiktspēju.</p></footer>
 </body>
 </html>

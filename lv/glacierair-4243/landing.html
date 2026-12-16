@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -41,13 +53,13 @@ window.SITE_CONFIG = {
 </head>
 <body>
 
-<div class="topbar">🔥 ATLAIDE + BEZMAKSAS PIEGĀDE — MAKSA PĒC SAŅEMŠANAS 🔥</div>
+<div class="topbar">❄️ Bezmaksas piegāde — maksa pēc saņemšanas</div>
 
 
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Ātra piegāde 24/48 stundu laikā + apmierinātība vai naudas atmaksa</span>
+    <span class="gift-strip">🚚 Ātra piegāde 24/48 stundu laikā</span>
     <h1>Pārnēsājams gaisa dzesētājs ar <span class="hl">mitrinātu filtru</span>: atsvaidzina, mitrina un filtrē gaisu <span class="hl">bez uzstādīšanas</span></h1>
     <p class="lead"><strong>GlacierAir™</strong> atsvaidzina jūsu mājas bez urbšanas un bez sarežģītas uzstādīšanas: ventilators izlaiž istabas gaisu cauri samitrinātam filtram, un tas atgriežas vēsāks, mitrināts un tīrāks. <strong>Smart Climate AI</strong> vadība, <strong>HEPA</strong> filtri, kluss nakts režīms — un maksājat tikai piegādes brīdī.</p>
     <div class="hero-image hero-image-mobile-only">
@@ -116,19 +128,6 @@ window.SITE_CONFIG = {
   </div>
 </section>
 
-<section class="why-block wrap">
-  <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-2.webp?v=20261007" alt="GlacierAir tīrs gaiss ar HEPA filtriem" loading="lazy"></div>
-    <div>
-      <div class="num-eyebrow">02 — Tīrāks gaiss un mazāk sausuma</div>
-      <h3>HEPA filtri un Smart Climate AI patīkamam komfortam</h3>
-      <div class="tag-row"><span class="tag">HEPA filtrs</span><span class="tag">Aktīvā ogle</span><span class="tag">Climate AI</span></div>
-      <p><strong>Smart Climate AI</strong> vadība seko gaisa kvalitātei un mitrumam un automātiski pielāgo gaisa plūsmas ātrumu. <strong>HEPA</strong> filtrs un priekšfiltrs aiztur putekļus, ziedputekšņus un smakas, bet samitrinātais filtrs padara sausu istabas gaisu patīkamāku.</p>
-      <p class="italic">Mazgājami, atkārtoti lietojami filtri gadiem: bez pastāvīgām nomaiņas izmaksām.</p>
-    </div>
-  </div>
-</section>
-
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
     <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-3.webp?v=20261007" alt="GlacierAir klusais nakts režīms" loading="lazy"></div>
@@ -152,9 +151,7 @@ window.SITE_CONFIG = {
     <tr><td>Funkcijas</td><td>Katra ierīce dara vienu lietu</td><td class="win">Atsvaidzina, mitrina un filtrē vienlaikus</td></tr>
     <tr><td>Silts gaiss</td><td>Vajadzīgs vēl viens sildītājs</td><td class="win">Silta gaisa funkcija jau iekšā</td></tr>
     <tr><td>Naktī</td><td>Jāpārslēdz vairākas reizes</td><td class="win">Klusināts nakts režīms</td></tr>
-    <tr><td>Gaiss</td><td>Pamata filtri</td><td class="win">HEPA + mazgājama aktīvā ogle</td></tr>
-    <tr><td>Cena</td><td>330,00 €</td><td class="win">Tikai 99,00 €</td></tr>
-  </table>
+    <tr><td>Gaiss</td><td>Pamata filtri</td><td class="win">HEPA + mazgājama aktīvā ogle</td></tr>  </table>
 </section>
 
 
@@ -173,10 +170,11 @@ window.SITE_CONFIG = {
       <ul>
         <li><strong>1× GlacierAir</strong> pārnēsājams gaisa dzesētājs ar mitrinātu filtru un silta gaisa funkciju</li>
         <li>Pults + viedā vadība ar lietotni</li>
-        <li>3× mazgājami aktīvās ogles priekšfiltri (2 bezmaksas)</li>
-        <li>3× mazgājami HEPA filtri (2 bezmaksas)</li>
+        <li>3× mazgājami aktīvās ogles priekšfiltri</li>
+        <li>3× mazgājami HEPA filtri</li>
         <li>Ūdens tvertne 10 litri</li>
-        <li>Instrukcija latviešu valodā · 30 dienu garantija · Piegāde 24/48h ar pēcmaksu</li>
+        <li>Instrukcija latviešu valodā · Piegāde 24/48h ar pēcmaksu</li>
+        <li>30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</li>
       </ul>
       <a href="#order-form" class="cta-btn">PASŪTĪT TAGAD! →</a>
     </div>
@@ -195,8 +193,8 @@ window.SITE_CONFIG = {
     <div class="faq-a"><p>Nē. Nakts režīmā ventilators griežas lēnāk un tāpēc ir ievērojami klusāks, bet displejs aptumšojas — ērtākam miegam.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Vai varu maksāt pēc saņemšanas?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Jā. Maksājat kurjeram pēc saņemšanas, kad produkts nonāk mājās. Sagatavojiet <strong>99,00 €</strong>.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Kas notiek, ja neesmu apmierināts?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Jums ir 30 dienas apmierinātībai vai naudas atmaksa. Mūsu klientu apkalpošana palīdzēs ar atgriešanu un atbalstu.</p></div></div>
+  <div class="faq-item"><button class="faq-q" type="button"><span>Kā atgriezt preci?</span><span class="arrow">▾</span></button>
+    <div class="faq-a"><p>30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</p></div></div>
 </section>
 
 <footer class="site-footer">

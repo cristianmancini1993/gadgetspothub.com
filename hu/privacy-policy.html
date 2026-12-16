@@ -2,6 +2,18 @@
 
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -39,30 +51,30 @@
 <h2>1. Adatkezelő</h2>
 <p>Netmart LLC – County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 <h2>2. Az általunk gyűjtött adatok</h2>
-<p>Megrendeléskor a következő személyes adatokat gyűjtjük: teljes név, telefonszám, szállítási cím. Biztonsági és elemzési célból automatikusan gyűjtünk műszaki adatokat (IP-cím, böngésző típusa, meglátogatott oldalak).</p>
+<p>Megrendeléskor a következő személyes adatokat gyűjtjük: teljes név, telefonszám, szállítási cím. Biztonsági célból automatikusan gyűjtünk műszaki adatokat (IP-cím, böngésző típusa, meglátogatott oldalak). A hirdetési kattintás azonosítóit a rendelés hirdetéshez rendelésére tároljuk (lásd a Cookie szabályzatot).</p>
 <h2>3. A feldolgozás célja</h2>
 <p>Az Ön adatait kizárólag a következőknek kezeljük:</p>
 <ul>
 <li>feldolgozza megrendelését és megszervezi a szállítást</li>
 <li>lépjen kapcsolatba Önnel a megrendelés megerősítése érdekében</li>
 <li>visszaküldések vagy ügyfélszolgálati kérések kezelése</li>
-<li>teljesíti az olasz és az uniós jog szerinti adózási és számviteli kötelezettségeit</li>
+<li>a társaságra és a rendelésre alkalmazandó adózási és számviteli kötelezettségek teljesítése</li>
 </ul>
 <h2>4. Jogalap</h2>
 <p>A feldolgozás alapja az adásvételi szerződés teljesítése (GDPR 6.1.b) és a jogi kötelezettségek betartása (GDPR 6.1.c.).</p>
 <h2>5. Adatmegőrzés</h2>
-<p>A megrendeléssel kapcsolatos adatokat az olasz adózási kötelezettségeknek megfelelően 10 évig megőrizzük. A technikai böngészési adatokat legfeljebb 12 hónapig tároljuk.</p>
+<p>A megrendeléssel kapcsolatos adatokat a társaságra és a rendelésre alkalmazandó adó- és számviteli jogszabályokban előírt ideig őrizzük meg. A technikai böngészési adatokat legfeljebb 12 hónapig tároljuk.</p>
 <h2>6. Adatcímzettek</h2>
 <p>Az Ön adatai megoszthatók:</p>
 <ul>
-<li>partner futárok a szállításhoz (pl. BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>a célország szerint kijelölt futárszolgálat a szállításhoz</li>
 <li>adó- és közigazgatási hatóságok, ha azt törvény előírja</li>
 <li>A webhely infrastruktúráját kezelő informatikai szolgáltatók (a GDPR 28. cikke értelmében meghatározott adatfeldolgozási megállapodás alapján)</li>
 </ul>
 <h2>7. Az Ön jogai (GDPR)</h2>
-<p>Hozzáférési, helyesbítési, törlési, adatkezelési korlátozási, adathordozhatósági és tiltakozási jogát bármikor gyakorolhatja az info@gadgetspothub.com e-mail címen. Önnek joga van panaszt benyújtani az olasz adatvédelmi hatósághoz (www.garanteprivacy.it) vagy nemzeti felügyeleti hatóságához.</p>
-<h2>8. Transzferek az EU-n kívülre</h2>
-<p>Az Ön adatait az Európai Unióban található szervereken tároljuk. Az EU-n kívüli átutalások csak olyan országokba történnek, amelyek megfelelőségi határozattal rendelkeznek, vagy az Általános Szerződési Feltételek értelmében.</p>
+<p>Hozzáférési, helyesbítési, törlési, adatkezelési korlátozási, adathordozhatósági és tiltakozási jogát bármikor gyakorolhatja az info@gadgetspothub.com e-mail címen. Önnek joga van panaszt benyújtani a lakóhelye szerinti uniós ország adatvédelmi hatóságához.</p>
+<h2>8. Nemzetközi adattovábbítás</h2>
+<p>Az Adatkezelő az Egyesült Államokban működik, ezért az adatok az Egyesült Államokban és az Európai Unióban is feldolgozhatók, megfelelő garanciák, például általános szerződési feltételek (Standard Contractual Clauses) mellett.</p>
 <h2>9. Jelen Adatvédelmi szabályzat változásai</h2>
 <p>A Netmart LLC fenntartja a jogot, hogy ezt az Adatvédelmi szabályzatot bármikor módosítsa. A frissítések ezen az oldalon lesznek közzétéve a változás dátumával.</p>
 <h2>10. Kapcsolat</h2>
@@ -87,7 +99,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Minden jog fenntartva. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hu" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Az ezen az oldalon található egyes képek mesterséges intelligencia segítségével készültek vagy módosultak, és kizárólag szemléltető célt szolgálnak. Előfordulhat, hogy nem tükrözik hűen a termék tényleges megjelenését, méretét, színeit, tulajdonságait vagy teljesítményét.</p></footer>
 </body>
 </html>

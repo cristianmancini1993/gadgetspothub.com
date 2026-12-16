@@ -2,6 +2,18 @@
 
 <html lang="fr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -38,21 +50,21 @@
 <h2>1. Que sont les cookies</h2>
 <p>Les cookies sont de petits fichiers texte que les sites Web stockent sur votre appareil pour améliorer votre expérience de navigation, mémoriser vos préférences et recueillir des informations statistiques.</p>
 <h2>2. Cookies techniques (toujours actifs)</h2>
-<p>Nous utilisons des cookies techniques indispensables au fonctionnement du site internet (gestion du consentement, sécurité, session). Ces cookies ne nécessitent pas le consentement de l'utilisateur en vertu de la réglementation applicable.</p>
+<p>Nous utilisons le stockage technique nécessaire au fonctionnement du site et des commandes. Il ne nécessite pas de consentement.</p>
 <ul>
-<li>df_cookie_consent — stocke votre consentement aux cookies (durée : 12 mois)</li>
-<li>df_countdown_end — minuterie d'offre promotionnelle (durée : 24 heures)</li>
+<li>df_cookie_consent — enregistre votre choix en matière de cookies (dans le navigateur, jusqu'à suppression)</li>
+<li>df_cashbolt_submit — confirme l'envoi d'un formulaire de commande (durée : 2 heures). Paramètres du clic publicitaire (df_gclid, df_subid, df_utm_*) : conservés dans le navigateur pour attribuer les commandes. Les polices sont chargées depuis Google Fonts (requête vers un tiers).</li>
 </ul>
-<h2>3. Cookies d'analyse et de marketing (consentement requis)</h2>
-<p>Ce n'est qu'avec votre consentement explicite que nous utilisons des cookies tiers à des fins d'analyse, de marketing et de remarketing via :</p>
+<h2>3. Cookies publicitaires (consentement requis)</h2>
+<p>Ce n'est qu'avec votre consentement que nous utilisons des cookies Google Ads (balise AW-18358316754). Google Consent Mode v2 est appliqué, refusé par défaut ; avant le consentement, Google peut recevoir des signaux sans cookies.</p>
 <ul>
-<li>Meta (Facebook) Pixel — pour mesurer l'efficacité de nos campagnes publicitaires et créer des audiences de remarketing. Méta-politique de confidentialité : facebook.com/policy.php</li>
-<li>Google Analytics — pour une analyse anonyme du trafic. Politique de confidentialité : politiques.google.com/privacy</li>
-<li>Google Ads – pour le suivi des conversions et le remarketing</li>
+
+
+<li>Google Ads – mesure des conversions et remarketing</li>
 </ul>
-<p>Ces cookies ne sont installés qu'après consentement explicite de l'utilisateur via le bandeau cookie qui apparaît lors de votre première visite.</p>
+<p>Ces cookies ne sont installés qu'après votre acceptation dans le bandeau affiché à la première visite.</p>
 <h2>4. Comment gérer les cookies</h2>
-<p>Vous pouvez accepter ou refuser les cookies via le bandeau affiché lors de votre première visite. Vous pouvez également modifier vos préférences à tout moment via les paramètres de votre navigateur :</p>
+<p>Le bandeau propose « Tout accepter », « Tout refuser » et « Préférences ». Vous pouvez modifier votre choix à tout moment avec le bouton « Paramètres des cookies » en bas de page ou dans votre navigateur :</p>
 <ul>
 <li>Google Chrome</li>
 <li>Mozilla Firefox</li>
@@ -60,7 +72,7 @@
 <li>Microsoft Bord</li>
 </ul>
 <h2>5. Conséquences du refus</h2>
-<p>Le refus des cookies non techniques n'affecte pas la convivialité du site ni votre capacité à finaliser une commande. Seules les fonctionnalités d'analyse et de marketing seront désactivées.</p>
+<p>Le refus des cookies publicitaires n'affecte pas l'utilisation du site ni la possibilité de finaliser une commande.</p>
 <h2>6. Vos droits</h2>
 <p>Pour tous les droits concernant les données personnelles collectées via les cookies, veuillez vous référer à notre Politique de confidentialité.</p>
 <h2>7. Contacter</h2>

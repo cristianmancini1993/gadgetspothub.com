@@ -2,6 +2,18 @@
 
 <html lang="pl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -44,18 +56,17 @@
 <h2>4. Płatność — gotówką przy odbiorze</h2>
 <p>Płatność następuje gotówką przy dostawie produktu (za pobraniem). Kupujący płaci kurierowi całą kwotę zamówienia bezpośrednio przy odbiorze przesyłki. Nie jest wymagana żadna zaliczka.</p>
 <h2>5. Dostawa</h2>
-<p>Dostawa następuje w ciągu 24-48 godzin roboczych po telefonicznym potwierdzeniu zamówienia. Wysyłka jest bezpłatna we wszystkich obsługiwanych krajach europejskich. Sprzedawca nie ponosi odpowiedzialności za opóźnienia spowodowane przez kuriera lub zdarzeniami siły wyższej.</p>
+<p>Zazwyczaj dostarczamy w ciągu 24–48 godzin roboczych po telefonicznym potwierdzeniu zamówienia; w zależności od miejsca docelowego może to potrwać dłużej. Wysyłka jest bezpłatna we wszystkich 18 obsługiwanych krajach europejskich. Sprzedawca nie ponosi odpowiedzialności za opóźnienia spowodowane przez kuriera lub zdarzeniami siły wyższej.</p>
 <h2>6. Prawo do odstąpienia od umowy</h2>
-<p>Zgodnie z Dyrektywą UE o prawach konsumentów (2011/83/UE) i włoskim dekretem legislacyjnym 206/2005, Konsument ma prawo odstąpić od umowy w ciągu 14 dni od otrzymania produktu, bez podania przyczyny. Netmart LLC dobrowolnie wydłuża ten termin do 30 dni. Aby skorzystać z prawa odstąpienia od umowy, napisz na adres info@gadgetspothub.com.</p>
+<p>Zgodnie z Dyrektywą UE o prawach konsumentów (2011/83/UE) Konsument ma prawo odstąpić od umowy w ciągu 14 dni od otrzymania produktu, bez podania przyczyny. Netmart LLC dobrowolnie wydłuża ten termin do 30 dni. Aby skorzystać z prawa odstąpienia od umowy, napisz na adres info@gadgetspothub.com.</p>
+<p>Zwrot w ciągu 30 dni; koszt odesłania ponosi klient, chyba że produkt jest wadliwy.</p>
 <h2>7. Prawna gwarancja zgodności</h2>
-<p>Produkty objęte są 24-miesięczną prawną gwarancją zgodności przewidzianą w art. 128 i następnych włoskiego kodeksu konsumenckiego. Gwarancja obejmuje wady zgodności istniejące w momencie dostawy.</p>
+<p>Produkty objęte są 24-miesięczną prawną gwarancją zgodności zgodnie z dyrektywą (UE) 2019/771. Gwarancja obejmuje wady zgodności istniejące w momencie dostawy.</p>
 <h2>8. Ograniczenie odpowiedzialności</h2>
-<p>Netmart LLC nie ponosi odpowiedzialności za szkody powstałe w wyniku nieprawidłowego użytkowania produktów, modyfikacji dokonanych przez Kupującego lub niezastosowania się do instrukcji użytkowania. Odpowiedzialność Sprzedawcy jest w każdym przypadku ograniczona do kwoty zamówienia.</p>
+<p>Netmart LLC nie ponosi odpowiedzialności za szkody powstałe w wyniku nieprawidłowego użytkowania produktów, modyfikacji dokonanych przez Kupującego lub niezastosowania się do instrukcji użytkowania.</p>
 <h2>9. Prawo właściwe i jurysdykcja</h2>
 <p>Niniejsze warunki podlegają prawu stanu Delaware (Stany Zjednoczone Ameryki), w którym Sprzedawca ma swoją siedzibę. Jeżeli Kupujący jest konsumentem zamieszkałym w Unii Europejskiej, wybór ten nie może pozbawić go ochrony wynikającej z bezwzględnie obowiązujących przepisów państwa jego miejsca zamieszkania, jeżeli są one dla niego korzystniejsze; przepisy te pozostają w mocy. Konsument może również dochodzić swoich roszczeń przed sądem właściwym dla swojego miejsca zamieszkania.</p>
-<h2>10. Internetowe rozstrzyganie sporów (ODR)</h2>
-<p>Zgodnie z rozporządzeniem (UE) nr 524/2013 informujemy, że możesz uzyskać dostęp do europejskiej platformy internetowego rozstrzygania sporów (ODR) pod adresem: ec.europa.eu/consumers/odr.</p>
-<h2>11. Kontakt</h2>
+<h2>10. Kontakt</h2>
 <p>W przypadku jakichkolwiek zapytań: info@gadgetspothub.com</p>
 </div>
 </main>

@@ -2,6 +2,18 @@
 
 <html lang="es">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -40,16 +52,16 @@
 <h2>2. Gastos de envío</h2>
 <p>El envío es completamente gratuito en todos los pedidos, en cualquier lugar de nuestros 18 países europeos atendidos, sin valor mínimo de pedido.</p>
 <h2>3. Mensajeros asociados</h2>
-<p>Trabajamos con los mensajeros europeos más fiables:</p>
+<p>La empresa de mensajería se asigna según el país de destino; su nombre y el número de seguimiento se comunican al cliente.</p>
 <ul>
-<li>BRT (Bartolini)</li>
-<li>GLS</li>
-<li>DHL</li>
-<li>DPD</li>
-<li>Correo Real (Reino Unido)</li>
-<li>En la publicación</li>
+
+
+
+
+
+
 </ul>
-<p>El mensajero se elige en función de la zona de entrega y se comunica al cliente.</p>
+
 <h2>4. Seguimiento de pedidos</h2>
 <p>Una vez enviado tu paquete, recibirás un SMS o correo electrónico con el número de seguimiento, para que puedas seguir el envío en tiempo real en la web de la mensajería.</p>
 <h2>5. Contra reembolso</h2>

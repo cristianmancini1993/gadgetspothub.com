@@ -2,6 +2,18 @@
 
 <html lang="el">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Πολιτική cookie | gadgetspothub.com</title>
-<meta content="Πολιτική cookie της gadgetspothub.com: τεχνικά, αναλυτικά και μάρκετινγκ cookies. Πώς να διαχειριστείτε τις προτιμήσεις σας." name="description"/>
+<meta content="Πολιτική cookie της gadgetspothub.com: απαραίτητη αποθήκευση και διαφημιστικά cookies του Google Ads. Πώς να διαχειριστείτε τις προτιμήσεις σας." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -36,31 +48,20 @@
 <p class="policy-page__updated">Τελευταία ενημέρωση: 2026</p>
 <p>Αυτή η Πολιτική Cookies εξηγεί ποια cookies χρησιμοποιούνται στο <a href="/">gadgetspothub.com</a> και πώς μπορείτε να διαχειριστείτε τις προτιμήσεις σας, σε συμμόρφωση με την Οδηγία της ΕΕ για την προστασία της ιδιωτικής ζωής ηλεκτρονικών επικοινωνιών (2002/58/EC) και τον GDPR.</p>
 <h2>1. Τι είναι τα cookies</h2>
-<p>Τα cookies είναι μικρά αρχεία κειμένου που αποθηκεύουν οι ιστότοποι στη συσκευή σας για να βελτιώσουν την εμπειρία περιήγησής σας, να θυμούνται τις προτιμήσεις και να συλλέγουν στατιστικές πληροφορίες.</p>
-<h2>2. Τεχνικά cookies (πάντα ενεργά)</h2>
-<p>Χρησιμοποιούμε τεχνικά cookies απαραίτητα για τη λειτουργία του ιστότοπου (διαχείριση συναίνεσης, ασφάλεια, περίοδος λειτουργίας). Αυτά τα cookies δεν απαιτούν τη συναίνεση του χρήστη σύμφωνα με τους ισχύοντες κανονισμούς.</p>
+<p>Τα cookies είναι μικρά αρχεία κειμένου που αποθηκεύουν οι ιστότοποι στη συσκευή σας για να βελτιώσουν την εμπειρία περιήγησής σας, να θυμούνται τις προτιμήσεις και να μετρούν τις διαφημίσεις. Ο ιστότοπος χρησιμοποιεί επίσης την τοπική αποθήκευση του προγράμματος περιήγησης.</p>
+<h2>2. Απαραίτητη αποθήκευση (πάντα ενεργή)</h2>
 <ul>
-<li>df_cookie_consent — αποθηκεύει τη συγκατάθεσή σας για cookie (διάρκεια: 12 μήνες)</li>
-<li>df_countdown_end — χρονόμετρο προσφοράς (διάρκεια: 24 ώρες)</li>
+<li>df_cookie_consent: η επιλογή σας για τα cookies. Αποθηκεύεται στο πρόγραμμα περιήγησης μέχρι να τη διαγράψετε.</li>
+<li>Παράμετροι του κλικ στη διαφήμιση (df_gclid, df_subid, df_utm_* κ.λπ.): αποθηκεύονται στην τοπική αποθήκευση του προγράμματος περιήγησης και χρησιμοποιούνται για την απόδοση των παραγγελιών.</li>
+<li>Cookie df_cashbolt_submit (διάρκεια: 2 ώρες): επιβεβαιώνει ότι στάλθηκε μια φόρμα παραγγελίας.</li>
 </ul>
-<h2>3. Analytics και cookie μάρκετινγκ (απαιτείται συναίνεση)</h2>
-<p>Μόνο με τη ρητή συγκατάθεσή σας χρησιμοποιούμε cookies τρίτων για ανάλυση, μάρκετινγκ και επαναληπτικό μάρκετινγκ μέσω:</p>
-<ul>
-<li>Meta (Facebook) Pixel — για τη μέτρηση της αποτελεσματικότητας των διαφημιστικών μας καμπανιών και τη δημιουργία κοινού επαναληπτικού μάρκετινγκ. Πολιτική απορρήτου Meta: facebook.com/policy.php</li>
-<li>Google Analytics — για ανώνυμη ανάλυση επισκεψιμότητας. Πολιτική απορρήτου: Policyes.google.com/privacy</li>
-<li>Google Ads — για παρακολούθηση μετατροπών και επαναληπτικό μάρκετινγκ</li>
-</ul>
-<p>Αυτά τα cookies εγκαθίστανται μόνο μετά από ρητή συναίνεση του χρήστη μέσω του banner cookie που εμφανίζεται στην πρώτη σας επίσκεψη.</p>
+<h2>3. Διαφήμιση (απαιτείται συναίνεση)</h2>
+<p>Χρησιμοποιούμε το Google Ads (ετικέτα AW-18358316754) για τη μέτρηση των διαφημίσεών μας. Τα διαφημιστικά cookies ενεργοποιούνται μόνο μετά τη συγκατάθεσή σας (Google Consent Mode v2, με προεπιλογή την άρνηση). Πριν από τη συγκατάθεση, η Google ενδέχεται να λαμβάνει σήματα χωρίς cookies.</p>
+<p>Οι γραμματοσειρές φορτώνονται από το Google Fonts, κάτι που συνεπάγεται αίτημα προς τρίτο.</p>
 <h2>4. Πώς να διαχειριστείτε τα cookies</h2>
-<p>Μπορείτε να αποδεχτείτε ή να απορρίψετε τα cookies μέσω του banner που εμφανίζεται στην πρώτη σας επίσκεψη. Μπορείτε επίσης να αλλάξετε τις προτιμήσεις σας ανά πάσα στιγμή μέσω των ρυθμίσεων του προγράμματος περιήγησής σας:</p>
-<ul>
-<li>Google Chrome</li>
-<li>Mozilla Firefox</li>
-<li>Σαφάρι</li>
-<li>Microsoft Edge</li>
-</ul>
+<p>Στο banner μπορείτε να επιλέξετε «Αποδοχή όλων», «Απόρριψη όλων» ή «Προτιμήσεις». Μπορείτε να αλλάξετε την επιλογή σας ανά πάσα στιγμή με το κουμπί «Ρυθμίσεις cookies» στο υποσέλιδο. Μπορείτε επίσης να διαγράψετε τα cookies και την τοπική αποθήκευση από τις ρυθμίσεις του προγράμματος περιήγησής σας.</p>
 <h2>5. Συνέπειες άρνησης</h2>
-<p>Η άρνηση των μη τεχνικών cookies δεν επηρεάζει τη χρηστικότητα του ιστότοπου ή την ικανότητά σας να ολοκληρώσετε μια παραγγελία. Μόνο οι δυνατότητες ανάλυσης και μάρκετινγκ θα απενεργοποιηθούν.</p>
+<p>Η άρνηση των μη τεχνικών cookies δεν επηρεάζει τη χρηστικότητα του ιστότοπου ή την ικανότητά σας να ολοκληρώσετε μια παραγγελία. Μόνο τα διαφημιστικά cookies παραμένουν απενεργοποιημένα.</p>
 <h2>6. Τα δικαιώματά σας</h2>
 <p>Για όλα τα δικαιώματα σχετικά με τα προσωπικά δεδομένα που συλλέγονται μέσω cookies, ανατρέξτε στην Πολιτική Απορρήτου μας.</p>
 <h2>7. Επικοινωνία</h2>
@@ -85,7 +86,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Με επιφύλαξη παντός δικαιώματος. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="el" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Ορισμένες εικόνες σε αυτήν τη σελίδα έχουν δημιουργηθεί ή τροποποιηθεί με τη βοήθεια τεχνητής νοημοσύνης και χρησιμοποιούνται αποκλειστικά για ενδεικτικούς σκοπούς. Ενδέχεται να μην αποδίδουν πιστά την πραγματική εμφάνιση, το μέγεθος, τα χρώματα, τα χαρακτηριστικά ή τις επιδόσεις του προϊόντος.</p></footer>
 </body>
 </html>

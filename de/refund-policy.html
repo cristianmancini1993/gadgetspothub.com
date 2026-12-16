@@ -2,6 +2,18 @@
 
 <html lang="de">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Rückerstattungsrichtlinie | gadgetspothub.com</title>
-<meta content="30 Tage Zufriedenheitsgarantie. So geben Sie ein Produkt zurück und erhalten eine vollständige Rückerstattung." name="description"/>
+<meta content="30 Tage Rückgaberecht; die Rücksendekosten trägt der Kunde, es sei denn, das Produkt ist fehlerhaft." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -34,26 +46,20 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Rückerstattungs- und Rückgabebedingungen</h1>
 <p class="policy-page__updated">Letzte Aktualisierung: 2026</p>
-<p>Ihre Zufriedenheit ist unsere Priorität. Sie haben 30 Tage Zeit, ein Produkt zurückzusenden, wenn Sie nicht zufrieden sind, und erhalten den vollen Betrag zurückerstattet.</p>
+<p>30 Tage Rückgaberecht; die Rücksendekosten trägt der Kunde, es sei denn, das Produkt ist fehlerhaft.</p>
 <h2>1. Widerrufsrecht</h2>
-<p>Gemäß der EU-Verbraucherrechtsrichtlinie (2011/83/EU) und dem italienischen Gesetzesdekret 206/2005 hat der Verbraucher ab Erhalt 14 Tage Zeit, um vom Vertrag zurückzutreten. Netmart LLC verlängert diese Frist freiwillig auf 30 Tage.</p>
+<p>Gemäß der EU-Verbraucherrechtsrichtlinie (2011/83/EU) hat der Verbraucher ab Erhalt 14 Tage Zeit, um vom Vertrag zurückzutreten. Netmart LLC verlängert diese Frist freiwillig auf 30 Tage.</p>
 <h2>2. So beantragen Sie eine Rückerstattung</h2>
 <p>Um den Rückgabeprozess zu starten, kontaktieren Sie uns innerhalb von 30 Tagen nach der Lieferung, indem Sie an info@gadgetspothub.com schreiben. Bitte beifügen:</p>
 <ul>
 <li>Bestellnummer (Sie finden diese in der Bestätigung)</li>
 <li>Produkt zur Rückgabe</li>
 <li>Grund der Rücksendung (optional, aber hilfreich zur Verbesserung unseres Service)</li>
-<li>IBAN für die Rückerstattung</li>
 </ul>
-<p>Wir senden Ihnen innerhalb von 24 Stunden die detaillierten Rücksendeanweisungen.</p>
+<p>Wir senden Ihnen anschließend die Rücksendeanweisungen. Ihre IBAN wird erst zum Zeitpunkt der Rückerstattung erfragt.</p>
 <h2>3. Produktzustand</h2>
-<p>Das Produkt muss zurückgegeben werden:</p>
-<ul>
-<li>in der Originalverpackung</li>
-<li>komplett mit allem Zubehör (Akkus, Ladegerät, Bedienungsanleitung, etc.)</li>
-<li>in unbeschädigtem Zustand</li>
-</ul>
-<p>Normale Prüfspuren werden akzeptiert: Das Widerrufsrecht ermöglicht es Ihnen, den Artikel wie in einem Ladengeschäft zu „prüfen“.</p>
+<p>Sie dürfen die Ware wie in einem Ladengeschäft prüfen. Sie haften nur für einen Wertverlust, der auf einen darüber hinausgehenden Umgang mit der Ware zurückzuführen ist.</p>
+<p>Bitte senden Sie das erhaltene Zubehör (z. B. Fernbedienung, Filter, Bedienungsanleitung) mit zurück.</p>
 <h2>4. Kosten für die Rücksendung</h2>
 <p>Die Kosten für die Rücksendung trägt der Kunde, außer in den folgenden Fällen, in denen Netmart LLC auch die Kosten für die Rücksendung übernimmt:</p>
 <ul>
@@ -69,7 +75,7 @@
 <li>Kostenloser Ersatz durch ein identisch funktionierendes Produkt</li>
 <li>Volle Rückerstattung des gezahlten Betrags</li>
 </ul>
-<p>Die gesetzliche Konformitätsgarantie gilt für die Produkte für 24 Monate ab Lieferung, wie in den Artikeln 128-135 des italienischen Verbraucherschutzgesetzes festgelegt.</p>
+<p>Die gesetzliche Konformitätsgarantie gilt für die Produkte für 24 Monate ab Lieferung, gemäß der Richtlinie (EU) 2019/771.</p>
 <h2>7. Artikel, die nicht zur Rückgabe berechtigt sind</h2>
 <p>Bestimmte Produkte unterliegen gesetzlich nicht dem Widerrufsrecht (z. B. personalisierte Artikel, die nach dem Öffnen aus Hygienegründen versiegelt sind, Software/digitale Inhalte entsiegelt). Diese Fälle treffen auf die meisten unserer Produkte nicht zu, werden jedoch gegebenenfalls auf der Produktseite explizit gekennzeichnet.</p>
 <h2>8. Vereinfachtes Verfahren</h2>
@@ -102,7 +108,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Alle Rechte vorbehalten. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="de" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Einige Bilder auf dieser Seite wurden mithilfe künstlicher Intelligenz erstellt oder bearbeitet und dienen ausschließlich zu Illustrationszwecken. Sie geben das tatsächliche Aussehen, die Größe, die Farben, die Eigenschaften oder die Leistung des Produkts möglicherweise nicht naturgetreu wieder.</p></footer>
 </body>
 </html>

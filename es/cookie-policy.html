@@ -2,6 +2,18 @@
 
 <html lang="es">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -38,21 +50,21 @@
 <h2>1. ¿Qué son las cookies?</h2>
 <p>Las cookies son pequeños archivos de texto que los sitios web almacenan en su dispositivo para mejorar su experiencia de navegación, recordar preferencias y recopilar información estadística.</p>
 <h2>2. Cookies técnicas (siempre activas)</h2>
-<p>Utilizamos cookies técnicas esenciales para el funcionamiento del sitio web (gestión del consentimiento, seguridad, sesión). Estas cookies no requieren el consentimiento del usuario según la normativa aplicable.</p>
+<p>Utilizamos almacenamiento técnico necesario para el funcionamiento del sitio y de los pedidos. No requiere consentimiento.</p>
 <ul>
-<li>df_cookie_consent: almacena su consentimiento de cookies (duración: 12 meses)</li>
-<li>df_countdown_end — temporizador de oferta promocional (duración: 24 horas)</li>
+<li>df_cookie_consent: guarda su elección sobre cookies (en el navegador, hasta que la borre)</li>
+<li>df_cashbolt_submit: confirma que se ha enviado un formulario de pedido (duración: 2 horas). Parámetros del clic publicitario (df_gclid, df_subid, df_utm_*): se guardan en el navegador para atribuir los pedidos. Las tipografías se cargan desde Google Fonts (petición a un tercero).</li>
 </ul>
-<h2>3. Cookies de análisis y marketing (se requiere consentimiento)</h2>
-<p>Sólo con su consentimiento explícito utilizamos cookies de terceros para análisis, marketing y remarketing a través de:</p>
+<h2>3. Cookies publicitarias (requieren consentimiento)</h2>
+<p>Solo con su consentimiento utilizamos cookies de Google Ads (etiqueta AW-18358316754). Se aplica Google Consent Mode v2, denegado por defecto; antes del consentimiento Google puede recibir señales sin cookies.</p>
 <ul>
-<li>Meta (Facebook) Pixel: para medir la efectividad de nuestras campañas publicitarias y crear audiencias de remarketing. Metapolítica de privacidad: facebook.com/policy.php</li>
-<li>Google Analytics: para análisis de tráfico anónimo. Política de privacidad: políticas.google.com/privacy</li>
-<li>Google Ads: para seguimiento de conversiones y remarketing</li>
+
+
+<li>Google Ads: medición de conversiones y remarketing</li>
 </ul>
-<p>Estas cookies se instalan sólo después del consentimiento explícito del usuario a través del banner de cookies que aparece en su primera visita.</p>
+<p>Estas cookies se instalan solo después de que las acepte en el banner de su primera visita.</p>
 <h2>4. Cómo gestionar las cookies</h2>
-<p>Puede aceptar o rechazar las cookies a través del banner que se muestra en su primera visita. También puedes cambiar tus preferencias en cualquier momento a través de la configuración de tu navegador:</p>
+<p>El banner ofrece «Aceptar todo», «Rechazar todo» y «Preferencias». Puede cambiar su elección en cualquier momento con el botón «Configurar cookies» del pie de página o en su navegador:</p>
 <ul>
 <li>Google Chrome</li>
 <li>Firefox</li>
@@ -60,7 +72,7 @@
 <li>Borde de Microsoft</li>
 </ul>
 <h2>5. Consecuencias de negarse</h2>
-<p>Rechazar cookies no técnicas no afecta la usabilidad del sitio ni su capacidad para completar un pedido. Solo se desactivarán las funciones de análisis y marketing.</p>
+<p>Rechazar las cookies publicitarias no afecta al uso del sitio ni a su capacidad para completar un pedido.</p>
 <h2>6. Tus derechos</h2>
 <p>Para conocer todos los derechos relacionados con los datos personales recopilados a través de cookies, consulte nuestra Política de privacidad.</p>
 <h2>7. Contacto</h2>

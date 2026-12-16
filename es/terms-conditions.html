@@ -2,6 +2,18 @@
 
 <html lang="es">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -46,16 +58,16 @@
 <h2>5. Entrega</h2>
 <p>La entrega se realiza dentro de las 24-48 horas laborables siguientes a la confirmación telefónica del pedido. El envío es gratuito en todos los países europeos atendidos. El Vendedor no es responsable de los retrasos causados ​​por el servicio de mensajería o por causas de fuerza mayor.</p>
 <h2>6. Derecho de desistimiento</h2>
-<p>De conformidad con la Directiva de la UE sobre derechos del consumidor (2011/83/UE) y el Decreto Legislativo italiano 206/2005, el Consumidor tiene derecho a rescindir el contrato dentro de los 14 días siguientes a la recepción del producto, sin dar ningún motivo. Netmart LLC amplía voluntariamente este plazo a 30 días. Para ejercer el derecho de desistimiento, escriba a info@gadgetspothub.com.</p>
+<p>De conformidad con la Directiva 2011/83/UE, el Consumidor tiene derecho a desistir del contrato dentro de los 14 días siguientes a la recepción del producto, sin dar ningún motivo. Netmart LLC amplía voluntariamente este plazo a 30 días. Los gastos de devolución corren a cargo del cliente, salvo producto defectuoso. Para desistir, escriba a info@gadgetspothub.com.</p>
 <h2>7. Garantía legal de conformidad</h2>
-<p>Los productos están cubiertos por la garantía legal de conformidad de 24 meses prevista en los artículos 128 y siguientes del Código del Consumo italiano. La garantía cubre los defectos de conformidad existentes en el momento de la entrega.</p>
+<p>Los productos están cubiertos por la garantía legal de conformidad de 2 años (Directiva (UE) 2019/771). La garantía cubre los defectos de conformidad existentes en el momento de la entrega.</p>
 <h2>8. Limitación de responsabilidad</h2>
-<p>Netmart LLC no se responsabiliza por daños derivados del uso inadecuado de los productos, modificaciones realizadas por el Comprador o incumplimiento de las instrucciones de uso. La responsabilidad del Vendedor se limita en cualquier caso al importe del pedido.</p>
+<p>Netmart LLC no se responsabiliza de daños derivados del uso inadecuado de los productos, de modificaciones realizadas por el Comprador o del incumplimiento de las instrucciones de uso.</p>
 <h2>9. Ley aplicable y jurisdicción</h2>
 <p>Los presentes términos se rigen por la ley del Estado de Delaware (Estados Unidos de América), donde el Vendedor tiene su domicilio social. Si el Comprador es un consumidor residente en la Unión Europea, esta elección de ley no podrá privarle de la protección que le otorgan las disposiciones imperativas del país de su residencia cuando estas le sean más favorables, disposiciones que siguen siendo aplicables. El consumidor también podrá ejercitar sus acciones ante el tribunal de su lugar de residencia.</p>
-<h2>10. Resolución de disputas en línea (ODR)</h2>
-<p>En cumplimiento del Reglamento (UE) 524/2013, le informamos que puede acceder a la plataforma europea de resolución de disputas en línea (ODR) en: ec.europa.eu/consumers/odr.</p>
-<h2>11. Contacto</h2>
+
+
+<h2>10. Contacto</h2>
 <p>Para cualquier consulta: info@gadgetspothub.com</p>
 </div>
 </main>

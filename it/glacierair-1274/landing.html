@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -47,7 +59,7 @@ window.SITE_CONFIG = {
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Consegna veloce entro 24/48 ore + Garanzia soddisfatti o rimborsati</span>
+    <span class="gift-strip">🚚 Consegna in 24/48 ore</span>
     <h1>Il raffrescatore evaporativo <span class="hl">portatile</span> che rinfresca, umidifica e filtra l'aria <span class="hl">in pochi minuti</span></h1>
     <p class="lead"><strong>GlacierAir™</strong> rinfresca l'aria di casa senza installazioni complicate: la ventola la spinge attraverso un filtro inumidito e te la restituisce più fresca e meno secca. Filtri lavabili, modalità notte a velocità ridotta, funzione aria calda per le giornate fredde — e paghi solo alla consegna.</p>
     <div class="hero-image hero-image-mobile-only">
@@ -116,19 +128,6 @@ window.SITE_CONFIG = {
   </div>
 </section>
 
-<section class="why-block wrap">
-  <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-2.webp?v=20261007" alt="GlacierAir aria filtrata con filtri lavabili" loading="lazy"></div>
-    <div>
-      <div class="num-eyebrow">02 — Aria filtrata e meno secca</div>
-      <h3>Filtri lavabili e modalità automatica</h3>
-      <div class="tag-row"><span class="tag">Filtro lavabile</span><span class="tag">Carboni attivi</span><span class="tag">Modalità auto</span></div>
-      <p>La modalità automatica regola da sola la velocità della ventola, così non devi pensarci. Il filtro e il pre-filtro ai carboni attivi trattengono polvere e particelle in sospensione, mentre l'acqua del serbatoio restituisce un po' di umidità all'aria quando è troppo secca.</p>
-      <p class="italic">Filtri lavabili e riutilizzabili per anni: niente costi continui di sostituzione.</p>
-    </div>
-  </div>
-</section>
-
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
     <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-3.webp?v=20261007" alt="GlacierAir silenzioso in modalità notte" loading="lazy"></div>
@@ -153,7 +152,7 @@ window.SITE_CONFIG = {
     <tr><td>Spostabile</td><td>Resta dov'è stato montato</td><td class="win">Su ruote, in ogni stanza</td></tr>
     <tr><td>Rumore</td><td>Fastidioso di notte</td><td class="win">Modalità notte a velocità ridotta</td></tr>
     <tr><td>Aria</td><td>Filtri base</td><td class="win">Filtro + carboni attivi lavabili</td></tr>
-    <tr><td>Prezzo</td><td>333,30 €</td><td class="win">Solo 99,99 €</td></tr>
+    
   </table>
 </section>
 
@@ -196,7 +195,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Posso pagare alla consegna?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Sì. Paghi in contrassegno al corriere quando il prodotto arriva a casa. Tieni pronti <strong>99,99 €</strong>.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Cosa succede se non sono soddisfatto?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Hai 30 giorni soddisfatti o rimborsati. Il nostro servizio clienti ti assiste per reso e assistenza.</p></div></div>
+    <div class="faq-a">30 giorni per il reso; le spese di reso sono a carico del cliente, salvo prodotto difettoso.</div></div>
 </section>
 
 <footer class="site-footer">

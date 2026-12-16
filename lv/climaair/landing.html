@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -46,7 +58,7 @@ window.SITE_CONFIG = {
 <section class="hero wrap">
   <div class="hero-copy">
     <span class="gift-strip">❄️ Maksa pēc saņemšanas · Piegāde 24/48 h</span>
-    <h1>ClimaAir™ 4in1: atsvaidzina, mitrina, filtrē un sasilda gaisu tajā istabā, kurā atrodaties — <span class="hl">bez uzstādīšanas</span> un bez tehniķa izsaukuma!</h1>
+    <h1>ClimaAir™ 4in1: atsvaidzina, mitrina un filtrē gaisu, ar silta gaisa funkciju —<span class="hl">bez uzstādīšanas</span> un bez tehniķa izsaukuma!</h1>
     <p class="lead">Noliekat uz grīdas un iespraužat parastā rozetē: ventilators izlaiž istabas gaisu cauri samitrinātam filtram, un tas atgriežas vēsāks, mitrināts un attīrīts no putekļiem. Aukstajos mēnešos tā pati ierīce pūš <strong>siltu gaisu</strong> — viss vienā korpusā uz riteņiem.</p>
     <div class="hero-image hero-image-mobile-only">
       <img decoding="async" src="/assets/img/products/climaair/hero.webp" alt="ClimaAir pārnēsājams kolonnas gaisa dzesētājs 4 vienā" width="900" height="900" loading="eager" fetchpriority="high">
@@ -63,7 +75,7 @@ window.SITE_CONFIG = {
       <li><span class="ico" aria-hidden="true">📱</span><span><strong>4 funkcijas vienā, vadība no tālruņa.</strong> Atsvaidzina, mitrina, filtrē un silda: visu regulējat, neizkāpjot no gultas.</span></li>
     </ul>
     <a href="#order-form" class="cta-btn">Jā, gribu gulēt vēsumā: pasūtu tagad</a>
-    <p class="secure-line">Drošs pirkums • Ātrā piegāde • Pilna garantija</p>
+    <p class="secure-line">Maksa pēc saņemšanas • Ātrā piegāde • 2 gadu garantija</p>
   </div>
   <div class="hero-image hero-image-desktop-only">
     <img decoding="async" src="/assets/img/products/climaair/hero.webp" alt="ClimaAir pārnēsājams kolonnas gaisa dzesētājs 4 vienā" width="900" height="900" loading="eager" fetchpriority="high">
@@ -74,8 +86,8 @@ window.SITE_CONFIG = {
   <div class="trust-grid">
     <div class="trust-card"><div class="ico">🚚</div><h4>Ātra piegāde</h4><p>Paciņa nonāk pie jums mājās 24–48 stundās.</p></div>
     <div class="trust-card"><div class="ico">💰</div><h4>Maksājat saņemot</h4><p>Nav avansa: maksājat tikai, kad saņemat sūtījumu</p></div>
-    <div class="trust-card"><div class="ico">🔒</div><h4>Aizsargāts pirkums</h4><p>Jūsu personas dati ir 100% aizsargāti</p></div>
-    <div class="trust-card"><div class="ico">🛡️</div><h4>2 gadu garantija</h4><p>Varat to atdot bez raizēm 30 dienu laikā</p></div>
+    <div class="trust-card"><div class="ico">🔒</div><h4>Privātums</h4><p><a href="/lv/privacy-policy.html">Privātuma politika</a></p></div>
+    <div class="trust-card"><div class="ico">🛡️</div><h4>2 gadu garantija</h4><p>30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</p></div>
   </div>
 </div>
 
@@ -133,7 +145,7 @@ window.SITE_CONFIG = {
       <h3>Atsvaidzina, mitrina, filtrē un silda</h3>
       <div class="tag-row"><span class="tag">Silta gaisa funkcija</span><span class="tag">Trīskāršs filtrs</span></div>
       <p>ClimaAir™ atsvaidzina gaisu ar samitrinātu filtru, vienlaikus to mitrina un attīra ar trīskāršu filtru, bet aukstajos mēnešos pūš siltu gaisu. Putekļi, ziedputekšņi un smakas paliek filtrā, nevis istabā.</p>
-      <p class="italic">Vairs nav jāpērk atsevišķi gaisa mitrinātājs, gaisa attīrītājs un ventilators. Ietaupāt vietu mājās un simtiem eiro papildu pirkumos.</p>
+      <p class="italic">Vairs nav jāpērk atsevišķi gaisa mitrinātājs, gaisa attīrītājs un ventilators. Ietaupāt vietu mājās.</p>
     </div>
   </div>
 </section>
@@ -156,7 +168,7 @@ window.SITE_CONFIG = {
   <div class="mid-cta-note">
     <span>💵 Maksa pēc saņemšanas</span>
     <span>🚚 Piegāde 24/48 h</span>
-    <span>↩️ 30 dienu izmēģinājums</span>
+    <span>↩️ 30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</span>
   </div>
 </div>
 
@@ -168,7 +180,6 @@ window.SITE_CONFIG = {
     <tr><th></th><th>Atsevišķas ierīces</th><th class="highlight">ClimaAir</th></tr>
     <tr><td>Uzstādīšana</td><td>Vairākas ierīces un vadi istabā</td><td class="win">✅ Nekāda: noliekat uz grīdas un iespraužat</td></tr>
     <tr><td>Laiks</td><td>Jāiepērk un jāsaliek pa vienai</td><td class="win">✅ Gatavs dažās minūtēs</td></tr>
-    <tr><td>Izmaksas</td><td>Trīs atsevišķi pirkumi</td><td class="win">✅ Viena ierīce</td></tr>
     <tr><td>Nakts režīms</td><td>Reti kurai tāds ir</td><td class="win">✅ Lēnāka plūsma un aptumšots displejs</td></tr>
     <tr><td>Funkcijas</td><td>Katra ierīce dara vienu lietu</td><td class="win">✅ Atsvaidzina, mitrina, filtrē, silda</td></tr>
     <tr><td>Vai var pārvietot?</td><td>Katra jānes atsevišķi</td><td class="win">✅ Jā: ir uz riteņiem, aizvedat uz jebkuru istabu</td></tr>
@@ -184,7 +195,6 @@ window.SITE_CONFIG = {
     <h2>Viss kastē.<br>Nulle papildu pirkumu. Nulle pārsteigumu.</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/climaair/kit.webp" alt="ClimaAir pārnēsājams kolonnas gaisa dzesētājs 4 vienā" loading="lazy">
     <div class="kit-content">
       <p style="margin-bottom:16px;color:var(--color-text-muted);">Atverat kasti, noliekat uz grīdas, iepildāt ūdeni un iespraužat — pēc dažām minūtēm no ierīces plūst svaigs gaiss. Un tas arī viss.</p>
       <div class="price-block" style="margin-bottom:16px;">
@@ -197,7 +207,7 @@ window.SITE_CONFIG = {
         <li>1× lietošanas instrukcija latviešu valodā</li>
         <li>Piekļuve lietotnei vadībai no viedtālruņa</li>
         <li>Bezmaksas piegāde 24–48 h</li>
-        <li>Pagarināta 2 gadu garantija</li>
+        <li>2 gadu juridiskā garantija</li>
       </ul>
       <a href="#order-form" class="cta-btn">Jā, gribu ClimaAir par 89,00€ →</a>
     </div>
@@ -221,13 +231,13 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Kā darbojas maksājums?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Maksājat skaidrā naudā kurjeram, kad sūtījums nonāk mājās. Nav avansa, nav kartes.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Un ja nepārliecina?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Jums ir 30 dienas, lai atdotu un saņemtu pilnu atmaksu. Bez jautājumiem, bez sarežģījumiem.</p></div></div>
+    <div class="faq-a"><p>30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</p></div></div>
 </section>
 
 <div class="wrap bottom-trust">
   <span>💶 Maksa pēc saņemšanas</span>
   <span>🚚 Piegāde 24/48 h</span>
-  <span>↩️ Atgriešana 30 dienas</span>
+  <span>↩️ 30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</span>
 </div>
 
 <footer class="site-footer">

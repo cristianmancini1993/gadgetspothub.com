@@ -2,6 +2,18 @@
 
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Általános Szerződési Feltételek | gadgetspothub.com</title>
-<meta content="A gadgetspothub.com (Netmart LLC) értékesítési feltételei. Utánvét, 24 hónap törvényi garancia, 30 nap elállási jog." name="description"/>
+<meta content="A gadgetspothub.com (Netmart LLC) értékesítési feltételei. Utánvét, 24 hónap törvényi garancia, 30 napos visszaküldés." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -38,24 +50,23 @@
 <h2>1. Az eladó személyazonossága</h2>
 <p>Netmart LLC – Székhely: County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 <h2>2. Termékek és árak</h2>
-<p>A weboldalon feltüntetett árak euróban értendők és az ÁFA-t tartalmazzák. Az árak a megrendelés időpontjában érvényesek. Az Eladó fenntartja a jogot, hogy az árakat bármikor előzetes értesítés nélkül módosítsa; az alkalmazott ár azonban a megrendelés leadásakor megjelenő ár.</p>
+<p>A weboldalon feltüntetett árak a termékoldalon megjelölt pénznemben (magyarországi termékoldalakon forintban) értendők és az ÁFA-t tartalmazzák. Az árak a megrendelés időpontjában érvényesek. Az Eladó fenntartja a jogot, hogy az árakat bármikor előzetes értesítés nélkül módosítsa; az alkalmazott ár azonban a megrendelés leadásakor megjelenő ár.</p>
 <h2>3. Rendelési folyamat</h2>
-<p>A Vevő megrendelését a weboldalon található űrlap kitöltésével adja le. A megrendelést 24 munkaórán belül telefonon visszaigazolja valamelyik szolgáltatónk. A telefonos visszaigazolás a vásárlási folyamat szerves része.</p>
+<p>A Vevő megrendelését a weboldalon található űrlap kitöltésével adja le. A megrendelést telefonon visszaigazolja valamelyik szolgáltatónk. A telefonos visszaigazolás a vásárlási folyamat szerves része.</p>
 <h2>4. Fizetés – Utánvét</h2>
 <p>A fizetés készpénzben történik a termék átvételekor (utánvét). A Vásárló a csomag átvételekor közvetlenül a futárnak fizeti ki a rendelés teljes összegét. Nem kell előleget fizetni.</p>
 <h2>5. Szállítás</h2>
-<p>A kiszállítás a megrendelés telefonos visszaigazolását követően 24-48 munkaórán belül történik. A kiszállítás minden európai országba ingyenes. Az Eladó nem vállal felelősséget a futár által okozott késésekért vagy vis maior eseményekből.</p>
+<p>A kiszállítás a megrendelés telefonos visszaigazolását követően 24-48 munkaórán belül történik. A kiszállítás az általunk kiszolgált 18 európai országba ingyenes. Az Eladó nem vállal felelősséget a futár által okozott késésekért vagy vis maior eseményekből.</p>
 <h2>6. Elállási jog</h2>
-<p>Az EU Fogyasztói Jogok Irányelve (2011/83/EU) és a 206/2005-ös olasz törvényerejű rendelet értelmében a Fogyasztónak joga van a termék átvételétől számított 14 napon belül indoklás nélkül elállni a szerződéstől. A Netmart LLC önként meghosszabbítja ezt az időszakot 30 napra. Az elállási jog gyakorlásához írjon az info@gadgetspothub.com címre.</p>
+<p>Az EU fogyasztói jogokról szóló 2011/83/EU irányelve értelmében a Fogyasztónak a termék átvételétől számított 14 napon belül indoklás nélkül joga van elállni a szerződéstől. A Netmart LLC ezt az időszakot önként 30 napra hosszabbítja meg. Az elállási jog gyakorlásához írjon az info@gadgetspothub.com címre.</p>
+<p>30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</p>
 <h2>7. Jogi megfelelőségi garancia</h2>
-<p>A termékekre az Olasz Fogyasztói Kódex 128. és azt követő cikkei által biztosított 24 hónapos jogi megfelelőségi garancia vonatkozik. A garancia a szállítás időpontjában meglévő megfelelőségi hibákra vonatkozik.</p>
+<p>A termékekre az (EU) 2019/771 irányelv szerinti 2 éves törvényes megfelelőségi garancia vonatkozik. A garancia a szállítás időpontjában meglévő megfelelőségi hibákra terjed ki.</p>
 <h2>8. A felelősség korlátozása</h2>
-<p>A Netmart LLC nem vállal felelősséget a termékek nem rendeltetésszerű használatából, a Vevő által végrehajtott módosításokból vagy a használati utasítás be nem tartásából eredő károkért. Az Eladó felelőssége minden esetben a rendelés összegére korlátozódik.</p>
+<p>A Netmart LLC nem vállal felelősséget a termékek nem rendeltetésszerű használatából, a Vevő által végrehajtott módosításokból vagy a használati utasítás be nem tartásából eredő károkért.</p>
 <h2>9. Irányadó jog és joghatóság</h2>
 <p>A jelen feltételekre Delaware állam (Amerikai Egyesült Államok) joga az irányadó, ahol az Eladó székhelye található. Ha a Vevő az Európai Unióban lakóhellyel rendelkező fogyasztó, e jogválasztás nem foszthatja meg őt a lakóhelye szerinti ország kötelező erejű rendelkezései által biztosított védelemtől, amennyiben azok számára kedvezőbbek; e rendelkezések továbbra is alkalmazandók. A fogyasztó igényét a lakóhelye szerinti bíróság előtt is érvényesítheti.</p>
-<h2>10. Online vitarendezés (ODR)</h2>
-<p>Az 524/2013/EU rendelettel összhangban tájékoztatjuk Önt, hogy az európai online vitarendezési (ODR) platformot a következő címen érheti el: ec.europa.eu/consumers/odr.</p>
-<h2>11. Kapcsolat</h2>
+<h2>10. Kapcsolat</h2>
 <p>Kérdés esetén: info@gadgetspothub.com</p>
 </div>
 </main>
@@ -77,7 +88,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Minden jog fenntartva. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hu" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Az ezen az oldalon található egyes képek mesterséges intelligencia segítségével készültek vagy módosultak, és kizárólag szemléltető célt szolgálnak. Előfordulhat, hogy nem tükrözik hűen a termék tényleges megjelenését, méretét, színeit, tulajdonságait vagy teljesítményét.</p></footer>
 </body>
 </html>

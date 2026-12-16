@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shipping Policy | gadgetspothub.com</title>
-<meta name="description" content="Free shipping in 24-48 hours, cash on delivery across Europe. All the details about our delivery times and methods.">
+<meta name="description" content="Free shipping and cash on delivery across 18 European countries. All the details about our delivery times and methods.">
 <meta name="contact" content="info@gadgetspothub.com">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap">
@@ -35,25 +47,16 @@
   <div class="container container--narrow policy-page__inner">
     <h1>Shipping Policy</h1>
     <p class="policy-page__updated">Last updated: 2026</p>
-    <p>On <strong><a href="/">gadgetspothub.com</a></strong>, shipping is always <strong>free</strong> and fast. Here are all the details about our delivery policy.</p>
+    <p>On <strong><a href="/">gadgetspothub.com</a></strong>, shipping is always <strong>free</strong>. Here are all the details about our delivery policy.</p>
 
     <h2>1. Delivery times</h2>
-    <p>Deliveries are made within <strong>24-48 working hours</strong> after telephone confirmation of the order. For minor islands and remote areas, delivery may take up to <strong>3-5 working days</strong>.</p>
+    <p>Delivery normally takes <strong>24–48 working hours</strong> after phone confirmation; it may take longer depending on destination. For minor islands and remote areas, delivery may take up to <strong>3-5 working days</strong>.</p>
 
     <h2>2. Shipping costs</h2>
     <p><strong>Shipping is completely free</strong> on all orders, anywhere in our 18 served European countries, with no minimum order value.</p>
 
-    <h2>3. Partner couriers</h2>
-    <p>We work with the most reliable European couriers:</p>
-    <ul>
-      <li>BRT (Bartolini)</li>
-      <li>GLS</li>
-      <li>DHL</li>
-      <li>DPD</li>
-      <li>Royal Mail (UK)</li>
-      <li>InPost</li>
-    </ul>
-    <p>The courier is chosen based on the delivery zone and communicated to the customer.</p>
+    <h2>3. Couriers</h2>
+    <p>Orders are shipped with the courier assigned according to the destination country; the courier name and tracking are communicated to the customer.</p>
 
     <h2>4. Order tracking</h2>
     <p>Once your package is shipped, you will receive an <strong>SMS or email</strong> with the tracking number, so you can follow the shipment in real time on the courier's website.</p>
@@ -62,7 +65,7 @@
     <p>Payment is made <strong>in cash directly to the courier</strong> upon delivery. No advance payment or credit card is required.</p>
 
     <h2>6. What to do if the package doesn't arrive</h2>
-    <p>If your package does not arrive within <strong>5 working days</strong> from telephone confirmation, contact us immediately at <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> indicating your order number. We will open an investigation with the courier within 24 hours.</p>
+    <p>If your package does not arrive within <strong>5 working days</strong> from telephone confirmation, contact us immediately at <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> indicating your order number. We will open an investigation with the courier.</p>
 
     <h2>7. Damaged package</h2>
     <p>At the time of delivery, please check the integrity of the package. If you notice visible damage:</p>
@@ -70,7 +73,7 @@
       <li>you can <strong>refuse the delivery</strong> and pay nothing;</li>
       <li>or you can accept it with <strong>reservation of inspection</strong> on the delivery document.</li>
     </ul>
-    <p>Please report it within 24 hours by emailing <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> with photos of the damaged package.</p>
+    <p>Please report it as soon as possible by emailing <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> with photos of the damaged package.</p>
 
     <h2>8. Unreachable addresses</h2>
     <p>If the courier cannot complete the delivery due to an incorrect address or recipient absence, you will be contacted to reschedule. If pickup is not arranged within 7 days, the package returns to the sender and the order is cancelled.</p>

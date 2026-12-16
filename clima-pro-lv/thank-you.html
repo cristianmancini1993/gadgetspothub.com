@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -109,11 +121,6 @@ window.SITE_CONFIG = {
   </section>
 
   <section class="ty-box">
-    <div class="ty-box__header">🕒 Saziņas laiks</div>
-    <div class="ty-box__body"><div class="ty-hours-line"><strong>Pirmdiena – Sestdiena · 9:00 – 18:00</strong></div></div>
-  </section>
-
-  <section class="ty-box">
     <div class="ty-box__header">📋 Kas notiek tālāk</div>
     <div class="ty-box__body">
       <ol class="ty-steps-list">
@@ -127,7 +134,7 @@ window.SITE_CONFIG = {
   <div class="ty-trust">
     <span class="ty-trust__badge">🔒 Maksa pēc saņemšanas</span>
     <span class="ty-trust__badge">🛡️ 2 gadu garantija</span>
-    <span class="ty-trust__badge">↩️ Atgriešana 30 dienas</span>
+    <span class="ty-trust__badge" style="white-space:normal;text-align:center">↩️ 30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</span>
   </div>
 </main>
 

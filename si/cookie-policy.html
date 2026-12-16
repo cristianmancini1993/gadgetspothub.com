@@ -2,6 +2,18 @@
 
 <html lang="sl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,8 +25,8 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Politika piškotkov | __FOLIJA OSNUTEV__</title>
-<meta content="Politika piškotkov gadgetspothub.com: tehnični, analitični in marketinški piškotki. Kako upravljati svoje nastavitve." name="description"/>
+<title>Politika piškotkov | gadgetspothub.com</title>
+<meta content="Politika piškotkov gadgetspothub.com: nujna shramba in oglaševalski piškotki Google Ads. Kako upravljati svoje nastavitve." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -22,7 +34,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
+<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo shrambo, nujno za delovanje strani, in samo z vašim soglasjem piškotke Google Ads za merjenje oglasov.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -36,33 +48,22 @@
 <p class="policy-page__updated">Zadnja posodobitev: 2026</p>
 <p>Ta pravilnik o piškotkih pojasnjuje, kateri piškotki se uporabljajo na <a href="/">gadgetspothub.com</a> in kako lahko upravljate svoje nastavitve v skladu z EU direktivo o e-zasebnosti (2002/58/ES) in GDPR.</p>
 <h2>1. Kaj so piškotki</h2>
-<p>Piškotki so majhne besedilne datoteke, ki jih spletna mesta shranijo v vašo napravo za izboljšanje vaše izkušnje brskanja, zapomnitev nastavitev in zbiranje statističnih informacij.</p>
-<h2>2. Tehnični piškotki (vedno aktivni)</h2>
-<p>Uporabljamo tehnične piškotke, ki so nujni za delovanje spletne strani (upravljanje soglasja, varnost, seja). Ti piškotki ne zahtevajo soglasja uporabnika v skladu z veljavnimi predpisi.</p>
+<p>Piškotki so majhne besedilne datoteke, ki jih spletna mesta shranijo v vašo napravo za izboljšanje vaše izkušnje brskanja, zapomnitev nastavitev in merjenje oglasov. Stran uporablja tudi lokalno shrambo brskalnika.</p>
+<h2>2. Nujna shramba (vedno aktivna)</h2>
 <ul>
-<li>df_cookie_consent — shrani vaše soglasje za piškotke (trajanje: 12 mesecev)</li>
-<li>df_countdown_end — časovnik promocijske ponudbe (trajanje: 24 ur)</li>
+<li>df_cookie_consent — vaša izbira glede piškotkov; shranjena v brskalniku, dokler je ne izbrišete</li>
+<li>df_gclid, df_subid, df_utm_* in drugi parametri klika na oglas — shranjeni v lokalni shrambi brskalnika za pripisovanje naročil</li>
+<li>df_cashbolt_submit — piškotek (2 uri), ki potrjuje, da je bil naročilni obrazec poslan</li>
 </ul>
-<h2>3. Piškotki za analitiko in trženje (potrebno soglasje)</h2>
-<p>Samo z vašim izrecnim soglasjem uporabljamo piškotke tretjih oseb za analitiko, trženje in ponovno trženje prek:</p>
-<ul>
-<li>Meta (Facebook) Pixel — za merjenje učinkovitosti naših oglaševalskih kampanj in ustvarjanje občinstva za ponovno trženje. Meta politika zasebnosti: facebook.com/policy.php</li>
-<li>Google Analytics — za anonimno analizo prometa. Politika zasebnosti: policy.google.com/privacy</li>
-<li>Google Ads — za sledenje konverzijam in ponovno trženje</li>
-</ul>
-<p>Ti piškotki se namestijo samo po izrecnem soglasju uporabnika prek pasice za piškotke, ki se prikaže ob vašem prvem obisku.</p>
+<h2>3. Oglaševanje (samo s soglasjem)</h2>
+<p>Uporabljamo Google Ads (oznaka AW-18358316754) za merjenje oglasov. Piškotki za oglaševanje se uporabijo šele po vašem soglasju (Google Consent Mode v2, privzeto zavrnjeno). Pred soglasjem lahko Google prejme signale brez piškotkov.</p>
+<p>Pisave nalagamo iz storitve Google Fonts, kar pomeni zahtevek k tretji osebi.</p>
 <h2>4. Kako upravljati s piškotki</h2>
-<p>Piškotke lahko sprejmete ali zavrnete prek pasice, prikazane ob vašem prvem obisku. Prav tako lahko kadar koli spremenite svoje nastavitve v nastavitvah brskalnika:</p>
-<ul>
-<li>Google Chrome</li>
-<li>Mozilla Firefox</li>
-<li>Safari</li>
-<li>Microsoft Edge</li>
-</ul>
+<p>V pasici ob prvem obisku lahko izberete »Sprejmi vse«, »Zavrni vse« ali »Nastavitve«. Izbiro lahko kadar koli spremenite z gumbom »Nastavitve piškotkov« v nogi strani. Piškotke lahko izbrišete tudi v nastavitvah brskalnika.</p>
 <h2>5. Posledice zavrnitve</h2>
-<p>Zavrnitev netehničnih piškotkov ne vpliva na uporabnost spletnega mesta ali vašo zmožnost dokončanja naročila. Onemogočene bodo samo funkcije analitike in trženja.</p>
+<p>Zavrnitev netehničnih piškotkov ne vpliva na uporabnost spletnega mesta ali vašo zmožnost dokončanja naročila. Onemogočeno bo samo merjenje oglasov.</p>
 <h2>6. Vaše pravice</h2>
-<p>Za vse pravice v zvezi z osebnimi podatki, zbranimi s piškotki, glejte našo Politiko zasebnosti.</p>
+<p>Za vse pravice v zvezi z osebnimi podatki, zbranimi s piškotki, glejte našo <a href="/si/privacy-policy.html">Politiko zasebnosti</a>.</p>
 <h2>7. Kontakt</h2>
 <p>Za vprašanja o našem pravilniku o piškotkih ali za uveljavljanje vaših pravic: info@gadgetspothub.com</p>
 </div>
@@ -85,7 +86,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Vse pravice pridržane. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="sl" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Nekatere slike na tej strani so bile ustvarjene ali spremenjene s pomočjo umetne inteligence in se uporabljajo izključno v ponazoritvene namene. Morda ne prikazujejo verodostojno dejanskega videza, velikosti, barv, lastnosti ali zmogljivosti izdelka.</p></footer>
 </body>
 </html>

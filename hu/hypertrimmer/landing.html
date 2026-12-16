@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,15 +24,12 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HyperTrimmer™ 3000 — Akkumulátoros 4 az 1-ben fűkasza</title>
-<meta name="description" content="HyperTrimmer™ 3000: 3000 W-os szénkefe nélküli motorral és dupla 60 V-os lítium-ion akkumulátorral (akár 12 óra üzemidő, mindössze 1,2 kg). Vágja a magas füvet, bozótot és szegélyeket vezeték és benzin nélkül. Utánvétes fizetés, ingyenes szállítás 24/48h.">
+<title>HyperTrimmer™ 3000 — Akkumulátoros fűkasza 3 vágófejjel</title>
+<meta name="description" content="HyperTrimmer™ 3000: Akkumulátoros fűkasza két akkumulátorral, töltővel és három cserélhető vágófejjel. Utánvétes fizetés.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#16a34a">
 <link rel="canonical" href="https://gadgetspothub.com/hu/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="it" href="https://gadgetspothub.com/it/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="es" href="https://gadgetspothub.com/es/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="fr" href="https://gadgetspothub.com/fr/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="de" href="https://gadgetspothub.com/de/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="en" href="https://gadgetspothub.com/en/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="cs" href="https://gadgetspothub.com/cz/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="sk" href="https://gadgetspothub.com/sk/hypertrimmer/landing.html">
@@ -29,14 +38,13 @@
 <link rel="alternate" hreflang="x-default" href="/">
 <meta property="og:type" content="product">
 <meta property="og:title" content="HyperTrimmer™ 3000">
-<meta property="og:description" content="3000 W-os szénkefe nélküli fűkasza dupla 60 V-os akkumulátorral (12h üzemidő, 1,2 kg). Vágja a magas füvet és bozótot vezeték nélkül. Utánvétes fizetés.">
+<meta property="og:description" content="Akkumulátoros fűkasza két akkumulátorral, töltővel és három cserélhető vágófejjel. Utánvétes fizetés.">
 <meta property="og:image" content="https://gadgetspothub.com/assets/img/products/hypertrimmer/hero.png">
 <meta property="og:url" content="https://gadgetspothub.com/hu/hypertrimmer/landing.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/webp" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://connect.facebook.net">
 <link rel="preload" as="image" href="/assets/img/products/hypertrimmer/hero.png" fetchpriority="high">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap">
 <link rel="stylesheet" href="/assets/css/variables.css">
@@ -49,7 +57,7 @@
   "@type": "Product",
   "name": "HyperTrimmer™ 3000",
   "image": "https://gadgetspothub.com/assets/img/products/hypertrimmer/hero.png",
-  "description": "Fűkasza és bozótvágó 3000 W-os szénkefe nélküli motorral és dupla 60 V-os lítium-ion akkumulátorral (6 óra üzemidő akkumulátoronként). Mindössze 1,2 kg, teleszkópos nyél és 180°-ban forgatható fej. 4 az 1-ben rendszer cserélhető vágófejekkel.",
+  "description": "Akkumulátoros fűkasza két akkumulátorral, töltővel és három cserélhető vágófejjel. Utánvétes fizetés.",
   "brand": { "@type": "Brand", "name": "HyperTrimmer" },
   "offers": {
     "@type": "Offer",
@@ -115,10 +123,10 @@ window.SITE_CONFIG = {
 <section class="hero-headline">
   <div class="container">
     
-    <h1 class="hero-headline__title">Hogyan porlaszthatja a gazt, vastag bozótot és gondozhatja a kert szegélyeit fele annyi idő alatt, egy 18 kg-os fűnyíró súlya nélkül <em>(egy mindössze 1,2 kg-os hármas vágórendszerrel)</em></h1>
-    <p class="hero-headline__subtitle">Több mint <strong>4 000 kerttulajdonos</strong> hagyta már el a régi benzinmotorokat a HyperTrimmer kedvéért: az új és erőteljes vezeték nélküli, dupla akkumulátoros megoldás. Fedezze fel a titkot, hogyan vághat pontosan ott, ahol a régi fűnyírója megadja magát, és kényelmesen fizessen a futárnak. <strong>Olvasson tovább…</strong></p>
+    <h1 class="hero-headline__title">Akkumulátoros fűkasza fűhöz, gazhoz és kerti szegélyekhez <em>(három cserélhető vágófejjel)</em></h1>
+    <p class="hero-headline__subtitle">Benzin és vezeték nélkül, két akkumulátorral és töltővel. Fizetés a futárnak utánvéttel.</p>
     <div class="hero-headline__image">
-      <img src="/assets/img/products/hypertrimmer/hero.png" alt="HyperTrimmer 3000 — akkumulátoros fűkasza 60V szénkefe nélküli 3000W motorral, dupla lítium-ion akkumulátorral, 3 cserélhető vágófejjel és ergonomikus hevederrel" title="HyperTrimmer™ 3000 — Teljes akkumulátoros fűkasza szett" width="520" height="400" loading="eager" fetchpriority="high" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+      <img src="/assets/img/products/hypertrimmer/hero.png" alt="HyperTrimmer 3000 — akkumulátoros fűkasza cserélhető vágófejekkel" title="HyperTrimmer™ 3000 — akkumulátoros fűkasza szett" width="520" height="400" loading="eager" fetchpriority="high" decoding="async">
     </div>
   </div>
 </section>
@@ -135,7 +143,7 @@ window.SITE_CONFIG = {
     <div class="price-discount__cards">
       <div class="price-card">
         <span class="price-card__icon" aria-hidden="true">🚚</span>
-        <span class="price-card__text"><strong>Ingyenes szállítás</strong> 24 órán belül</span>
+        <span class="price-card__text"><strong>Ingyenes szállítás</strong> 24–48 órán belül</span>
       </div>
       <div class="price-card">
         <span class="price-card__icon" aria-hidden="true">💵</span>
@@ -143,7 +151,7 @@ window.SITE_CONFIG = {
       </div>
       <div class="price-card">
         <span class="price-card__icon" aria-hidden="true">🛡️</span>
-        <span class="price-card__text"><strong>Garancia</strong> 2 év</span>
+        <span class="price-card__text"><strong>Törvényes garancia</strong> 2 év</span>
       </div>
     </div>
   </div>
@@ -152,29 +160,22 @@ window.SITE_CONFIG = {
 <!-- 5. BULLET POINTS -->
 <section class="bullet-points container">
   <ul class="bullet-list-checkmark">
-    <li><strong>3000 W-os szénkefe nélküli motor</strong> — vágja a magas füvet, vastag bozótot és sűrű növényzetet anélkül, hogy elveszítené az erejét</li>
-    <li><strong>2 db 60 V-os lítium-ion akkumulátor</strong> mellékelve — <strong>akkumulátoronként 6 óra üzemidő</strong> (összesen akár 12 óra), egész nap dolgozzon megállás nélkül</li>
-    <li><strong>3 cserélhető vágórendszer</strong> — nylonszál, fémkés és körfűrész minden munkához</li>
-    <li>Mindössze <strong>1,2 kg</strong>, <strong>teleszkópos nyél</strong> és <strong>180°-ban forgatható fej</strong> — maximális kényelem és mozgásszabadság órákon át tartó használat után is</li>
-    <li><strong>Eco-Power Nulla Kibocsátás</strong> — nincsenek mérgező füstök, nincs benzin, csak tiszta energia az egészséges kertért és a teljes kényelemért</li>
-    <li>Tökéletes <strong>szegélyekhez, kerítésekhez, kocsifelhajtókhoz és sarkokhoz</strong> — odaér, ahová egy normál fűnyíró nem tud</li>
-    <li>Ergonomikus heveder + növényvédő mellékelve — elosztja a súlyt és védi a virágokat és a dekorációkat</li>
-  </ul>
+      <li><strong>Szénkefe nélküli motor</strong> fűhöz, bozóthoz és sűrű növényzethez</li>
+      <li><strong>2 db lítium-ion akkumulátor</strong> és töltő a csomagban</li>
+      <li><strong>3 cserélhető vágófej</strong> — nylonszál, fémkés és körfűrész</li>
+      <li><strong>Teleszkópos nyél</strong> és <strong>forgatható fej</strong></li>
+      <li><strong>Akkumulátoros működés</strong> — nem kell benzin, nincs kipufogógáz</li>
+      <li>Alkalmas <strong>szegélyekhez, kerítésekhez, kocsifelhajtókhoz és sarkokhoz</strong></li>
+      <li>Heveder és növényvédő mellékelve</li>
+    </ul>
 </section>
 
 <!-- 7. FORM 1 -->
 <section class="form-1" id="form-1">
   <div class="container">
     <div class="cod-form">
-      <h2 class="cod-form__title">FEJEZZE BE A RENDELÉST 30 MÁSODPERC ALATT</h2>
-      <p class="cod-form__subtitle">Töltse ki az alábbi űrlapot. 1 órán belül felvesszük Önnel a kapcsolatot a kézbesítés és a cím megerősítéséhez.</p>
-      <ul class="cod-form__social-proof" aria-live="polite">
-        <li class="cod-form__social-proof-item cod-form__social-proof-item--neutral">
-          <span class="cod-form__social-proof-icon" aria-hidden="true">👁</span>
-          <span>Jelenleg <strong>338 ember</strong> nézi ezt a terméket</span>
-        </li>
-        
-      </ul>
+      <h2 class="cod-form__title">ADJA LE RENDELÉSÉT</h2>
+      <p class="cod-form__subtitle">Töltse ki az alábbi űrlapot. Felvesszük Önnel a kapcsolatot a kézbesítés és a cím megerősítéséhez.</p>
       <form class="tm-order-form" action="https://offers.supertrendaffiliateprogram.com/forms/html/" method="post">
         <label for="name">Név És Vezetéknév:*</label>
         <input id="name" type="text" name="name" autocomplete="name" placeholder="Pl. Kovács János" required><br>
@@ -208,15 +209,12 @@ window.SITE_CONFIG = {
     <div class="feature-benefit__inner">
       <div>
         <span class="feature-benefit__label">1. tulajdonság</span>
-        <h2 class="feature-benefit__title">Dupla 60 V-os lítium-ion akkumulátor <em>(Folyamatos teljesítmény, 100% környezetbarát)</em></h2>
-        <p class="feature-benefit__text">A régi benzinmotorok <strong>piszkos keveréket</strong> igényelnek, mérgezik Önt a <strong>kipufogógázokkal</strong>, és folyamatos és költséges karbantartásra kényszerítik. A HyperTrimmer teljesen elektromos <strong>dupla 60 V-os lítium-ion akkumulátorral</strong>: <strong>akkumulátoronként 6 óra üzemidő</strong>, összesen akár <strong>12 óra</strong> megszakítás nélküli munka. Több ezer forintot spórolhat üzemanyagon, és élvezheti a csendes és nyugtató vágást, amely soha nem zavarja meg a szomszédság nyugalmát.</p>
+        <h2 class="feature-benefit__title">Két lítium-ion akkumulátor</h2>
+        <p class="feature-benefit__text">A HyperTrimmer elektromos, <strong>két lítium-ion akkumulátorral</strong> működik: nem kell benzint keverni, és nincs kipufogógáz.</p>
       </div>
-      <figure class="feature-benefit__image">
-        <video src="/assets/img/products/hypertrimmer/feature-1.mp4" width="540" height="400" autoplay muted loop playsinline preload="metadata" poster="/assets/img/products/hypertrimmer/hero.png" aria-label="HyperTrimmer 3000 működés közben dupla 60 V-os lítium-ion akkumulátorral — nincs benzin, nincsenek kipufogógázok, csendes és környezetbarát vágás" title="Videó — HyperTrimmer 3000 dupla 60 V-os akkumulátorral"></video>
-      </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most — 48 órán belül megkapja</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most</a>
     </div>
   </div>
 </section>
@@ -228,14 +226,14 @@ window.SITE_CONFIG = {
       <div>
         <span class="feature-benefit__label">2. tulajdonság</span>
         <h2 class="feature-benefit__title">3 cserélhető vágófej — egy szerszám mindenre</h2>
-        <p class="feature-benefit__text"><strong>Nylonszál</strong> fűhöz és finom szegélyekhez. <strong>3 hegyű kés</strong> magas fűhöz és gazhoz. <strong>Fém körfűrész</strong> bozóthoz és 2 cm-ig terjedő ágakhoz. A fejet 30 másodperc alatt cseréli szerszám nélkül: egy termék helyettesít 3 különböző gépet.</p>
+        <p class="feature-benefit__text"><strong>Nylonszál</strong> fűhöz és finom szegélyekhez. <strong>3 hegyű kés</strong> magas fűhöz és gazhoz. <strong>Fém körfűrész</strong> bozóthoz és vékony ágakhoz. A vágófej a feladathoz igazítva cserélhető.</p>
       </div>
       <figure class="feature-benefit__image">
-        <img src="/assets/img/products/hypertrimmer/feature-2.png" alt="HyperTrimmer 3000 — 3 az 1-ben rendszer cserélhető vágófejekkel: nylonszál, 3 hegyű kés és fém körfűrész minden növényzethez" title="HyperTrimmer 3000 — 3 cserélhető vágófej (szál, kés, fűrész)" width="540" height="400" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+        <img src="/assets/img/products/hypertrimmer/feature-2.png" alt="HyperTrimmer 3000 — 3 az 1-ben rendszer cserélhető vágófejekkel: nylonszál, 3 hegyű kés és fém körfűrész minden növényzethez" title="HyperTrimmer 3000 — 3 cserélhető vágófej (szál, kés, fűrész)" width="540" height="400" loading="lazy" decoding="async">
       </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most — 48 órán belül megkapja</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most</a>
     </div>
   </div>
 </section>
@@ -246,42 +244,12 @@ window.SITE_CONFIG = {
     <div class="feature-benefit__inner">
       <div>
         <span class="feature-benefit__label">3. tulajdonság</span>
-        <h2 class="feature-benefit__title">Sebészi vágás 8 800 fordulat/perccel <em>— A szegélyeket 70%-kal kevesebb idő alatt</em></h2>
-        <p class="feature-benefit__text">Porlasztja a makacs füvet a <strong>virágágyások, falak és kerítések</strong> körül egyetlen tiszta menetben. A <strong>teleszkópos nyélnek</strong> és a <strong>180°-ban forgatható fejnek</strong> köszönhetően <strong>több mint 50 méternyi kerületet</strong> dolgozhat fel anélkül, hogy térdelnie kellene vagy régi kézi ollót használna, csökkentve a munkaidőt <strong>70%-kal</strong>, és egy mindössze <strong>1,2 kg</strong> súlyú szerszámot kezelve egy kézzel!</p>
+        <h2 class="feature-benefit__title">Szegélyek formázása</h2>
+        <p class="feature-benefit__text">Nyírja a füvet a <strong>virágágyások, falak és kerítések</strong> mentén. A <strong>teleszkópos nyél</strong> és a <strong>forgatható fej</strong> segít a nehezen elérhető helyeken.</p>
       </div>
-      <figure class="feature-benefit__image">
-        <video src="/assets/img/products/hypertrimmer/feature-3.mp4" width="540" height="400" autoplay muted loop playsinline preload="metadata" poster="/assets/img/products/hypertrimmer/hero.png" aria-label="HyperTrimmer 3000 — sebészi pontosságú vágás a szegélyek mentén 8 800 fordulat/perccel teleszkópos nyéllel és 180°-ban forgatható fejjel" title="Videó — Szegélyek formázása HyperTrimmer 3000-rel"></video>
-      </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most — 48 órán belül megkapja</a>
-    </div>
-  </div>
-</section>
-
-<!-- 13. COMPETITOR DESTRUCTION -->
-<section class="competitor-destruction">
-  <div class="container">
-    <h2 class="section__title">HyperTrimmer™ 3000 vs hagyományos benzines fűkasza</h2>
-    <p class="section__subtitle">Miért váltanak egyre több kertészek akkumulátorra</p>
-    <div class="competitor-destruction__table-wrap">
-      <table class="competitor-table">
-        <thead>
-          <tr>
-            <th>Benzines fűkasza</th>
-            <th class="is-winner">HyperTrimmer™ 3000</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td class="is-bad">❌ 7–9 kg súlyú, 1 óra után tönkretett hát</td><td class="is-good">✅ Mindössze 1,2 kg, órákon át dolgozhat fáradtság nélkül</td></tr>
-          <tr><td class="is-bad">❌ Zaj 95+ dB, fülvédőt kell viselni</td><td class="is-good">✅ Csendes, bármilyen időpontban dolgozhat</td></tr>
-          <tr><td class="is-bad">❌ Benzin + olaj + folyamatos karbantartás</td><td class="is-good">✅ 2 db 60 V-os lítium-ion akkumulátor, 6 óra folyamatos munka mindegyikkel</td></tr>
-          <tr><td class="is-bad">❌ Nehéz hidegen indítani, szeszélyes motor</td><td class="is-good">✅ Azonnali indítás ravasszal</td></tr>
-          <tr><td class="is-bad">❌ Csak egy vágófej (szál)</td><td class="is-good">✅ 3 cserélhető fej 30 másodperc alatt</td></tr>
-          <tr><td class="is-bad">❌ Ár: 90 000–160 000 Ft + éves üzemanyag</td><td class="is-good">✅ 29.999 Ft minden benne, nincs éves költség</td></tr>
-          <tr><td class="is-bad">❌ Szennyezi, néhány városi övezetben tilos</td><td class="is-good">✅ Nulla kibocsátás, bárhol használható</td></tr>
-        </tbody>
-      </table>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most</a>
     </div>
   </div>
 </section>
@@ -302,7 +270,7 @@ window.SITE_CONFIG = {
         <div class="limited-offer__trust">
           <div class="limited-offer__trust-card">
             <span class="limited-offer__trust-icon" aria-hidden="true">🚚</span>
-            <span>Gyors szállítás 24 órán belül</span>
+            <span>Szállítás 24–48 órán belül</span>
           </div>
           <div class="limited-offer__trust-card">
             <span class="limited-offer__trust-icon" aria-hidden="true">💳</span>
@@ -310,7 +278,7 @@ window.SITE_CONFIG = {
           </div>
           <div class="limited-offer__trust-card">
             <span class="limited-offer__trust-icon" aria-hidden="true">🛡️</span>
-            <span>2 év garancia</span>
+            <span>2 év törvényes garancia</span>
           </div>
         </div>
       </div>
@@ -326,24 +294,24 @@ window.SITE_CONFIG = {
 <section class="package-content">
   <div class="container">
     <h2 class="section__title">Mit talál a HyperTrimmer™ 3000 csomagban</h2>
-    <p class="section__subtitle">Minden benne — 5 perc alatt használatra kész</p>
+    <p class="section__subtitle">A csomag tartalma</p>
     <div class="package-content__inner">
       <figure class="package-content__image">
-        <img src="/assets/img/products/hypertrimmer/package.png" alt="HyperTrimmer 3000 csomag teljes tartalma: gép, 2 db 60 V-os lítium-ion akkumulátor, gyors töltő, 3 vágófej (szál, kés, fűrész), ergonomikus heveder, kesztyű, szemüveg és kézikönyv" title="Mit talál a HyperTrimmer 3000 csomagban" width="640" height="480" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+        <img src="/assets/img/products/hypertrimmer/package.png" alt="HyperTrimmer 3000 csomag teljes tartalma: gép, 2 db lítium-ion akkumulátor, töltő, 3 vágófej (szál, kés, fűrész), ergonomikus heveder, kesztyű, szemüveg és kézikönyv" title="Mit talál a HyperTrimmer 3000 csomagban" width="640" height="480" loading="lazy" decoding="async">
       </figure>
       <ul class="package-content__list">
-        <li><strong>1× HyperTrimmer™ 3000</strong> — gépház 3000 W-os szénkefe nélküli motorral, teleszkópos nyéllel és 180°-ban forgatható fejjel (mindössze 1,2 kg)</li>
-        <li><strong>2× 60 V-os lítium-ion akkumulátor</strong> (6 óra üzemidő mindegyikkel, összesen akár 12 óra)</li>
-        <li><strong>1× gyors töltő</strong></li>
+        <li><strong>1× HyperTrimmer™ 3000</strong> — gépház szénkefe nélküli motorral, teleszkópos nyéllel és forgatható fejjel</li>
+        <li><strong>2× lítium-ion akkumulátor</strong></li>
+        <li><strong>1× töltő</strong></li>
         <li><strong>1× orsó nylonszállal</strong> (fűhöz és szegélyekhez)</li>
         <li><strong>1× 3 hegyű kés</strong> acélból (gazhoz és magas fűhöz)</li>
         <li><strong>1× fém körfűrész</strong> (bozóthoz és ágakhoz)</li>
         <li><strong>1× ergonomikus heveder</strong> párnázással</li>
         <li><strong>1× integrált védelem</strong> növényekhez és virágokhoz</li>
-        <li class="is-bonus"><strong>1× pár munkakesztyű</strong> <em>(ajándék)</em></li>
-        <li class="is-bonus"><strong>1× védőszemüveg</strong> <em>(ajándék)</em></li>
+        <li><strong>1× pár munkakesztyű</strong></li>
+        <li><strong>1× védőszemüveg</strong></li>
         <li><strong>1× magyar nyelvű használati útmutató</strong> + szerelőkulcs</li>
-        <li class="is-bonus"><strong>Hivatalos 24 hónapos garancia</strong> mellékelve</li>
+        <li><strong>2 év törvényes garancia</strong></li>
       </ul>
       <div class="package-content__price">
         <div class="price-anchor">
@@ -352,7 +320,7 @@ window.SITE_CONFIG = {
           
         </div>
         <div class="section-cta section-cta--tight">
-          <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most — 48 órán belül megkapja</a>
+          <a href="#form-2" class="cta-button cta-button--orange">⚡ Rendeljen most</a>
         </div>
       </div>
     </div>
@@ -364,7 +332,7 @@ window.SITE_CONFIG = {
   <div class="container">
     <div class="cod-form">
       <h2 class="cod-form__title">⚡ RENDELJEN MOST — KÉZBESÍTÉS 24/48H</h2>
-      <p class="cod-form__subtitle">Töltse ki az alábbi űrlapot. 1 órán belül felvesszük Önnel a kapcsolatot a kézbesítés és a cím megerősítéséhez.</p>
+      <p class="cod-form__subtitle">Töltse ki az alábbi űrlapot. Felvesszük Önnel a kapcsolatot a kézbesítés és a cím megerősítéséhez.</p>
       <form class="tm-order-form" action="https://offers.supertrendaffiliateprogram.com/forms/html/" method="post">
         <label for="name2">Név És Vezetéknév:*</label>
         <input id="name2" type="text" name="name" autocomplete="name" placeholder="Pl. Kovács János" required><br>
@@ -388,37 +356,24 @@ window.SITE_CONFIG = {
   </div>
 </section>
 
-<!-- 17. INCENTIVE BADGES 2 -->
-<section class="incentive-badges-2">
-  <div class="container">
-    <h2>⏰ UTOLSÓ LEHETŐSÉG — Az ajánlat ma jár le</h2>
-    <p>A bevezető ár <strong>29.999 Ft</strong> csak a készlet erejéig érvényes. Utána az ár visszaáll 59.998 Ft-ra. Ne hagyja ki a lehetőséget — erősítse meg rendelését most, és kapja meg 24/48 órán belül.</p>
-  </div>
-</section>
-
 <!-- 18. GUARANTEE BADGES 2 -->
 <section class="guarantee-badges-2">
   <div class="container">
     <div class="guarantee-badges__grid">
       <div class="guarantee-badges__item">
-        <span class="guarantee-badges__icon">✅</span>
-        <span class="guarantee-badges__title">Elégedett vagy pénzvisszafizetés</span>
-        <span class="guarantee-badges__sub">30 nap meggondolásra</span>
+        <span class="guarantee-badges__icon">↩️</span>
+        <span class="guarantee-badges__title">30 napos visszaküldés</span>
+        <span class="guarantee-badges__sub">30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</span>
       </div>
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">🔒</span>
-        <span class="guarantee-badges__title">Biztonságos vásárlás</span>
-        <span class="guarantee-badges__sub">GDPR-védett adatok</span>
-      </div>
-      <div class="guarantee-badges__item">
-        <span class="guarantee-badges__icon">📞</span>
-        <span class="guarantee-badges__title">Magyar nyelvű ügyfélszolgálat</span>
-        <span class="guarantee-badges__sub">Magyar operátorok 7/7</span>
+        <span class="guarantee-badges__title">Adatvédelem</span>
+        <span class="guarantee-badges__sub">Adatkezelés a GDPR szerint</span>
       </div>
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">🛡️</span>
-        <span class="guarantee-badges__title">Hivatalos garancia</span>
-        <span class="guarantee-badges__sub">24 hónap gyári hibákra</span>
+        <span class="guarantee-badges__title">Törvényes garancia</span>
+        <span class="guarantee-badges__sub">2 év</span>
       </div>
     </div>
   </div>
@@ -434,20 +389,16 @@ window.SITE_CONFIG = {
         <div class="faq-accordion__body">Igen, az utánvétes fizetés a szabványos módszerünk. Amikor megérkezik a futár, készpénzben fizeti ki a rendelés összegét. Nincs előleg, nincs kártya. Biztonságosabb így: látja a terméket, mielőtt fizetne érte.</div>
       </details>
       <details>
-        <summary>Mennyi ideig tart valójában az akkumulátor?</summary>
-        <div class="faq-accordion__body">Minden 60 V-os lítium-ion akkumulátor <strong>akár 6 óra üzemidőt</strong> kínál teljesen feltöltve, így a 2 mellékelt akkumulátorral akár <strong>12 óra teljes munkaidő</strong>. Intenzív használatnál (magas fű, bozót) minden akkumulátor körülbelül 4 óra valós időt fed le. A gyors töltő körülbelül 60 perc alatt feltölti az akkumulátort, így mindig válthatja őket.</div>
-      </details>
-      <details>
         <summary>Működik gazon és nagy bozóton is?</summary>
-        <div class="faq-accordion__body">Igen. A vágófej cseréjével (3 hegyű kés vagy fém fűrész) 2 cm átmérőjű ágakat, gazt, csalánt és tüskét is vág. A 60 V-os akkumulátorokkal táplált 3000 W-os szénkefe nélküli motor terhelés alatt is állandó teljesítményt tart fenn.</div>
+        <div class="faq-accordion__body">Igen. A vágófej cseréjével (3 hegyű kés vagy körfűrész) gazt, bozótot és vékony ágakat is vág.</div>
       </details>
       <details>
         <summary>Ha nem vagyok elégedett, visszaküldhetem?</summary>
-        <div class="faq-accordion__body">Természetesen. 30 napja van a kézbesítéstől, hogy visszaküldje, ha nem elégedett. Ingyenes visszaküldés, teljes visszatérítés. Nincs kérdés, nincs büntetés. Hivatalos 24 hónapos garancia gyári hibákra.</div>
+        <div class="faq-accordion__body">30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</div>
       </details>
       <details>
         <summary>Biztonságban vannak a személyes adataim?</summary>
-        <div class="faq-accordion__body">Abszolút igen. Az Ön adatait csak a kézbesítés intézésére és a megerősítésre használjuk. Nincs spam, nincs telemarketing, nincs harmadik féltől származó átadás. GDPR-kompatibilis. <a href="/hu/privacy-policy.html">Adatvédelmi szabályzatunkat</a> a láblécben találja.</div>
+        <div class="faq-accordion__body">Adatait a rendelés teljesítéséhez használjuk; a részleteket az <a href="/hu/privacy-policy.html">Adatvédelmi szabályzatban</a> találja.</div>
       </details>
       <details>
         <summary>Mennyi időbe telik a kézbesítés?</summary>
@@ -455,7 +406,7 @@ window.SITE_CONFIG = {
       </details>
       <details>
         <summary>Hogyan erősíthetem meg a rendelést most?</summary>
-        <div class="faq-accordion__body">Nagyon egyszerű. <a href="#form-1">Töltse ki a fenti űrlapot</a> névvel, telefonszámmal és címmel. Operátorunk 1 órán belül felhívja a megerősítéshez. Megkapja a HyperTrimmer™ 3000-t 24/48h alatt és csak a kézbesítéskor fizet. <a href="#form-2"><strong>✓ MEGERŐSÍTÉS MOST</strong></a></div>
+        <div class="faq-accordion__body">Nagyon egyszerű. <a href="#form-1">Töltse ki a fenti űrlapot</a> névvel, telefonszámmal és címmel. Operátorunk felhívja a megerősítéshez. A kézbesítés a visszaigazolás után 24–48 munkaórán belül történik, és csak átvételkor fizet. <a href="#form-2"><strong>✓ MEGERŐSÍTÉS MOST</strong></a></div>
       </details>
     </div>
   </div>

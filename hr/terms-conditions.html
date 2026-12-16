@@ -2,6 +2,18 @@
 
 <html lang="hr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -22,7 +34,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
+<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo pohranu nužnu za rad stranice i, samo uz vaš pristanak, Google Ads kolačiće za mjerenje oglasa.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -40,22 +52,21 @@
 <h2>2. Proizvodi i cijene</h2>
 <p>Cijene na web stranici su u eurima i uključuju PDV. Cijene vrijede u trenutku narudžbe. Prodavatelj zadržava pravo promjene cijena u bilo koje vrijeme bez prethodne najave; međutim, primijenjena cijena je ona prikazana u trenutku podnošenja narudžbe.</p>
 <h2>3. Proces naručivanja</h2>
-<p>Kupac vrši narudžbu ispunjavanjem obrasca na web stranici. Narudžbu potvrđuje telefonski unutar 24 radna sata od strane jednog od naših operatera. Telefonska potvrda sastavni je dio procesa kupnje.</p>
+<p>Kupac vrši narudžbu ispunjavanjem obrasca na web stranici. Narudžbu telefonski potvrđuje jedan od naših operatera. Telefonska potvrda sastavni je dio procesa kupnje.</p>
 <h2>4. Plaćanje — pouzećem</h2>
 <p>Plaćanje se vrši gotovinom prilikom dostave proizvoda (COD). Kupac plaća direktno kuriru cijeli iznos narudžbe kada primi paket. Nije potrebno plaćanje unaprijed.</p>
 <h2>5. Isporuka</h2>
-<p>Dostava se vrši unutar 24-48 radnih sati nakon telefonske potvrde narudžbe. Dostava je besplatna u svim europskim zemljama. Prodavatelj ne odgovara za kašnjenja uzrokovana dostavljačem ili višom silom.</p>
+<p>Dostava se vrši unutar 24-48 radnih sati nakon telefonske potvrde narudžbe. Dostava se odnosi na 18 europskih zemalja u koje dostavljamo i besplatna je. Prodavatelj ne odgovara za kašnjenja uzrokovana dostavljačem ili višom silom.</p>
 <h2>6. Pravo na odustanak</h2>
-<p>Sukladno EU Direktivi o pravima potrošača (2011/83/EU) i talijanskoj zakonskoj uredbi 206/2005, potrošač ima pravo odustati od ugovora u roku od 14 dana od dana primitka proizvoda, bez navođenja razloga. Netmart LLC dobrovoljno produljuje ovo razdoblje na 30 dana. Za ostvarivanje prava na odustajanje pišite na info@gadgetspothub.com.</p>
+<p>Sukladno EU Direktivi o pravima potrošača (2011/83/EU), potrošač ima pravo odustati od ugovora u roku od 14 dana od dana primitka proizvoda, bez navođenja razloga. Netmart LLC dobrovoljno produljuje ovo razdoblje na 30 dana. Za ostvarivanje prava na odustajanje pišite na info@gadgetspothub.com.</p>
+<p>Povrat u roku od 30 dana; troškove povratne dostave snosi kupac, osim ako je proizvod neispravan.</p>
 <h2>7. Pravno jamstvo sukladnosti</h2>
-<p>Proizvodi su pokriveni 24-mjesečnim zakonskim jamstvom o sukladnosti prema člancima 128 i sljedećim talijanskim Zakonom o potrošačima. Jamstvo pokriva nedostatke sukladnosti koji postoje u trenutku isporuke.</p>
+<p>Proizvodi su pokriveni zakonskim jamstvom o sukladnosti u trajanju od 2 godine, u skladu s Direktivom (EU) 2019/771. Jamstvo pokriva nedostatke sukladnosti koji postoje u trenutku isporuke.</p>
 <h2>8. Ograničenje odgovornosti</h2>
-<p>Netmart LLC ne odgovara za štetu nastalu nepravilnom uporabom proizvoda, izmjenama koje je izvršio Kupac ili nepoštivanjem uputa za uporabu. Odgovornost Prodavatelja je u svakom slučaju ograničena na iznos narudžbe.</p>
+<p>Netmart LLC ne odgovara za štetu nastalu nepravilnom uporabom proizvoda, izmjenama koje je izvršio Kupac ili nepoštivanjem uputa za uporabu.</p>
 <h2>9. Mjerodavno pravo i nadležnost</h2>
 <p>Ovi uvjeti uređeni su pravom savezne države Delaware (Sjedinjene Američke Države), u kojoj Prodavatelj ima sjedište. Ako je Kupac potrošač s prebivalištem u Europskoj uniji, taj ga izbor mjerodavnog prava ne može lišiti zaštite koju mu pružaju prisilni propisi države njegova prebivališta ako su za njega povoljniji; ti propisi ostaju primjenjivi. Potrošač svoj zahtjev može ostvariti i pred sudom u mjestu svojeg prebivališta.</p>
-<h2>10. Mrežno rješavanje sporova (ODR)</h2>
-<p>U skladu s Uredbom (EU) 524/2013, obavještavamo vas da možete pristupiti europskoj platformi za online rješavanje sporova (ODR) na: ec.europa.eu/consumers/odr.</p>
-<h2>11. Kontakt</h2>
+<h2>10. Kontakt</h2>
 <p>Za sve upite: info@gadgetspothub.com</p>
 </div>
 </main>
@@ -77,7 +88,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Sva prava pridržana. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hr" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Neke slike na ovoj stranici izrađene su ili izmijenjene uz pomoć umjetne inteligencije i služe isključivo u ilustrativne svrhe. Možda ne prikazuju vjerno stvarni izgled, veličinu, boje, značajke ili performanse proizvoda.</p></footer>
 </body>
 </html>

@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,7 +24,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>T77 PRO — Desbrozadora a batería brushless | 74,00€</title>
-<meta name="description" content="T77 PRO™: corta, recorta y perfila con 2 baterías y motor brushless. 300 m² con una carga. Pago contra reembolso. Hoy 74,00€.">
+<meta name="description" content="T77 PRO™: desbrozadora a batería con 2 baterías y motor brushless. Pago contra reembolso. 74,00€.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://gadgetspothub.com/grass-trimmer-t77-pro-es/">
@@ -45,15 +57,13 @@ window.SITE_CONFIG = {
       </div>
 
       <h1>
-        300 m² de jardín con una sola carga.
+        Desbrozadora a batería con dos baterías incluidas.
         <span class="trim-green-highlight">
           Adiós para siempre a la gasolina, la mezcla y los tirones.
         </span>
       </h1>
 
-      <p class="trim-subtitle">
-        T77 PRO™: Corta, recorta y perfila con precisión milimétrica. Olvídate de las molestias de las herramientas viejas: con solo <b>1,2 kg</b> y la potencia de <b>2 baterías de iones de litio de 60V</b>, cuidar el césped se vuelve rápido y ligero. Pura potencia, cero obstáculos.
-      </p>
+      <p class="trim-subtitle">T77 PRO™: corta, recorta y perfila. Con 2 baterías de iones de litio, cuidas el césped sin gasolina y sin cables.</p>
 
       <div class="trim-hero__image mobile-only">
         <img decoding="async" src="/assets/img/products/t77pro/hero.webp" alt="T77 PRO Kit completo" width="1024" height="1024" fetchpriority="high">
@@ -87,7 +97,7 @@ window.SITE_CONFIG = {
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Motor brushless 3500W — dura 3 veces más.</strong>
+            <strong>Motor brushless.</strong>
             Ninguna pieza que se gaste, cero mantenimiento, cero mecánico. Enciende y funciona durante años.
           </div>
         </li>
@@ -103,17 +113,14 @@ window.SITE_CONFIG = {
         <li>
           <span>🔇</span>
           <div>
-            <strong>Solo 70 dB de ruido.</strong>
-            La desbrozadora de gasolina hace 95–105 dB. Trabajas a las 8 del sábado sin despertar a los vecinos.
+            <strong>Motor eléctrico.</strong>
+            Sin motor de explosión y sin humos de escape.
           </div>
         </li>
 
         <li>
           <span>💸</span>
-          <div>
-            <strong>Una recarga cuesta menos de 0,15 €</strong>
-            Adiós a los bidones de gasolina mezclada con aceite. El ahorro del primer mes ya cubre parte del kit.
-          </div>
+          
         </li>
       </ul>
 
@@ -123,7 +130,7 @@ window.SITE_CONFIG = {
 
       <div class="trim-trust">
         <span>💵 Pagas al recibir</span>
-        <span>↩️ 30 días de prueba</span>
+        <span>↩️ Devolución 30 días</span>
         <span>🚚 Entrega rápida</span>
       </div>
     </div>
@@ -158,14 +165,14 @@ window.SITE_CONFIG = {
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
         <strong>Compra protegida</strong><br>
-        Tus datos personales están protegidos al 100%
+        Tus datos se tratan según la Política de privacidad
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Garantía 2 años</strong><br>
-        Puedes devolverlo sin preocupaciones en 30 días
+        Devolución en 30 días: gastos de devolución a cargo del cliente, salvo producto defectuoso
       </div>
     </div>
   </div>
@@ -308,7 +315,7 @@ window.SITE_CONFIG = {
           <div class="t77bn-ic">⏱️</div>
           <h3>Se acabaron los fines de semana sacrificados en el jardín</h3>
           <p>Si la herramienta corre y no te obliga a parar sin cesar, cuidar el jardín deja de pesarte. Tienes 2 baterías y 4 cuchillas que se cambian al vuelo: pasas de un tipo de corte a otro sin parar a cargar ni a buscar otra herramienta.</p>
-          <div class="t77bn-hl">Un terreno de 300 m² listo en menos de una hora.</div>
+          <div class="t77bn-hl">Una sola herramienta para hierba, bordes y maleza.</div>
           <p>Cómo usas las horas que te quedan, lo decides tú.</p>
         </div>
       </div>
@@ -333,7 +340,7 @@ window.SITE_CONFIG = {
         <div class="t77bn-c">
           <div class="t77bn-ic">🔇</div>
           <h3>Corta a la hora que quieras. Sin disculparte con los vecinos.</h3>
-          <p>Estamos en 70 dB, como dos personas discutiendo con ganas. Un modelo de gasolina en marcha va entre 95 y 105 dB: prácticamente un martillo neumático.</p>
+          <p>Es una herramienta eléctrica, sin motor de explosión.</p>
           <div class="t77bn-hl">Empiezas a las 8 del sábado y dejas dormir a todo el edificio.</div>
           <p>T77 PRO te deja perfilar junto a los parterres sin cascos antirruido y sin protestas de nadie. Cuidar el jardín vuelve a ser un placer.</p>
         </div>
@@ -348,7 +355,7 @@ window.SITE_CONFIG = {
     <div class="t77bn-trust">
       <span>💵 Pagas cuando llega</span>
       <span>🚚 Entrega en 24/48h</span>
-      <span>↩️ Pruébalo 30 días</span>
+      <span>↩️ Devolución 30 días</span>
     </div>
 
   </div>
@@ -367,9 +374,7 @@ window.SITE_CONFIG = {
         Sin gastos extra. Sin sorpresas.
       </h2>
 
-      <p>
-        Abres el paquete, montas en 3 minutos y empiezas a cortar. No hace falta nada más.
-      </p>
+      <p>Abres el paquete, la montas y empiezas a cortar.</p>
     </div>
 
     <div class="kit-table">
@@ -380,27 +385,21 @@ window.SITE_CONFIG = {
       </div>
 
       <div class="kit-row">
-        <div class="kit-component">
-          ⚙️ Unidad central con motor brushless 21V
-        </div>
+        <div class="kit-component">⚙️ Unidad central con motor brushless</div>
         <div class="kit-benefit">
           Motor que no pide mantenimiento y aguanta años — el corazón de todo
         </div>
       </div>
 
       <div class="kit-row">
-        <div class="kit-component">
-          🔋 2 baterías LiPo de 21V incluidas
-        </div>
+        <div class="kit-component">🔋 2 baterías incluidas</div>
         <div class="kit-benefit">
           Mientras una está en uso, la otra se recarga — no paras nunca
         </div>
       </div>
 
       <div class="kit-row">
-        <div class="kit-component">
-          ⚡ Cargador rápido de 60–90 min
-        </div>
+        <div class="kit-component">⚡ Cargador</div>
         <div class="kit-benefit">
           La pones a cargar a mediodía y por la tarde vuelves a empezar
         </div>
@@ -410,9 +409,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🌿 Cabezal automático de hilo
         </div>
-        <div class="kit-benefit">
-          Perfecta en hierba alta y para bordes nítidos — hilo de 1,6 mm de medida universal
-        </div>
+        <div class="kit-benefit">Para hierba alta y bordes</div>
       </div>
 
       <div class="kit-row">
@@ -503,7 +500,7 @@ window.SITE_CONFIG = {
         </summary>
         <div class="faq-answer">
           La cuchilla de acero de 3 dientes nace para los trabajos duros: tocones, raíces y vegetación coriácea.
-          Con 21V y el motor brushless, T77 PRO da un par a la altura del uso doméstico más intenso.
+          T77 PRO está pensada para uso doméstico.
           Aquí no hay juguetes.
         </div>
       </details>
@@ -514,7 +511,7 @@ window.SITE_CONFIG = {
           <strong>+</strong>
         </summary>
         <div class="faq-answer">
-          Basta sustituir solo la batería de 21V, sin volver a comprar el kit entero.
+          Escríbenos a info@gadgetspothub.com para asistencia y garantía.
           El cuerpo está hecho para aguantar años: cambias solo la pieza necesaria, cuando hace falta.
         </div>
       </details>
@@ -535,10 +532,7 @@ window.SITE_CONFIG = {
           <span>¿Y si luego no me convence?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Puedes probarlo 30 días. Si por cualquier motivo no te convence,
-          pide el reembolso según las condiciones de devolución. No arriesgas nada.
-        </div>
+        <div class="faq-answer">30 días para la devolución; los gastos de devolución corren a cargo del cliente, salvo producto defectuoso.</div>
       </details>
 
     </div>
@@ -550,9 +544,7 @@ window.SITE_CONFIG = {
       <div>
         🚚 Entrega en 24/48h
       </div>
-      <div>
-        ↩️ Pruébalo 30 días
-      </div>
+      <div>↩️ Devolución 30 días</div>
     </div>
 
   </div>

@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="sk">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -41,13 +53,13 @@ window.SITE_CONFIG = {
 </head>
 <body>
 
-<div class="topbar">🔥 ZĽAVA 70 % + DOPRAVA ZADARMO — PLATBA NA DOBIERKU 🔥</div>
+<div class="topbar">DOPRAVA ZADARMO — PLATBA NA DOBIERKU</div>
 
 
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Rýchle doručenie do 24/48 hodín + Záruka spokojnosti alebo vrátenia peňazí</span>
+    <span class="gift-strip">🚚 Doručenie do 24/48 hodín</span>
     <h1>Prenosný <span class="hl">ochladzovač vzduchu</span> bez inštalácie: osvieži, zvlhčí a vyčistí vzduch — a v chlade fúka <span class="hl">teplý vzduch</span></h1>
     <p class="lead"><strong>GlacierAir™</strong> fúka vzduch cez navlhčený filter: vzduch je sviežejší, vlhší a zbavený prachu. Žiadne vŕtanie do steny a žiadna inštalácia. <strong>Automatický režim</strong>, filtre <strong>HEPA</strong> a tichý nočný režim — a platíte až pri doručení.</p>
     <div class="hero-image hero-image-mobile-only">
@@ -116,19 +128,6 @@ window.SITE_CONFIG = {
   </div>
 </section>
 
-<section class="why-block wrap">
-  <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-2.webp?v=20261007" alt="GlacierAir čistý vzduch s filtrami HEPA" loading="lazy"></div>
-    <div>
-      <div class="num-eyebrow">02 — Čistý a príjemne vlhký vzduch</div>
-      <h3>Filtre HEPA a automatický režim pre zdravý komfort</h3>
-      <div class="tag-row"><span class="tag">Filter HEPA</span><span class="tag">Aktívne uhlie</span><span class="tag">Auto režim</span></div>
-      <p><strong>Automatický režim</strong> sám prispôsobí rýchlosť ventilátora, takže sa o nič nemusíte starať. Filter <strong>HEPA</strong> a predfilter zachytávajú prach, alergény a znečisťujúce látky, voda v nádržke pritom vysušený vzduch zvlhčuje.</p>
-      <p class="italic">Umývateľné a opakovane použiteľné filtre na roky: žiadne priebežné náklady na výmenu.</p>
-    </div>
-  </div>
-</section>
-
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
     <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-3.webp?v=20261007" alt="GlacierAir tichý nočný režim" loading="lazy"></div>
@@ -153,7 +152,7 @@ window.SITE_CONFIG = {
     <tr><td>Funkcie</td><td>Len fúka</td><td class="win">Svieži vzduch, teplý vzduch, filtrácia</td></tr>
     <tr><td>Hluk</td><td>V noci často obťažuje</td><td class="win">Tichý nočný režim na najnižšiu rýchlosť</td></tr>
     <tr><td>Filtrácia</td><td>Bez filtra</td><td class="win">HEPA + umývateľné aktívne uhlie</td></tr>
-    <tr><td>Cena</td><td>Ventilátor, zvlhčovač a čističku kupujete zvlášť</td><td class="win">Len 99,00 € za jeden prístroj</td></tr>
+    
   </table>
 </section>
 
@@ -173,8 +172,8 @@ window.SITE_CONFIG = {
       <ul>
         <li><strong>1× GlacierAir</strong> prenosný odparovací ochladzovač vzduchu s funkciou teplého vzduchu</li>
         <li>Diaľkový ovládač + smart ovládanie cez aplikáciu</li>
-        <li>3× umývateľné predfiltre s aktívnym uhlím (2 zadarmo)</li>
-        <li>3× umývateľné filtre HEPA (2 zadarmo)</li>
+        <li>3× umývateľné predfiltre s aktívnym uhlím</li>
+        <li>3× umývateľné filtre HEPA</li>
         <li>Nádržka na vodu s ukazovateľom hladiny</li>
         <li>Manuál v slovenčine · Záruka 2 roky · Vrátenie 30 dní · Doprava 24/48 h na dobierku</li>
       </ul>
@@ -196,7 +195,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Môžem platiť na dobierku?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Áno. Platíte na dobierku kuriérovi, keď produkt dorazí domov. Pripravte si <strong>99,00 €</strong>.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Čo ak nebudem spokojný?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Máte 30 dní na vrátenie a plnú náhradu a navyše záruku 2 roky na prístroj. Náš zákaznícky servis vám pomôže s vrátením a podporou.</p></div></div>
+    <div class="faq-a">30 dní na vrátenie; náklady na vrátenie hradí zákazník, ak výrobok nie je chybný. Záruka 2 roky.</div></div>
 </section>
 
 <footer class="site-footer">

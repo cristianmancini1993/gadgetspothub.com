@@ -2,6 +2,18 @@
 
 <html lang="sl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Politika pošiljanja | gadgetspothub.com</title>
-<meta content="Brezplačna dostava v 24-48 urah, plačilo po povzetju po Evropi. Vse podrobnosti o naših rokih in načinih dostave." name="description"/>
+<meta content="Brezplačna dostava v 18 evropskih držav in plačilo po povzetju. Podrobnosti o rokih in načinu dostave." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -22,7 +34,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
+<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo shrambo, nujno za delovanje strani, in samo z vašim soglasjem piškotke Google Ads za merjenje oglasov.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -34,41 +46,32 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Politika pošiljanja</h1>
 <p class="policy-page__updated">Zadnja posodobitev: 2026</p>
-<p>Na <a href="/">gadgetspothub.com</a> je pošiljanje vedno brezplačno in hitro. Tukaj so vse podrobnosti o naši politiki dostave.</p>
+<p>Na <a href="/">gadgetspothub.com</a> je pošiljanje brezplačno. Tukaj so podrobnosti o naši politiki dostave.</p>
 <h2>1. Časi dostave</h2>
-<p>Dobava se izvrši v 24-48 delovnih urah po telefonski potrditvi naročila. Za manjše otoke in oddaljena območja lahko dostava traja do 3-5 delovnih dni.</p>
+<p>Dostava običajno traja 24–48 delovnih ur po telefonski potrditvi naročila; glede na namembni kraj lahko traja dlje.</p>
 <h2>2. Stroški pošiljanja</h2>
-<p>Pošiljanje je popolnoma brezplačno za vsa naročila, kamor koli v naših 18 oskrbovanih evropskih državah, brez minimalne vrednosti naročila.</p>
-<h2>3. Partnerski kurirji</h2>
-<p>Sodelujemo z najbolj zanesljivimi evropskimi kurirji:</p>
-<ul>
-<li>BRT (Bartolini)</li>
-<li>GLS</li>
-<li>DHL</li>
-<li>DPD</li>
-<li>Royal Mail (UK)</li>
-<li>InPost</li>
-</ul>
-<p>Kurirja izberemo glede na območje dostave in ga sporočimo stranki.</p>
+<p>Pošiljanje je brezplačno za vsa naročila v 18 evropskih državah, ki jih oskrbujemo, brez minimalne vrednosti naročila.</p>
+<h2>3. Kurirji</h2>
+<p>Pošiljko dostavi kurir, določen glede na namembno državo; ime kurirja in številko za sledenje sporočimo stranki.</p>
 <h2>4. Sledenje naročilu</h2>
-<p>Ko bo vaš paket poslan, boste prejeli SMS ali e-pošto s številko za sledenje, tako da lahko spremljate pošiljko v realnem času na spletni strani kurirja.</p>
+<p>Ko bo vaš paket poslan, boste prejeli SMS ali e-pošto s številko za sledenje, tako da lahko spremljate pošiljko na spletni strani kurirja.</p>
 <h2>5. Plačilo po povzetju</h2>
 <p>Plačilo se izvede v gotovini neposredno kurirju ob dostavi. Predplačilo ali kreditna kartica nista potrebna.</p>
 <h2>6. Kaj storiti, če paket ne prispe</h2>
-<p>If your package does not arrive within <strong>5 working days</strong> from telephone confirmation, contact us immediately at <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> indicating your order number. We will open an investigation with the courier within 24 hours.</p>
+<p>Če paket ne prispe v <strong>5 delovnih dneh</strong> po telefonski potrditvi, nam pišite na <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> in navedite številko naročila. Pri kurirju bomo sprožili poizvedbo.</p>
 <h2>7. Poškodovan paket</h2>
 <p>Ob dostavi preverite celovitost paketa. Če opazite vidne poškodbe:</p>
 <ul>
 <li>lahko zavrnete dostavo in ne plačate ničesar;</li>
 <li>ali pa ga sprejmete s pridržkom pregleda na dobavnem dokumentu.</li>
 </ul>
-<p>Please report it within 24 hours by emailing <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> with photos of the damaged package.</p>
+<p>Poškodbo nam čim prej sporočite na <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a> in priložite fotografije paketa.</p>
 <h2>8. Nedosegljivi naslovi</h2>
 <p>Če kurir ne more dokončati dostave zaradi napačnega naslova ali odsotnosti prejemnika, vas bomo kontaktirali za prestavitev termina. Če prevzem ni dogovorjen v 7 dneh, se paket vrne pošiljatelju in naročilo je preklicano.</p>
-<h2>9. Mednarodno pošiljanje</h2>
-<p>Pošiljamo v 18 evropskih držav: Italijo, Španijo, Francijo, Nemčijo, Portugalsko, Grčijo, Bolgarijo, Romunijo, Češko, Poljsko, Estonijo, Latvijo, Litvo, Hrvaško, Madžarsko, Slovenijo, Slovaško in Združeno kraljestvo. Časi in pogoji se lahko nekoliko razlikujejo glede na ciljno državo.</p>
+<h2>9. Države dostave</h2>
+<p>Pošiljamo v 18 evropskih držav. Časi in pogoji se lahko nekoliko razlikujejo glede na ciljno državo. (Italija, Španija, Francija, Nemčija, Portugalska, Grčija, Bolgarija, Romunija, Češka, Poljska, Estonija, Latvija, Litva, Hrvaška, Madžarska, Slovenija, Slovaška in Združeno kraljestvo)</p>
 <h2>10. Kontakt za podporo pri pošiljanju</h2>
-<p>For any shipping-related issues: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>
+<p>Za vprašanja o pošiljanju: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>
 </div>
 </main>
 <footer class="site-footer"><div class="container">
@@ -89,7 +92,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Vse pravice pridržane. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="sl" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Nekatere slike na tej strani so bile ustvarjene ali spremenjene s pomočjo umetne inteligence in se uporabljajo izključno v ponazoritvene namene. Morda ne prikazujejo verodostojno dejanskega videza, velikosti, barv, lastnosti ali zmogljivosti izdelka.</p></footer>
 </body>
 </html>

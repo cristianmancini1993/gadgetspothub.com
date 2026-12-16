@@ -2,6 +2,18 @@
 
 <html lang="lt">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Siuntimo politika | gadgetspothub.com</title>
-<meta content="Nemokamas pristatymas per 24–48 valandas, grynais pristatymas visoje Europoje. Visa informacija apie mūsų pristatymo laiką ir būdus." name="description"/>
+<meta content="Nemokamas pristatymas per 24–48 valandas, mokėjimas grynaisiais pristatymo metu 18 Europos šalių. Visa informacija apie mūsų pristatymo laiką ir būdus." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -34,28 +46,19 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Siuntimo politika</h1>
 <p class="policy-page__updated">Paskutinį kartą atnaujinta: 2026 m</p>
-<p>gadgetspothub.com.com svetainėje pristatymas visada nemokamas ir greitas. Čia yra visa informacija apie mūsų pristatymo politiką.</p>
+<p>gadgetspothub.com svetainėje pristatymas nemokamas. Čia yra visa informacija apie mūsų pristatymo politiką.</p>
 <h2>1. Pristatymo laikas</h2>
-<p>Pristatymas vykdomas per 24-48 darbo valandas po užsakymo patvirtinimo telefonu. Mažose salose ir atokiose vietovėse pristatymas gali užtrukti iki 3–5 darbo dienų.</p>
+<p>Paprastai per 24–48 darbo valandas po užsakymo patvirtinimo telefonu; priklausomai nuo paskirties vietos pristatymas gali užtrukti ilgiau.</p>
 <h2>2. Siuntimo išlaidos</h2>
 <p>Pristatymas yra visiškai nemokamas visiems užsakymams į bet kurią 18 mūsų aptarnaujamų Europos šalių, be minimalios užsakymo vertės.</p>
-<h2>3. Partnerių kurjeriai</h2>
-<p>Dirbame su patikimiausiais Europos kurjeriais:</p>
-<ul>
-<li>BRT (Bartolini)</li>
-<li>GLS</li>
-<li>DHL</li>
-<li>DPD</li>
-<li>„Royal Mail“ (JK)</li>
-<li>InPost</li>
-</ul>
-<p>Kurjeris parenkamas pagal pristatymo zoną ir pranešamas klientui.</p>
+<h2>3. Kurjeriai</h2>
+<p>Siuntą pristato kurjeris, paskirtas pagal paskirties šalį; kurjerio pavadinimas ir sekimo informacija pranešami klientui.</p>
 <h2>4. Užsakymo sekimas</h2>
 <p>Kai siuntinys bus išsiųstas, gausite SMS arba el. laišką su sekimo numeriu, todėl galėsite sekti siuntą realiu laiku kurjerio svetainėje.</p>
 <h2>5. Grynaisiais pinigais pristatymo metu</h2>
 <p>Apmokėjimas atliekamas grynaisiais tiesiogiai kurjeriui pristačius. Išankstinio mokėjimo ar kredito kortelės nereikia.</p>
 <h2>6. Ką daryti, jei siunta neatvyko</h2>
-<p>Jeigu Jūsų siunta neatkeliauja per 5 darbo dienas nuo patvirtinimo telefonu, nedelsdami susisiekite su mumis adresu info@gadgetspothub.com, nurodydami savo užsakymo numerį. Mes pradėsime tyrimą su kurjeriu per 24 valandas.</p>
+<p>Jeigu Jūsų siunta neatkeliauja per 5 darbo dienas nuo patvirtinimo telefonu, nedelsdami susisiekite su mumis adresu info@gadgetspothub.com, nurodydami savo užsakymo numerį. Pradėsime užklausą kurjeriui.</p>
 <h2>7. Sugadinta pakuotė</h2>
 <p>Pristatymo metu patikrinkite pakuotės vientisumą. Jei pastebėjote matomus pažeidimus:</p>
 <ul>
@@ -66,7 +69,7 @@
 <h2>8. Nepasiekiami adresai</h2>
 <p>Jei kurjeris negali užbaigti pristatymo dėl neteisingo adreso arba gavėjo neatvykimo, su jumis bus susisiekta, kad būtų pakeistas pristatymo laikas. Jei per 7 dienas nesurengiamas atsiėmimas, siunta grąžinama siuntėjui ir užsakymas anuliuojamas.</p>
 <h2>9. Tarptautinis siuntimas</h2>
-<p>Siunčiame į 18 Europos šalių: Italiją, Ispaniją, Prancūziją, Vokietiją, Portugaliją, Graikiją, Bulgariją, Rumuniją, Čekiją, Lenkiją, Estiją, Latviją, Lietuvą, Kroatiją, Vengriją, Slovėniją, Slovakiją ir Jungtinę Karalystę. Laikas ir sąlygos gali šiek tiek skirtis priklausomai nuo paskirties šalies.</p>
+<p>Siunčiame į 18 Europos šalių. Laikas ir sąlygos gali šiek tiek skirtis priklausomai nuo paskirties šalies. (Italija, Ispanija, Prancūzija, Vokietija, Portugalija, Graikija, Bulgarija, Rumunija, Čekija, Lenkija, Estija, Latvija, Lietuva, Kroatija, Vengrija, Slovėnija, Slovakija ir Jungtinė Karalystė)</p>
 <h2>10. Pristatymo palaikymo kontaktinis asmuo</h2>
 <p>Dėl bet kokių su pristatymu susijusių problemų: info@gadgetspothub.com</p>
 </div>
@@ -89,7 +92,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visos teisės saugomos. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lt" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Kai kurie šiame puslapyje esantys vaizdai buvo sukurti arba pakeisti naudojant dirbtinį intelektą ir pateikiami tik iliustraciniais tikslais. Jie gali tiksliai neatspindėti tikrosios gaminio išvaizdos, dydžio, spalvų, savybių ar veikimo.</p></footer>
 </body>
 </html>

@@ -2,6 +2,18 @@
 
 <html lang="hr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Politika kolačića | gadgetspothub.com</title>
-<meta content="Politika kolačića gadgetspothub.com: tehnički, analitički i marketinški kolačići. Kako upravljati svojim preferencijama." name="description"/>
+<meta content="Politika kolačića gadgetspothub.com: nužna pohrana i oglašivački kolačići Google Ads. Kako upravljati svojim odabirom." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -22,7 +34,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
+<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo pohranu nužnu za rad stranice i, samo uz vaš pristanak, Google Ads kolačiće za mjerenje oglasa.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -36,31 +48,20 @@
 <p class="policy-page__updated">Zadnje ažuriranje: 2026</p>
 <p>Ova Pravila o kolačićima objašnjavaju koji se kolačići koriste na <a href="/">gadgetspothub.com</a> i kako možete upravljati svojim postavkama, u skladu s EU Direktivom o e-privatnosti (2002/58/EC) i GDPR-om.</p>
 <h2>1. Što su kolačići</h2>
-<p>Kolačići su male tekstualne datoteke koje web stranice pohranjuju na vaš uređaj kako bi poboljšale vaše iskustvo pregledavanja, zapamtile postavke i prikupile statističke podatke.</p>
-<h2>2. Tehnički kolačići (uvijek aktivni)</h2>
-<p>Koristimo tehničke kolačiće neophodne za rad web stranice (upravljanje pristankom, sigurnost, sesija). Ovi kolačići ne zahtijevaju pristanak korisnika prema važećim propisima.</p>
+<p>Kolačići su male tekstualne datoteke koje web stranice pohranjuju na vaš uređaj kako bi poboljšale vaše iskustvo pregledavanja, zapamtile postavke i mjerile učinkovitost oglasa. Slično se koristi i lokalna pohrana preglednika.</p>
+<h2>2. Nužna pohrana (uvijek aktivna)</h2>
 <ul>
-<li>df_cookie_consent — pohranjuje vaš pristanak za kolačiće (trajanje: 12 mjeseci)</li>
-<li>df_countdown_end — mjerač vremena promotivne ponude (trajanje: 24 sata)</li>
+<li>df_cookie_consent — vaš odabir o kolačićima; čuva se u pregledniku dok ga ne izbrišete.</li>
+<li>Parametri klika na oglas (df_gclid, df_subid, df_utm_* i slični) — čuvaju se u lokalnoj pohrani preglednika i služe za pripisivanje narudžbi oglasima.</li>
+<li>df_cashbolt_submit — kolačić koji potvrđuje da je obrazac za narudžbu poslan (trajanje: 2 sata).</li>
 </ul>
-<h2>3. Analitički i marketinški kolačići (potreban pristanak)</h2>
-<p>Samo uz vaš izričiti pristanak koristimo kolačiće trećih strana za analitiku, marketing i remarketing putem:</p>
-<ul>
-<li>Meta (Facebook) Pixel — za mjerenje učinkovitosti naših reklamnih kampanja i stvaranje publike za remarketing. Meta politika privatnosti: facebook.com/policy.php</li>
-<li>Google Analytics — za anonimnu analizu prometa. Pravila o privatnosti: policy.google.com/privacy</li>
-<li>Google Ads — za praćenje konverzija i remarketing</li>
-</ul>
-<p>Ovi se kolačići instaliraju samo nakon izričitog pristanka korisnika putem bannera za kolačiće koji se pojavljuje prilikom vašeg prvog posjeta.</p>
+<h2>3. Oglašavanje (potreban pristanak)</h2>
+<p>Koristimo Google Ads (oznaka AW-18358316754) za mjerenje oglasa. Oglašivački kolačići postavljaju se samo nakon vašeg pristanka (Google Consent Mode v2, zadano odbijeno). Prije pristanka Google može primati signale bez kolačića.</p>
+<p>Stranica učitava fontove sa servisa Google Fonts, što predstavlja zahtjev prema trećoj strani.</p>
 <h2>4. Kako upravljati kolačićima</h2>
-<p>Kolačiće možete prihvatiti ili odbiti putem bannera prikazanog prilikom vašeg prvog posjeta. Također možete promijeniti svoje postavke u bilo kojem trenutku putem postavki preglednika:</p>
-<ul>
-<li>Google Chrome</li>
-<li>Mozilla Firefox</li>
-<li>Safari</li>
-<li>Microsoft Edge</li>
-</ul>
+<p>Na banneru možete odabrati „Prihvati sve”, „Odbij sve” ili „Postavke”. Svoj odabir možete promijeniti u bilo kojem trenutku gumbom „Postavke kolačića” u podnožju stranice. Kolačiće i lokalnu pohranu možete izbrisati i u postavkama preglednika.</p>
 <h2>5. Posljedice odbijanja</h2>
-<p>Odbijanje netehničkih kolačića ne utječe na upotrebljivost stranice niti na vašu mogućnost dovršetka narudžbe. Bit će onemogućene samo analitičke i marketinške značajke.</p>
+<p>Odbijanje oglašivačkih kolačića ne utječe na upotrebljivost stranice niti na vašu mogućnost dovršetka narudžbe. Bit će onemogućeno samo mjerenje oglasa putem kolačića.</p>
 <h2>6. Vaša prava</h2>
 <p>Za sva prava u vezi osobnih podataka prikupljenih putem kolačića, molimo pogledajte našu Politiku privatnosti.</p>
 <h2>7. Kontakt</h2>
@@ -85,7 +86,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Sva prava pridržana. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hr" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Neke slike na ovoj stranici izrađene su ili izmijenjene uz pomoć umjetne inteligencije i služe isključivo u ilustrativne svrhe. Možda ne prikazuju vjerno stvarni izgled, veličinu, boje, značajke ili performanse proizvoda.</p></footer>
 </body>
 </html>

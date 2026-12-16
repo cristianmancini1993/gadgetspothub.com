@@ -2,6 +2,18 @@
 
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Sīkdatņu politika | gadgetspothub.com</title>
-<meta content="Sīkdatņu politika gadgetspothub.com: tehniskās, analītikas un mārketinga sīkdatnes. Kā pārvaldīt savas preferences." name="description"/>
+<meta content="Sīkdatņu politika gadgetspothub.com: nepieciešamā krātuve un Google Ads reklāmas sīkdatnes. Kā pārvaldīt savas preferences." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -34,37 +46,29 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Sīkdatņu politika</h1>
 <p class="policy-page__updated">Pēdējo reizi atjaunināts: 2026</p>
-<p>Šajā sīkfailu politikā ir paskaidrots, kuri sīkfaili tiek izmantoti vietnē <a href="/">gadgetspothub.com</a> un kā jūs varat pārvaldīt savas preferences saskaņā ar ES e-privātuma direktīvu (2002/58/EK) un GDPR.</p>
-<h2>1. Kas ir cepumi</h2>
-<p>Sīkfaili ir nelieli teksta faili, ko vietnes saglabā jūsu ierīcē, lai uzlabotu pārlūkošanas pieredzi, atcerētos preferences un apkopotu statistisko informāciju.</p>
-<h2>2. Tehniskie sīkfaili (vienmēr aktīvi)</h2>
-<p>Mēs izmantojam tehniskās sīkdatnes, kas ir būtiskas vietnes darbībai (piekrišanas pārvaldība, drošība, sesija). Šīm sīkdatnēm nav nepieciešama lietotāja piekrišana saskaņā ar piemērojamiem noteikumiem.</p>
+<p>Šajā sīkdatņu politikā ir paskaidrots, kuras sīkdatnes tiek izmantotas vietnē <a href="/">gadgetspothub.com</a> un kā jūs varat pārvaldīt savas preferences saskaņā ar ES e-privātuma direktīvu (2002/58/EK) un GDPR.</p>
+<h2>1. Kas ir sīkdatnes</h2>
+<p>Sīkdatnes ir nelieli teksta faili, ko vietnes saglabā jūsu ierīcē. Līdzīgi darbojas arī pārlūkprogrammas vietējā krātuve (local storage).</p>
+<h2>2. Nepieciešamā krātuve (vienmēr aktīva)</h2>
 <ul>
-<li>df_cookie_consent — saglabā jūsu sīkfailu piekrišanu (ilgums: 12 mēneši)</li>
-<li>df_countdown_end — reklāmas piedāvājuma taimeris (ilgums: 24 stundas)</li>
+<li>df_cookie_consent — jūsu sīkdatņu izvēle; glabājas pārlūkprogrammā, līdz to izdzēšat.</li>
+<li>Reklāmas klikšķa izsekošanas parametri (df_gclid, df_subid, df_utm_* u. c.) — glabājas pārlūkprogrammas vietējā krātuvē un tiek izmantoti, lai pasūtījumus sasaistītu ar reklāmām.</li>
+<li>df_cashbolt_submit — sīkdatne (2 stundas), kas apstiprina, ka pasūtījuma veidlapa ir nosūtīta.</li>
 </ul>
-<h2>3. Analītikas un mārketinga sīkfaili (nepieciešama piekrišana)</h2>
-<p>Tikai ar jūsu nepārprotamu piekrišanu mēs izmantojam trešās puses sīkfailus analīzei, mārketingam un atkārtotam mārketingam, izmantojot:</p>
+<h2>3. Reklāmas sīkdatnes (nepieciešama piekrišana)</h2>
+<p>Reklāmas sīkdatnes tiek izmantotas tikai pēc jūsu piekrišanas (Google Consent Mode v2, pēc noklusējuma liegts). Pirms piekrišanas Google var saņemt signālus bez sīkdatnēm.</p>
 <ul>
-<li>Meta (Facebook) Pixel — lai izmērītu mūsu reklāmas kampaņu efektivitāti un izveidotu atkārtotā mārketinga auditorijas. Meta konfidencialitātes politika: facebook.com/policy.php</li>
-<li>Google Analytics — anonīmai trafika analīzei. Privātuma politika: policy.google.com/privacy</li>
-<li>Google Ads — reklāmguvumu uzskaitei un atkārtotam mārketingam</li>
+<li>Google Ads — reklāmu mērīšanai (tags AW-18358316754)</li>
 </ul>
-<p>Šīs sīkdatnes tiek instalētas tikai pēc nepārprotamas lietotāja piekrišanas, izmantojot sīkfailu reklāmkarogu, kas tiek parādīts jūsu pirmajā apmeklējuma reizē.</p>
-<h2>4. Kā pārvaldīt sīkfailus</h2>
-<p>Jūs varat pieņemt vai noraidīt sīkfailus, izmantojot reklāmkarogu, kas tiek parādīts jūsu pirmajā apmeklējuma reizē. Varat arī jebkurā laikā mainīt savas preferences, izmantojot pārlūkprogrammas iestatījumus:</p>
-<ul>
-<li>Google Chrome</li>
-<li>Mozilla Firefox</li>
-<li>Safari</li>
-<li>Microsoft Edge</li>
-</ul>
+<p>Vietne ielādē fontus no Google Fonts; tas ir trešās puses pieprasījums Google serveriem.</p>
+<h2>4. Kā pārvaldīt savu izvēli</h2>
+<p>Reklāmkarogā varat izvēlēties "Pieņemt visas", "Noraidīt visas" vai "Iestatījumi". Savu izvēli varat mainīt jebkurā laikā, nospiežot pogu "Sīkdatņu iestatījumi" lapas apakšā.</p>
 <h2>5. Atteikuma sekas</h2>
-<p>Netehnisko sīkfailu noraidīšana neietekmē vietnes lietojamību vai jūsu spēju pabeigt pasūtījumu. Tiks atspējotas tikai analīzes un mārketinga funkcijas.</p>
+<p>Reklāmas sīkdatņu noraidīšana neietekmē vietnes lietojamību vai jūsu spēju pabeigt pasūtījumu. Tiks atspējota tikai reklāmas mērīšana ar sīkdatnēm.</p>
 <h2>6. Jūsu tiesības</h2>
-<p>Par visām tiesībām attiecībā uz personas datiem, kas tiek savākti, izmantojot sīkfailus, lūdzu, skatiet mūsu Privātuma politiku.</p>
+<p>Par visām tiesībām attiecībā uz personas datiem, kas tiek savākti, izmantojot sīkdatnes, lūdzu, skatiet mūsu Privātuma politiku.</p>
 <h2>7. Sazināties</h2>
-<p>Ja jums ir jautājumi par mūsu sīkfailu politiku vai lai izmantotu savas tiesības: info@gadgetspothub.com</p>
+<p>Ja jums ir jautājumi par mūsu sīkdatņu politiku vai lai izmantotu savas tiesības: info@gadgetspothub.com</p>
 </div>
 </main>
 <footer class="site-footer"><div class="container">
@@ -85,7 +89,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visas tiesības aizsargātas. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lv" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Daži šajā lapā redzamie attēli ir izveidoti vai pārveidoti, izmantojot mākslīgo intelektu, un tiek izmantoti tikai ilustratīviem nolūkiem. Tie var precīzi neatspoguļot izstrādājuma patieso izskatu, izmēru, krāsas, īpašības vai veiktspēju.</p></footer>
 </body>
 </html>

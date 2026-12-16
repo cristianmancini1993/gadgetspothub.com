@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Signalix™ — Vnitřní digitální TV anténa | Sledujte bez měsíčních poplatků</title>
-<meta name="description" content="Signalix™: vnitřní digitální TV anténa. Připojí se k jakékoli televizi za 60 sekund, tisíce kanálů, bez předplatného, bez dekodéru, bez měsíčních poplatků. Dobírka, doprava zdarma 24/48 h.">
+<meta name="description" content="Signalix™: vnitřní digitální TV anténa pro volně šířené pozemní vysílání podle místního pokrytí a televizoru. Dobírka, doprava zdarma 24/48 h.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://gadgetspothub.com/cz/signalix-359/landing.html">
@@ -53,13 +65,13 @@ window.SITE_CONFIG = {
 </head>
 <body>
 
-<div class="topbar">🔥 SLEVA 70 % + DOPRAVA ZDARMA — DOBÍRKA 🔥</div>
+<div class="topbar">DOPRAVA ZDARMA — DOBÍRKA</div>
 
 
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Rychlé doručení do 24/48 hodin + Záruka spokojenosti</span>
+    <span class="gift-strip">🚚 Doručení do 24/48 hodin</span>
     <h1>Přestaňte utrácet za předplatné: sledujte TV <span class="hl">bez měsíčních poplatků</span> — Signalix™ je připraven za <span class="hl">60 sekund</span></h1>
     <p class="lead"><strong>Signalix™</strong> automaticky najde dostupný signál, připojí se k jakékoli televizi za méně než minutu a dá vám přístup k <strong>tisícům kanálů</strong> — bez předplatného, bez dekodéru, bez měsíčních poplatků. Platíte až při doručení.</p>
     <div class="hero-image hero-image-mobile-only">
@@ -119,10 +131,10 @@ window.SITE_CONFIG = {
     <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™: jeden nákup, žádné měsíční TV poplatky" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">01 — Jeden nákup, žádné měsíční poplatky</div>
-      <h3>Ušetřete tisíce korun každý rok</h3>
+      <h3>Jednorázový nákup</h3>
       <div class="tag-row"><span class="tag">Bez předplatného</span><span class="tag">Bez automatického obnovení</span><span class="tag">Zaplatíte jednou</span></div>
       <p>Každý měsíc platíte za TV předplatné, streamovací platformy, dekodéry a skryté náklady, které zatěžují rozpočet. S <strong>Signalix™</strong> to vše odstraníte jediným nákupem.</p>
-      <p class="italic">Užívejte si sport, filmy, seriály a zprávy bez měsíčních poplatků. Zaplaťte jednou a začněte ihned šetřit.</p>
+      <p class="italic">Volně šířené pozemní vysílání nevyžaduje předplatné.</p>
     </div>
   </div>
 </section>
@@ -144,10 +156,10 @@ window.SITE_CONFIG = {
   <div class="why-grid">
     <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ stabilní příjem ve venkovských a horských oblastech" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">03 — Silný signál i tam, kde je pokrytí slabé</div>
+      <div class="num-eyebrow">03 — Příjem</div>
       <h3>Výkonný příjem na venkově, na pobřeží i v horách</h3>
       <div class="tag-row"><span class="tag">Slabé pokrytí</span><span class="tag">Až 4K</span><span class="tag">Přenosné</span></div>
-      <p>Žijete tam, kde signál často mizí nebo výpadává? <strong>Signalix™</strong> je navržen pro stabilní a spolehlivý příjem i ve venkovských oblastech, na pobřeží, v horách nebo daleko od velkých měst. Užívejte si ostrý obraz, plynulé přehrávání a kvalitu až <strong>4K</strong> — bez přerušení oblíbených pořadů, filmů a sportu.</p>
+      <p>Příjem závisí na pokrytí pozemním digitálním vysíláním ve vašem místě a na umístění antény.</p>
       <p class="italic">Lehké a přenosné: používejte ho doma, v karavanu, na dovolené nebo kdekoli máte televizi.</p>
     </div>
   </div>
@@ -164,7 +176,7 @@ window.SITE_CONFIG = {
     <tr><td>Pokrytí</td><td>Slabé na venkově / v horách</td><td class="win">Navrženo pro oblasti se slabým signálem</td></tr>
     <tr><td>Kanály</td><td>Omezené vaším tarifem</td><td class="win">Tisíce volně vysílaných kanálů</td></tr>
     <tr><td>Přenosnost</td><td>Pevně doma</td><td class="win">Domov, karavan, dovolená</td></tr>
-    <tr><td>Cena</td><td>4.863,33 Kč</td><td class="win">Pouze 1.459,00 Kč</td></tr>
+    
   </table>
 </section>
 
@@ -187,7 +199,7 @@ window.SITE_CONFIG = {
         <li>Připraveno k použití za 60 sekund — bez dekodéru</li>
         <li>Lehké a přenosné: domov, karavan nebo dovolená</li>
         <li>Návod v češtině</li>
-        <li>Záruka 2 roky · 30 dní spokojenosti nebo vrácení · Doprava 24/48 h na dobírku</li>
+        <li>Záruka 2 roky · Vrácení 30 dní · Doprava 24/48 h na dobírku</li>
       </ul>
       <a href="#order-form" class="cta-btn">OBJEDNAT NYNÍ! →</a>
     </div>
@@ -207,7 +219,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Mohu platit na dobírku?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Ano. Platíte kurýrovi, až produkt dorazí — bez online platby. Připravte si <strong>1.459,00 Kč</strong>.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Co když nebudu spokojen?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Máte 30 dní spokojenosti nebo vrácení a 2 roky záruky na výrobní vady. Zákaznická podpora pomůže s vrácením. Potřebujete pomoc před objednávkou nebo po ní? Kontaktujte nás kdykoli.</p></div></div>
+    <div class="faq-a">30 dní na vrácení; náklady na vrácení hradí zákazník, pokud není výrobek vadný. Záruka 2 roky. Pomoc: info@gadgetspothub.com.</div></div>
 </section>
 
 <footer class="site-footer">

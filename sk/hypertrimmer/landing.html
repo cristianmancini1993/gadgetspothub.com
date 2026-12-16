@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="sk">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,15 +24,12 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HyperTrimmer™ 3000 — Akumulátorová kosačka 4 v 1 dnes</title>
-<meta name="description" content="HyperTrimmer™ 3000: vyžínač s bezuhlíkovým motorom 3000 W a dvojicou lítium-iónových batérií 60 V (až 12 hodín prevádzky, len 1,2 kg). Pokoste vysokú trávu, kríky a okraje bez kábla a bez benzínu. Platba na dobierku, doprava zdarma 24/48h.">
+<title>HyperTrimmer™ 3000 — Akumulátorový vyžínač</title>
+<meta name="description" content="HyperTrimmer™ 3000: akumulátorový vyžínač s dvoma batériami, nabíjačkou a tromi reznými hlavami. Platba na dobierku, doprava zdarma 24/48h.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#16a34a">
 <link rel="canonical" href="https://gadgetspothub.com/sk/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="it" href="https://gadgetspothub.com/it/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="es" href="https://gadgetspothub.com/es/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="fr" href="https://gadgetspothub.com/fr/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="de" href="https://gadgetspothub.com/de/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="en" href="https://gadgetspothub.com/en/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="cs" href="https://gadgetspothub.com/cz/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="sk" href="https://gadgetspothub.com/sk/hypertrimmer/landing.html">
@@ -29,14 +38,13 @@
 <link rel="alternate" hreflang="x-default" href="/">
 <meta property="og:type" content="product">
 <meta property="og:title" content="HyperTrimmer™ 3000">
-<meta property="og:description" content="Bezuhlíkový vyžínač 3000 W s dvojicou batérií 60 V (12h prevádzky, 1,2 kg). Poseká vysokú trávu i kríky bez kábla. Platba na dobierku.">
+<meta property="og:description" content="Akumulátorový vyžínač s dvoma batériami a tromi reznými hlavami. Platba na dobierku.">
 <meta property="og:image" content="https://gadgetspothub.com/assets/img/products/hypertrimmer/hero.png">
 <meta property="og:url" content="https://gadgetspothub.com/sk/hypertrimmer/landing.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/webp" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://connect.facebook.net">
 <link rel="preload" as="image" href="/assets/img/products/hypertrimmer/hero.png" fetchpriority="high">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap">
 <link rel="stylesheet" href="/assets/css/variables.css">
@@ -49,7 +57,7 @@
   "@type": "Product",
   "name": "HyperTrimmer™ 3000",
   "image": "https://gadgetspothub.com/assets/img/products/hypertrimmer/hero.png",
-  "description": "Vyžínač a krovinorez s bezuhlíkovým motorom 3000 W a dvojicou lítium-iónových batérií 60 V (6 hodín prevádzky na batériu). Len 1,2 kg, teleskopická rukoväť a otočná hlava o 180°. Systém 4 v 1 s vymeniteľnými reznými hlavami.",
+  "description": "Akumulátorový vyžínač s dvoma batériami, nabíjačkou a tromi reznými hlavami.",
   "brand": { "@type": "Brand", "name": "HyperTrimmer" },
   "offers": {
     "@type": "Offer",
@@ -115,10 +123,10 @@ window.SITE_CONFIG = {
 <section class="hero-headline">
   <div class="container">
     
-    <h1 class="hero-headline__title">Ako rozsekať burinu, husté kríky a upraviť okraje vášho trávnika za polovičný čas, bez ťarchy 18 kg kosačky <em>(vďaka systému trojitého rezu o váhe iba 1,2 kg)</em></h1>
-    <p class="hero-headline__subtitle">Viac ako <strong>4 000 majiteľov záhrad</strong> už opustilo staré benzínové motory a prešlo na HyperTrimmer: výkonné nové bezdrôtové riešenie s dvojicou batérií. Objavte tajomstvo, ako kosiť presne tam, kde sa vaša stará kosačka vzdáva, a pohodlne zaplaťte kuriérovi. <strong>Čítajte ďalej…</strong></p>
+    <h1 class="hero-headline__title">Akumulátorový vyžínač na trávu, burinu a okraje s tromi spôsobmi kosenia</h1>
+    <p class="hero-headline__subtitle">HyperTrimmer je akumulátorový vyžínač bez benzínu a bez kábla. Platíte kuriérovi pri doručení.</p>
     <div class="hero-headline__image">
-      <img src="/assets/img/products/hypertrimmer/hero.png" alt="HyperTrimmer 3000 — akumulátorový vyžínač 60 V s bezuhlíkovým motorom 3000 W, dvojicou lítium-iónových batérií, 3 vymeniteľnými reznými hlavami a ergonomickým popruhom" title="HyperTrimmer™ 3000 — Kompletná súprava akumulátorového vyžínača" width="520" height="400" loading="eager" fetchpriority="high" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+      <img src="/assets/img/products/hypertrimmer/hero.png" alt="HyperTrimmer 3000 — akumulátorový vyžínač s 3 vymeniteľnými reznými hlavami" title="HyperTrimmer™ 3000 — Kompletná súprava akumulátorového vyžínača" width="520" height="400" loading="eager" fetchpriority="high" decoding="async">
     </div>
   </div>
 </section>
@@ -135,7 +143,7 @@ window.SITE_CONFIG = {
     <div class="price-discount__cards">
       <div class="price-card">
         <span class="price-card__icon" aria-hidden="true">🚚</span>
-        <span class="price-card__text"><strong>Doprava zdarma</strong> do 24 hodín</span>
+        <span class="price-card__text"><strong>Doprava zdarma</strong> do 24–48 hodín</span>
       </div>
       <div class="price-card">
         <span class="price-card__icon" aria-hidden="true">💵</span>
@@ -152,11 +160,11 @@ window.SITE_CONFIG = {
 <!-- 5. BULLET POINTS -->
 <section class="bullet-points container">
   <ul class="bullet-list-checkmark">
-    <li><strong>Bezuhlíkový motor 3000 W</strong> — kosí vysokú trávu, husté kríky a hustú vegetáciu bez straty výkonu</li>
-    <li><strong>2 lítium-iónové batérie 60 V</strong> v balení — <strong>6 hodín prevádzky na batériu</strong> (až 12 hodín celkom), pracujte celý deň bez prestávky</li>
+    <li>Bezuhlíkový motor</li>
+    <li>2 lítium-iónové batérie v balení</li>
     <li><strong>3 vymeniteľné rezné systémy</strong> — nylonová struna, kovový nôž a kotúč pre každý druh práce</li>
-    <li>Iba <strong>1,2 kg</strong>, <strong>teleskopická rukoväť</strong> a <strong>otočná hlava o 180°</strong> — maximálne pohodlie a voľnosť pohybu aj po hodinách používania</li>
-    <li><strong>Eco-Power Nulové emisie</strong> — žiadny toxický dym, žiadny benzín, len čistá energia pre zdravú záhradu a absolútne pohodlie</li>
+    <li>Teleskopická rukoväť a otočná hlava</li>
+    
     <li>Ideálny pre <strong>okraje, ploty, príjazdové cesty a rohy</strong> — dostane sa tam, kam bežná kosačka nemôže</li>
     <li>Ergonomický popruh + ochrana rastlín v balení — rozkladá váhu a chráni kvety i dekorácie</li>
   </ul>
@@ -167,12 +175,9 @@ window.SITE_CONFIG = {
   <div class="container">
     <div class="cod-form">
       <h2 class="cod-form__title">DOKONČITE OBJEDNÁVKU ZA 30 SEKÚND</h2>
-      <p class="cod-form__subtitle">Vyplňte formulár nižšie. Do 1 hodiny vás budeme kontaktovať pre potvrdenie doručenia a adresy.</p>
+      <p class="cod-form__subtitle">Vyplňte formulár nižšie. Budeme vás kontaktovať na potvrdenie doručenia a adresy.</p>
       <ul class="cod-form__social-proof" aria-live="polite">
-        <li class="cod-form__social-proof-item cod-form__social-proof-item--neutral">
-          <span class="cod-form__social-proof-icon" aria-hidden="true">👁</span>
-          <span>Tento produkt si práve prezerá <strong>338 ľudí</strong></span>
-        </li>
+        
         
       </ul>
       <form class="tm-order-form" action="https://offers.supertrendaffiliateprogram.com/forms/html/" method="post">
@@ -208,15 +213,12 @@ window.SITE_CONFIG = {
     <div class="feature-benefit__inner">
       <div>
         <span class="feature-benefit__label">Vlastnosť č. 1</span>
-        <h2 class="feature-benefit__title">Dvojica lítium-iónových batérií 60 V <em>(Trvalý výkon, 100% ekologické)</em></h2>
-        <p class="feature-benefit__text">Staré spaľovacie motory potrebujú <strong>špinavú zmes</strong>, otravujú vás <strong>výfukovými plynmi</strong> a nútia vás k neustálej nákladnej údržbe. HyperTrimmer je plne elektrický s <strong>dvojicou lítium-iónových batérií 60 V</strong>: <strong>6 hodín prevádzky na batériu</strong>, až <strong>12 hodín celkom</strong> nepretržitej práce. Ušetríte stovky eur za palivo a vychutnáte si tichý a uvoľňujúci rez, ktorý nikdy nenaruší pokoj vášho susedstva.</p>
+        <h2 class="feature-benefit__title">Dve lítium-iónové batérie</h2>
+        <p class="feature-benefit__text">HyperTrimmer je elektrický a má dve lítium-iónové batérie: žiadna zmes a žiadne výfukové plyny.</p>
       </div>
-      <figure class="feature-benefit__image">
-        <video src="/assets/img/products/hypertrimmer/feature-1.mp4" width="540" height="400" autoplay muted loop playsinline preload="metadata" poster="/assets/img/products/hypertrimmer/hero.png" aria-label="HyperTrimmer 3000 v akcii s dvojicou lítium-iónových batérií 60 V — žiadny benzín, žiadne výfukové plyny, tichý a ekologický rez" title="Video — HyperTrimmer 3000 s dvojicou batérií 60 V"></video>
-      </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz — Doručenie do 48 hodín</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz</a>
     </div>
   </div>
 </section>
@@ -228,14 +230,14 @@ window.SITE_CONFIG = {
       <div>
         <span class="feature-benefit__label">Vlastnosť č. 2</span>
         <h2 class="feature-benefit__title">3 vymeniteľné rezné hlavy — jeden nástroj na všetko</h2>
-        <p class="feature-benefit__text"><strong>Nylonová struna</strong> pre trávu a jemné okraje. <strong>3-hrotový nôž</strong> pre vysokú trávu a burinu. <strong>Kovový kotúč</strong> pre kríky a konáre do priemeru 2 cm. Hlavu vymeníte za 30 sekúnd bez náradia: jeden produkt nahradí 3 rôzne stroje.</p>
+        <p class="feature-benefit__text"><strong>Nylonová struna</strong> pre trávu a jemné okraje. <strong>3-hrotový nôž</strong> pre vysokú trávu a burinu. <strong>Kovový kotúč</strong> pre kríky a konáre. Hlavu vymeníte bez náradia: jeden produkt nahradí 3 rôzne stroje.</p>
       </div>
       <figure class="feature-benefit__image">
-        <img src="/assets/img/products/hypertrimmer/feature-2.png" alt="HyperTrimmer 3000 — systém 3 v 1 s vymeniteľnými reznými hlavami: nylonová struna, 3-hrotový nôž a kovový kotúč pre každý druh vegetácie" title="HyperTrimmer 3000 — 3 vymeniteľné rezné hlavy (struna, nôž, kotúč)" width="540" height="400" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+        <img src="/assets/img/products/hypertrimmer/feature-2.png" alt="HyperTrimmer 3000 — systém 3 v 1 s vymeniteľnými reznými hlavami: nylonová struna, 3-hrotový nôž a kovový kotúč pre každý druh vegetácie" title="HyperTrimmer 3000 — 3 vymeniteľné rezné hlavy (struna, nôž, kotúč)" width="540" height="400" loading="lazy" decoding="async">
       </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz — Doručenie do 48 hodín</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz</a>
     </div>
   </div>
 </section>
@@ -246,15 +248,12 @@ window.SITE_CONFIG = {
     <div class="feature-benefit__inner">
       <div>
         <span class="feature-benefit__label">Vlastnosť č. 3</span>
-        <h2 class="feature-benefit__title">Chirurgický rez pri 8 800 ot./min <em>— Upravíte okraje za o 70 % menej času</em></h2>
-        <p class="feature-benefit__text">Rozseká vzdorovitú trávu okolo <strong>záhonov, múrikov a plotov</strong> jediným čistým prechodom. Vďaka <strong>teleskopickej rukoväti</strong> a <strong>otočnej hlave o 180°</strong> upravíte <strong>cez 50 metrov obvodu</strong>, bez toho aby ste si museli kľaknúť alebo používať staré ručné nožnice, čím skrátite pracovný čas o <strong>70 %</strong> a manipulujete jednou rukou s nástrojom o váhe iba <strong>1,2 kg</strong>!</p>
+        <h2 class="feature-benefit__title">Úprava okrajov</h2>
+        <p class="feature-benefit__text">Upravíte trávu okolo záhonov, múrikov a plotov. Teleskopická rukoväť a otočná hlava pomáhajú pracovať bez kľačania.</p>
       </div>
-      <figure class="feature-benefit__image">
-        <video src="/assets/img/products/hypertrimmer/feature-3.mp4" width="540" height="400" autoplay muted loop playsinline preload="metadata" poster="/assets/img/products/hypertrimmer/hero.png" aria-label="HyperTrimmer 3000 — chirurgicky presný rez pozdĺž okrajov pri 8 800 ot./min s teleskopickou rukoväťou a otočnou hlavou o 180°" title="Video — Úprava okrajov s HyperTrimmer 3000"></video>
-      </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz — Doručenie do 48 hodín</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz</a>
     </div>
   </div>
 </section>
@@ -273,13 +272,12 @@ window.SITE_CONFIG = {
           </tr>
         </thead>
         <tbody>
-          <tr><td class="is-bad">❌ Váži 7–9 kg, po 1 hodine zničený chrbát</td><td class="is-good">✅ Iba 1,2 kg, pracujete hodiny bez únavy</td></tr>
-          <tr><td class="is-bad">❌ Hluk 95+ dB, musíte nosiť slúchadlá</td><td class="is-good">✅ Tichý, pracujete kedykoľvek</td></tr>
-          <tr><td class="is-bad">❌ Benzín + olej + neustála údržba</td><td class="is-good">✅ 2 lítium-iónové batérie 60 V, 6 hodín prevádzky na každú</td></tr>
+          <tr><td class="is-bad">❌ Spaľovací motor</td><td class="is-good">✅ Elektrický motor</td></tr>
+          <tr><td class="is-bad">❌ Nutnosť miešať zmes</td><td class="is-good">✅ Štart spúšťou</td></tr>
+          <tr><td class="is-bad">❌ Benzín + olej + neustála údržba</td><td class="is-good">✅ 2 lítium-iónové batérie</td></tr>
           <tr><td class="is-bad">❌ Ťažké spustenie za studena, vrtošivý motor</td><td class="is-good">✅ Okamžitý štart spúšťou</td></tr>
-          <tr><td class="is-bad">❌ Iba jedna rezná hlava (struna)</td><td class="is-good">✅ 3 vymeniteľné hlavy za 30 sekúnd</td></tr>
-          <tr><td class="is-bad">❌ Cena: 250–450 € + ročné palivo</td><td class="is-good">✅ 79,99 € všetko v cene, žiadne ročné náklady</td></tr>
-          <tr><td class="is-bad">❌ Znečisťuje, v niektorých mestských zónach zakázaný</td><td class="is-good">✅ Nulové emisie, použiteľný kdekoľvek</td></tr>
+          <tr><td class="is-bad">❌ Iba jedna rezná hlava (struna)</td><td class="is-good">✅ 3 vymeniteľné hlavy</td></tr>
+          
         </tbody>
       </table>
     </div>
@@ -302,7 +300,7 @@ window.SITE_CONFIG = {
         <div class="limited-offer__trust">
           <div class="limited-offer__trust-card">
             <span class="limited-offer__trust-icon" aria-hidden="true">🚚</span>
-            <span>Rýchla doprava do 24 hodín</span>
+            <span>Rýchla doprava do 24–48 hodín</span>
           </div>
           <div class="limited-offer__trust-card">
             <span class="limited-offer__trust-icon" aria-hidden="true">💳</span>
@@ -326,22 +324,22 @@ window.SITE_CONFIG = {
 <section class="package-content">
   <div class="container">
     <h2 class="section__title">Čo nájdete v balení HyperTrimmer™ 3000</h2>
-    <p class="section__subtitle">Všetko v cene — pripravené na použitie za 5 minút</p>
+    <p class="section__subtitle">Obsah balenia</p>
     <div class="package-content__inner">
       <figure class="package-content__image">
-        <img src="/assets/img/products/hypertrimmer/package.png" alt="Kompletný obsah balenia HyperTrimmer 3000: telo stroja, 2 batérie 60 V lítium-iónové, rýchla nabíjačka, 3 rezné hlavy (struna, nôž, kotúč), ergonomický popruh, rukavice, okuliare a manuál" title="Čo nájdete v balení HyperTrimmer 3000" width="640" height="480" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+        <img src="/assets/img/products/hypertrimmer/package.png" alt="Obsah balenia HyperTrimmer 3000: telo stroja, 2 batérie, nabíjačka, 3 rezné hlavy, popruh, rukavice, okuliare a manuál" title="Čo nájdete v balení HyperTrimmer 3000" width="640" height="480" loading="lazy" decoding="async">
       </figure>
       <ul class="package-content__list">
-        <li><strong>1× HyperTrimmer™ 3000</strong> — telo stroja s bezuhlíkovým motorom 3000 W, teleskopickou rukoväťou a otočnou hlavou o 180° (iba 1,2 kg)</li>
-        <li><strong>2× lítium-iónové batérie 60 V</strong> (6 hodín prevádzky na každú, až 12 hodín celkom)</li>
+        <li>1× HyperTrimmer™ 3000 — telo stroja s bezuhlíkovým motorom, teleskopickou rukoväťou a otočnou hlavou</li>
+        <li>2× lítium-iónové batérie</li>
         <li><strong>1× rýchla nabíjačka</strong></li>
         <li><strong>1× cievka s nylonovou strunou</strong> (na trávu a okraje)</li>
         <li><strong>1× 3-hrotový nôž</strong> z ocele (na burinu a vysokú trávu)</li>
         <li><strong>1× kovový kotúč</strong> (na kríky a konáre)</li>
         <li><strong>1× ergonomický popruh</strong> s vypchávkou</li>
         <li><strong>1× integrovaná ochrana</strong> rastlín a kvetov</li>
-        <li class="is-bonus"><strong>1× pár pracovných rukavíc</strong> <em>(zdarma)</em></li>
-        <li class="is-bonus"><strong>1× ochranné okuliare</strong> <em>(zdarma)</em></li>
+        <li class="is-bonus"><strong>1× pár pracovných rukavíc</strong></li>
+        <li class="is-bonus"><strong>1× ochranné okuliare</strong></li>
         <li><strong>1× manuál v slovenčine</strong> + montážny kľúč</li>
         <li class="is-bonus"><strong>Oficiálna záruka 24 mesiacov</strong> v cene</li>
       </ul>
@@ -352,7 +350,7 @@ window.SITE_CONFIG = {
           
         </div>
         <div class="section-cta section-cta--tight">
-          <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz — Doručenie do 48 hodín</a>
+          <a href="#form-2" class="cta-button cta-button--orange">⚡ Objednať teraz</a>
         </div>
       </div>
     </div>
@@ -364,7 +362,7 @@ window.SITE_CONFIG = {
   <div class="container">
     <div class="cod-form">
       <h2 class="cod-form__title">⚡ OBJEDNAŤ TERAZ — DORUČENIE DO 24/48H</h2>
-      <p class="cod-form__subtitle">Vyplňte formulár nižšie. Do 1 hodiny vás budeme kontaktovať pre potvrdenie doručenia a adresy.</p>
+      <p class="cod-form__subtitle">Vyplňte formulár nižšie. Budeme vás kontaktovať na potvrdenie doručenia a adresy.</p>
       <form class="tm-order-form" action="https://offers.supertrendaffiliateprogram.com/forms/html/" method="post">
         <label for="name2">Meno a priezvisko:*</label>
         <input id="name2" type="text" name="name" autocomplete="name" placeholder="Napr. Ján Novák" required><br>
@@ -390,10 +388,7 @@ window.SITE_CONFIG = {
 
 <!-- 17. INCENTIVE BADGES 2 -->
 <section class="incentive-badges-2">
-  <div class="container">
-    <h2>⏰ POSLEDNÁ ŠANCA — Ponuka končí dnes</h2>
-    <p>Uvádzacia cena <strong>79,99 €</strong> platí iba do vypredania zásob. Potom sa cena vráti na 159,98 €. Nezmeškajte príležitosť — potvrďte svoju objednávku teraz a získajte ju do 24/48 hodín.</p>
-  </div>
+  
 </section>
 
 <!-- 18. GUARANTEE BADGES 2 -->
@@ -402,8 +397,8 @@ window.SITE_CONFIG = {
     <div class="guarantee-badges__grid">
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">✅</span>
-        <span class="guarantee-badges__title">Spokojnosť alebo vrátenie peňazí</span>
-        <span class="guarantee-badges__sub">30 dní na rozmyslenie</span>
+        <span class="guarantee-badges__title">Vrátenie 30 dní</span>
+        <span class="guarantee-badges__sub">Náklady na vrátenie hradí zákazník, ak výrobok nie je chybný</span>
       </div>
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">🔒</span>
@@ -413,7 +408,7 @@ window.SITE_CONFIG = {
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">📞</span>
         <span class="guarantee-badges__title">Podpora v slovenčine</span>
-        <span class="guarantee-badges__sub">Slovenskí operátori 7/7</span>
+        <span class="guarantee-badges__sub">Napíšte na info@gadgetspothub.com</span>
       </div>
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">🛡️</span>
@@ -435,19 +430,19 @@ window.SITE_CONFIG = {
       </details>
       <details>
         <summary>Ako dlho skutočne vydrží batéria?</summary>
-        <div class="faq-accordion__body">Každá lítium-iónová batéria 60 V ponúka <strong>až 6 hodín prevádzky</strong> pri plnom nabití, takže s 2 dodávanými batériami dosiahnete až <strong>12 hodín celkovej práce</strong>. Pri intenzívnom používaní (vysoká tráva, kríky) každá batéria pokrýva približne 4 hodiny reálneho času. Rýchla nabíjačka naplní batériu za približne 60 minút, takže ich môžete vždy striedať.</div>
+        <div class="faq-accordion__body">Výdrž závisí od porastu a spôsobu použitia. V balení sú dve batérie, ktoré môžete striedať, a nabíjačka.</div>
       </details>
       <details>
         <summary>Funguje aj na burinu a veľké kríky?</summary>
-        <div class="faq-accordion__body">Áno. Výmenou reznej hlavy (3-hrotový nôž alebo kovový kotúč) seká aj konáre do priemeru 2 cm, burinu, žihľavu a tŕnie. Bezuhlíkový motor 3000 W napájaný batériami 60 V udržuje konštantný výkon aj pri zaťažení.</div>
+        <div class="faq-accordion__body">Áno. Výmenou reznej hlavy (3-hrotový nôž alebo kovový kotúč) pokosíte aj burinu a tŕnie.</div>
       </details>
       <details>
         <summary>Ak nebudem spokojný, môžem ho vrátiť?</summary>
-        <div class="faq-accordion__body">Samozrejme. Máte 30 dní od doručenia na vrátenie, ak vás nesplní. Vrátenie zdarma, plná refundácia. Žiadne otázky, žiadna pokuta. Oficiálna záruka 24 mesiacov na výrobné chyby.</div>
+        <div class="faq-accordion__body">30 dní na vrátenie; náklady na vrátenie hradí zákazník, ak výrobok nie je chybný. Záruka 24 mesiacov na výrobné chyby.</div>
       </details>
       <details>
         <summary>Sú moje osobné údaje v bezpečí?</summary>
-        <div class="faq-accordion__body">Absolútne áno. Vaše údaje používame iba na vybavenie doručenia a kontakt pre potvrdenie. Žiadny spam, žiadny telemarketing, žiadne odovzdávanie tretím stranám. V súlade s GDPR. Naše <a href="/sk/privacy-policy.html">Zásady ochrany osobných údajov</a> nájdete v päte.</div>
+        <div class="faq-accordion__body">Vaše údaje používame na vybavenie objednávky a doručenia. Naše <a href="/sk/privacy-policy.html">Zásady ochrany osobných údajov</a> nájdete v päte.</div>
       </details>
       <details>
         <summary>Ako dlho trvá doručenie?</summary>
@@ -455,7 +450,7 @@ window.SITE_CONFIG = {
       </details>
       <details>
         <summary>Ako potvrdím objednávku teraz?</summary>
-        <div class="faq-accordion__body">Je to veľmi jednoduché. <a href="#form-1">Vyplňte formulár vyššie</a> meno, telefón a adresu. Náš operátor vám zavolá do 1 hodiny pre potvrdenie. Dostanete HyperTrimmer™ 3000 do 24/48h a platíte iba pri doručení. <a href="#form-2"><strong>✓ POTVRDIŤ TERAZ</strong></a></div>
+        <div class="faq-accordion__body">Je to veľmi jednoduché. <a href="#form-1">Vyplňte formulár vyššie</a> meno, telefón a adresu. Náš operátor vám zavolá na potvrdenie. Platíte iba pri doručení. <a href="#form-2"><strong>✓ POTVRDIŤ TERAZ</strong></a></div>
       </details>
     </div>
   </div>

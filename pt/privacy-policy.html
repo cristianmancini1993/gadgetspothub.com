@@ -2,6 +2,18 @@
 
 <html lang="pt">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -46,23 +58,23 @@
 <li>processe seu pedido e organize a entrega</li>
 <li>entrar em contato com você para confirmar o pedido</li>
 <li>lidar com devoluções ou solicitações de atendimento ao cliente</li>
-<li>cumprir obrigações fiscais e contabilísticas ao abrigo da legislação italiana e da UE</li>
+<li>cumprir as obrigações fiscais e contabilísticas aplicáveis</li>
 </ul>
 <h2>4. Base jurídica</h2>
 <p>O processamento baseia-se na execução de um contrato de venda (Art. 6.1.b do RGPD) e no cumprimento de obrigações legais (Art. 6.1.c do RGPD).</p>
 <h2>5. Retenção de dados</h2>
-<p>Os dados relacionados com encomendas são retidos durante 10 anos em conformidade com as obrigações fiscais italianas. Os dados técnicos de navegação são retidos por um período máximo de 12 meses.</p>
+<p>Os dados das encomendas são conservados pelo período exigido pela legislação fiscal e contabilística aplicável à empresa e à encomenda. Os dados técnicos de navegação são conservados no máximo 12 meses.</p>
 <h2>6. Destinatários dos dados</h2>
 <p>Os seus dados poderão ser partilhados com:</p>
 <ul>
-<li>correios parceiros para remessa (por exemplo, BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>a transportadora atribuída conforme o país de destino</li>
 <li>autoridades fiscais e administrativas quando exigido por lei</li>
 <li>Fornecedores de TI que gerem a infraestrutura do site (ao abrigo de um Acordo de Processamento de Dados específico nos termos do Art. 28 do RGPD)</li>
 </ul>
 <h2>7. Seus direitos (RGPD)</h2>
-<p>A qualquer momento poderá exercer os seus direitos de acesso, retificação, apagamento, restrição de tratamento, portabilidade de dados e oposição escrevendo para info@gadgetspothub.com. Você também tem o direito de apresentar uma reclamação à Autoridade Italiana de Proteção de Dados (www.garanteprivacy.it) ou à sua autoridade supervisora ​​nacional.</p>
+<p>A qualquer momento poderá exercer os direitos de acesso, retificação, apagamento, limitação, portabilidade e oposição escrevendo para info@gadgetspothub.com. Tem também o direito de apresentar uma reclamação à autoridade de proteção de dados do país da UE onde reside.</p>
 <h2>8. Transferências para fora da UE</h2>
-<p>Os seus dados são armazenados em servidores localizados na União Europeia. Quaisquer transferências para fora da UE ocorrem apenas para países com uma decisão de adequação ou sob cláusulas contratuais padrão.</p>
+<p>O responsável está sediado nos Estados Unidos, pelo que os dados podem ser tratados nos Estados Unidos e na UE, com garantias como as Cláusulas Contratuais-Tipo.</p>
 <h2>9. Alterações nesta Política de Privacidade</h2>
 <p>Netmart LLC reserva-se o direito de modificar esta Política de Privacidade a qualquer momento. As atualizações serão publicadas nesta página com a data da alteração.</p>
 <h2>10. Contato</h2>

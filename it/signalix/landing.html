@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Signalix™ — Antenna TV digitale da interno | Senza canoni mensili</title>
-<meta name="description" content="Signalix™: antenna TV digitale da interno. Si collega a qualsiasi televisore in 60 secondi, i canali gratuiti del digitale terrestre, senza abbonamento, decoder o canoni mensili. Pagamento alla consegna, spedizione gratuita 24/48h.">
+<meta name="description" content="Signalix™: antenna TV digitale da interno per i canali gratuiti del digitale terrestre, secondo la copertura locale e il televisore. Pagamento alla consegna.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://gadgetspothub.com/it/signalix/landing.html">
@@ -59,9 +71,9 @@ window.SITE_CONFIG = {
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Consegna veloce entro 24/48 ore + Garanzia soddisfatti o rimborsati</span>
+    <span class="gift-strip">🚚 Consegna in 24/48 ore</span>
     <h1>Smetti di sprecare soldi in abbonamenti: guarda la TV <span class="hl">senza canoni mensili</span> — Signalix™ è pronto in <span class="hl">60 secondi</span></h1>
-    <p class="lead"><strong>Signalix™</strong> trova automaticamente un segnale disponibile, si collega a qualsiasi televisore in meno di un minuto e ti dà accesso a <strong>i canali gratuiti del digitale terrestre</strong> — senza abbonamento, decoder o canoni mensili. Paghi solo alla consegna.</p>
+    <p class="lead">Signalix™ è un'antenna da interno per i canali gratuiti del digitale terrestre. I canali ricevuti dipendono dalla copertura locale e dal televisore. Paghi solo alla consegna.</p>
     <div class="hero-image hero-image-mobile-only">
       <img decoding="async" src="/assets/img/products/signalix/hero.png" alt="Kit antenna TV digitale Signalix™ da interno" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
@@ -119,10 +131,10 @@ window.SITE_CONFIG = {
     <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™: un solo acquisto, niente canoni TV mensili" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">01 — Un solo acquisto, niente canoni</div>
-      <h3>Risparmia centinaia di euro ogni anno</h3>
+      <h3>Un solo acquisto</h3>
       <div class="tag-row"><span class="tag">Niente abbonamenti</span><span class="tag">Niente rinnovi automatici</span><span class="tag">Paghi una volta</span></div>
       <p>Ogni mese paghi abbonamenti TV, piattaforme di streaming, decoder e costi nascosti che pesano sul budget. Con <strong>Signalix™</strong> elimini tutto questo con un unico acquisto.</p>
-      <p class="italic">Goditi sport, film, serie, news e molto altro senza canoni mensili. Paghi una volta e inizi a risparmiare subito.</p>
+      <p class="italic">I canali gratuiti del digitale terrestre non richiedono un abbonamento.</p>
     </div>
   </div>
 </section>
@@ -134,7 +146,7 @@ window.SITE_CONFIG = {
       <div class="num-eyebrow">02 — Pronto in 60 secondi</div>
       <h3>Collega, aspetta 60 secondi e guarda</h3>
       <div class="tag-row"><span class="tag">60 secondi</span><span class="tag">Qualsiasi TV</span><span class="tag">Scansione automatica</span></div>
-      <p>Dimentica installazioni complicate, tecnici e attrezzature costose. <strong>Signalix™</strong> si collega a quasi qualsiasi televisore e cerca automaticamente i canali disponibili.</p>
+      <p>Colleghi Signalix™ a un televisore compatibile e avvii la ricerca dei canali.</p>
       <p class="italic">Anche le TV più vecchie possono ricevere di nuovo il segnale in pochi istanti. Lo colleghi e fa tutto da solo.</p>
     </div>
   </div>
@@ -146,8 +158,8 @@ window.SITE_CONFIG = {
     <div>
       <div class="num-eyebrow">03 — Segnale potente anche dove la copertura è debole</div>
       <h3>Ricezione stabile in zone rurali, costiere e montane</h3>
-      <div class="tag-row"><span class="tag">Copertura debole</span><span class="tag">Fino a 4K</span><span class="tag">Portatile</span></div>
-      <p>Vivi in una zona dove il segnale sparisce o si interrompe spesso? <strong>Signalix™</strong> è progettato per una ricezione stabile e affidabile anche in aree rurali, in costa, in montagna o lontano dalle grandi città. Immagine nitida, riproduzione fluida e qualità fino al <strong>4K</strong> — senza interruzioni durante i tuoi programmi, film e eventi sportivi preferiti.</p>
+      <div class="tag-row">Portatile</div>
+      <p>La ricezione dipende dalla copertura del digitale terrestre nel luogo in cui ti trovi e dalla posizione dell'antenna.</p>
       <p class="italic">Leggero e portatile: usalo a casa, in camper, in vacanza o ovunque tu abbia una TV.</p>
     </div>
   </div>
@@ -164,7 +176,7 @@ window.SITE_CONFIG = {
     <tr><td>Copertura</td><td>Debole in zone rurali / montane</td><td class="win">Progettato per aree a basso segnale</td></tr>
     <tr><td>Canali</td><td>Limitati dal tuo piano</td><td class="win">Migliaia di canali in chiaro</td></tr>
     <tr><td>Portabilità</td><td>Fisso a casa</td><td class="win">Casa, camper, vacanza</td></tr>
-    <tr><td>Prezzo</td><td>197,00 €</td><td class="win">Solo 59,00 €</td></tr>
+    
   </table>
 </section>
 
@@ -187,7 +199,7 @@ window.SITE_CONFIG = {
         <li>Pronto all’uso in 60 secondi — niente decoder</li>
         <li>Leggero e portatile: casa, camper o vacanza</li>
         <li>Istruzioni in italiano</li>
-        <li>Garanzia 2 anni · 30 giorni soddisfatti o rimborsati · Spedizione 24/48h COD</li>
+        <li>Garanzia 2 anni · Reso 30 giorni · Spedizione 24/48h</li>
       </ul>
       <a href="#order-form" class="cta-btn">ORDINA ORA! →</a>
     </div>
@@ -203,11 +215,11 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Funziona anche con le TV più vecchie?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Sì. Signalix™ si collega a quasi qualsiasi televisore — anche i modelli più datati che hanno difficoltà con il segnale digitale moderno.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Funziona in zone rurali o montane?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Sì. Il ricevitore è progettato per catturare il segnale anche in aree rurali, costiere, montane o poco coperte, con un’immagine nitida fino al 4K.</p></div></div>
+    <div class="faq-a">Dipende dalla copertura del digitale terrestre nella tua zona.</div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Posso pagare alla consegna?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Sì. Paghi il corriere quando il prodotto arriva — nessun pagamento online. Tieni pronti <strong>59,00 €</strong>.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Cosa succede se non sono soddisfatto?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Hai 30 giorni soddisfatti o rimborsati e garanzia 2 anni per i difetti di fabbrica. Il servizio clienti ti assiste per il reso. Serve aiuto prima o dopo l’ordine? Contattaci in qualsiasi momento.</p></div></div>
+    <div class="faq-a">30 giorni per il reso; le spese di reso sono a carico del cliente, salvo prodotto difettoso. Garanzia legale di 2 anni. Per assistenza scrivi a info@gadgetspothub.com.</div></div>
 </section>
 
 <footer class="site-footer">

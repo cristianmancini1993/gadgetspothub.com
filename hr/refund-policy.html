@@ -2,6 +2,18 @@
 
 <html lang="hr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Politika povrata novca | gadgetspothub.com</title>
-<meta content="30-dnevno jamstvo zadovoljstva. Kako vratiti proizvod i dobiti puni povrat novca." name="description"/>
+<meta content="Povrat u roku od 30 dana; troškove povratne dostave snosi kupac, osim ako je proizvod neispravan." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -22,7 +34,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
+<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo pohranu nužnu za rad stranice i, samo uz vaš pristanak, Google Ads kolačiće za mjerenje oglasa.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -34,27 +46,21 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Politika povrata novca i povrata</h1>
 <p class="policy-page__updated">Zadnje ažuriranje: 2026</p>
-<p>Vaše zadovoljstvo naš je prioritet. Imate 30 dana da vratite proizvod ako niste zadovoljni, uz puni povrat plaćenog iznosa.</p>
+<p>Povrat u roku od 30 dana; troškove povratne dostave snosi kupac, osim ako je proizvod neispravan.</p>
 <h2>1. Pravo na odustanak</h2>
-<p>Sukladno EU Direktivi o pravima potrošača (2011/83/EU) i talijanskoj zakonskoj uredbi 206/2005, potrošač ima 14 dana od primitka za odustajanje od ugovora. Netmart LLC dobrovoljno produljuje ovo razdoblje na 30 dana.</p>
+<p>Sukladno EU Direktivi o pravima potrošača (2011/83/EU), potrošač ima 14 dana od primitka za odustajanje od ugovora. Netmart LLC dobrovoljno produljuje ovo razdoblje na 30 dana.</p>
 <h2>2. Kako zatražiti povrat novca</h2>
 <p>Kako biste započeli postupak povrata, kontaktirajte nas u roku od 30 dana od isporuke tako što ćete nam pisati na info@gadgetspothub.com. Uključite:</p>
 <ul>
 <li>Broj narudžbe (naći ćete ga u potvrdi)</li>
 <li>Proizvod za povrat</li>
 <li>Razlog povrata (neobavezno, ali korisno za poboljšanje naše usluge)</li>
-<li>IBAN za povrat novca</li>
 </ul>
-<p>Poslat ćemo vam detaljne upute za povrat u roku od 24 sata.</p>
+<p>Zatim ćemo vam poslati upute za povrat. IBAN tražimo tek u trenutku povrata novca.</p>
 <h2>3. Stanje proizvoda</h2>
-<p>Proizvod je potrebno vratiti:</p>
-<ul>
-<li>u originalnom pakiranju</li>
-<li>komplet sa svom dodatnom opremom (baterije, punjač, ​​priručnik itd.)</li>
-<li>u neoštećenom stanju</li>
-</ul>
-<p>Prihvaćaju se normalni znakovi inspekcije: pravo na povlačenje omogućuje vam da "pregledate" artikl kao što biste to učinili u fizičkoj trgovini.</p>
+<p>Proizvod možete pregledati kao što biste to učinili u fizičkoj trgovini. Odgovarate samo za umanjenje vrijednosti nastalo rukovanjem koje nadilazi takav pregled. Vratite i dodatnu opremu koju ste primili.</p>
 <h2>4. Troškovi povratne dostave</h2>
+<p>Povrat u roku od 30 dana; troškove povratne dostave snosi kupac, osim ako je proizvod neispravan.</p>
 <p>Troškove povratne dostave snosi kupac, osim u sljedećim slučajevima gdje Netmart LLC također pokriva troškove povratne dostave:</p>
 <ul>
 <li>Neispravan proizvod pri primitku</li>
@@ -62,14 +68,14 @@
 <li>Proizvod oštećen tijekom transporta</li>
 </ul>
 <h2>5. Vremenski okvir povrata</h2>
-<p>Povrat novca se vrši u roku od 14 dana od primitka vraćenog proizvoda, bankovnom doznakom na IBAN koji je dostavio kupac. Povrat novca pokriva puni plaćeni iznos, isključujući sve troškove povratne dostave koje snosi kupac.</p>
+<p>Povrat novca se vrši u roku od 14 dana od primitka vraćenog proizvoda, bankovnom doznakom na IBAN koji kupac dostavi u tom trenutku. Povrat novca pokriva puni plaćeni iznos, isključujući sve troškove povratne dostave koje snosi kupac.</p>
 <h2>6. Neispravan proizvod</h2>
 <p>U slučaju neispravnog ili nesukladnog proizvoda, imate pravo — po vlastitom izboru — na:</p>
 <ul>
 <li>Besplatna zamjena za identičan radni proizvod</li>
 <li>Potpuni povrat uplaćenog iznosa</li>
 </ul>
-<p>Zakonsko jamstvo sukladnosti pokriva proizvode 24 mjeseca od isporuke, kako je navedeno u člancima 128-135 Talijanskog zakona o potrošačima.</p>
+<p>Zakonsko jamstvo sukladnosti traje 2 godine od isporuke, u skladu s Direktivom (EU) 2019/771.</p>
 <h2>7. Artikli koji nisu podobni za povrat</h2>
 <p>Prema zakonu, određeni proizvodi nisu obuhvaćeni pravom na povlačenje (npr. personalizirani predmeti, zapečaćeni iz higijenskih razloga nakon otvaranja, softver/digitalni sadržaj bez pečata). Ovi se slučajevi ne odnose na većinu naših proizvoda, ali bit će izričito označeni na stranici proizvoda ako su relevantni.</p>
 <h2>8. Pojednostavljeni postupak</h2>
@@ -102,11 +108,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
-</div></footer>
-</body>
-</html>
-L</strong> — All rights reserved.</div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Sva prava pridržana. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hr" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Neke slike na ovoj stranici izrađene su ili izmijenjene uz pomoć umjetne inteligencije i služe isključivo u ilustrativne svrhe. Možda ne prikazuju vjerno stvarni izgled, veličinu, boje, značajke ili performanse proizvoda.</p></footer>
 </body>
 </html>

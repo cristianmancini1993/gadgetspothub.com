@@ -2,6 +2,18 @@
 
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -37,32 +49,33 @@
 <p class="policy-page__updated">Pēdējo reizi atjaunināts: 2026</p>
 <p>Šajā Privātuma politikā ir aprakstīts, kā Netmart LLC (Datu pārzinis) vāc, izmanto un aizsargā vietnes <a href="/">gadgetspothub.com</a> lietotāju personas datus saskaņā ar Regulu (ES) 2016/679 (“VDAR”) un piemērojamiem valsts datu aizsardzības tiesību aktiem.</p>
 <h2>1. Datu pārzinis</h2>
-<p>Netmart LLC — County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
+<p>Netmart LLC (ASV) — County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 <h2>2. Mūsu apkopotie dati</h2>
-<p>Veicot pasūtījumu, mēs ievācam šādus personas datus: pilns vārds, tālruņa numurs, piegādes adrese. Mēs arī automātiski apkopojam tehniskos datus (IP adresi, pārlūkprogrammas veidu, apmeklētās lapas) drošības un analītikas nolūkos.</p>
+<p>Veicot pasūtījumu, mēs ievācam šādus personas datus: pilns vārds, tālruņa numurs, piegādes adrese. Mēs arī automātiski apkopojam tehniskos datus (IP adresi, pārlūkprogrammas veidu, apmeklētās lapas) drošības un vietnes darbības nolūkos, kā arī reklāmas klikšķa parametrus, lai pasūtījumus sasaistītu ar reklāmām (sk. Sīkdatņu politiku).</p>
 <h2>3. Apstrādes mērķis</h2>
 <p>Jūsu dati tiek apstrādāti tikai, lai:</p>
 <ul>
 <li>apstrādāt pasūtījumu un organizēt piegādi</li>
 <li>sazinieties ar jums, lai apstiprinātu pasūtījumu</li>
 <li>apstrādāt atgriešanas vai klientu apkalpošanas pieprasījumus</li>
-<li>izpildīt nodokļu un grāmatvedības saistības saskaņā ar Itālijas un ES tiesību aktiem</li>
+<li>izpildīt nodokļu un grāmatvedības saistības saskaņā ar uzņēmumam un pasūtījumam piemērojamiem tiesību aktiem</li>
 </ul>
 <h2>4. Juridiskais pamats</h2>
-<p>Apstrāde tiek veikta, pamatojoties uz pārdošanas līguma izpildi (VDAR 6. panta 1. punkta b apakšpunkts) un atbilstību juridiskajām saistībām (VDAR 6. panta 1. punkta c) apakšpunkts.</p>
+<p>Apstrāde tiek veikta, pamatojoties uz pārdošanas līguma izpildi (VDAR 6. panta 1. punkta b apakšpunkts) un atbilstību juridiskajām saistībām (VDAR 6. panta 1. punkta c) apakšpunkts). Reklāmas sīkdatnes tiek izmantotas, pamatojoties uz jūsu piekrišanu (VDAR 6. panta 1. punkta a) apakšpunkts).</p>
 <h2>5. Datu saglabāšana</h2>
-<p>Ar pasūtījumiem saistītie dati tiek glabāti 10 gadus saskaņā ar Itālijas nodokļu saistībām. Tehniskie pārlūkošanas dati tiek glabāti ne ilgāk kā 12 mēnešus.</p>
+<p>Ar pasūtījumiem saistītie dati tiek glabāti tik ilgi, cik to prasa uzņēmumam un pasūtījumam piemērojamie nodokļu un grāmatvedības tiesību akti. Tehniskie pārlūkošanas dati tiek glabāti ne ilgāk kā 12 mēnešus.</p>
 <h2>6. Datu saņēmēji</h2>
 <p>Jūsu dati var tikt kopīgoti ar:</p>
 <ul>
-<li>partneru kurjeri piegādei (piemēram, BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>kurjeri piegādei, atbilstoši galamērķa valstij</li>
+<li>Google (Google Ads) — reklāmas mērīšanai, saskaņā ar Sīkdatņu politiku</li>
 <li>nodokļu un administratīvās iestādes, ja to pieprasa likums</li>
 <li>IT pakalpojumu sniedzēji, kas pārvalda vietnes infrastruktūru (saskaņā ar īpašu datu apstrādes līgumu saskaņā ar VDAR 28. pantu)</li>
 </ul>
 <h2>7. Jūsu tiesības (VDAR)</h2>
-<p>Jebkurā laikā varat izmantot savas piekļuves, labošanas, dzēšanas, apstrādes ierobežošanas, datu pārnesamības un iebildumu tiesības, rakstot uz info@gadgetspothub.com . Jums ir arī tiesības iesniegt sūdzību Itālijas datu aizsardzības iestādei ( www.garanteprivacy.it ) vai jūsu valsts uzraudzības iestādei.</p>
-<h2>8. Pārsūtījumi ārpus ES</h2>
-<p>Jūsu dati tiek glabāti serveros, kas atrodas Eiropas Savienībā. Jebkāda pārsūtīšana ārpus ES notiek tikai tajās valstīs, kurās ir pieņemts lēmums par atbilstību vai saskaņā ar līguma standartklauzulām.</p>
+<p>Jebkurā laikā varat izmantot savas piekļuves, labošanas, dzēšanas, apstrādes ierobežošanas, datu pārnesamības un iebildumu tiesības, rakstot uz info@gadgetspothub.com . Jums ir arī tiesības iesniegt sūdzību tās ES valsts datu aizsardzības iestādei, kurā dzīvojat.</p>
+<h2>8. Starptautiskā datu pārsūtīšana</h2>
+<p>Datu pārzinis atrodas ASV, tāpēc jūsu dati var tikt apstrādāti Amerikas Savienotajās Valstīs un Eiropas Savienībā, piemērojot atbilstošas garantijas, piemēram, līguma standartklauzulas.</p>
 <h2>9. Izmaiņas šajā Privātuma politikā</h2>
 <p>Netmart LLC patur tiesības jebkurā laikā mainīt šo Privātuma politiku. Atjauninājumi tiks publicēti šajā lapā ar izmaiņu datumu.</p>
 <h2>10. Sazināties</h2>
@@ -87,7 +100,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visas tiesības aizsargātas. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lv" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Daži šajā lapā redzamie attēli ir izveidoti vai pārveidoti, izmantojot mākslīgo intelektu, un tiek izmantoti tikai ilustratīviem nolūkiem. Tie var precīzi neatspoguļot izstrādājuma patieso izskatu, izmēru, krāsas, īpašības vai veiktspēju.</p></footer>
 </body>
 </html>

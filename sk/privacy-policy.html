@@ -2,6 +2,18 @@
 
 <html lang="sk">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -46,23 +58,23 @@
 <li>spracovať vašu objednávku a zabezpečiť doručenie</li>
 <li>kontaktujte Vás pre potvrdenie objednávky</li>
 <li>spracovávať vrátenia tovaru alebo požiadavky na zákaznícky servis</li>
-<li>plniť daňové a účtovné povinnosti podľa talianskeho práva a práva EÚ</li>
+<li>plniť daňové a účtovné povinnosti vzťahujúce sa na spoločnosť a objednávku</li>
 </ul>
 <h2>4. Právny základ</h2>
 <p>Spracovanie je založené na plnení kúpnej zmluvy (čl. 6.1.b GDPR) a na dodržiavaní zákonných povinností (čl. 6.1.c GDPR).</p>
 <h2>5. Uchovávanie údajov</h2>
-<p>Údaje súvisiace s objednávkami sa uchovávajú 10 rokov v súlade s talianskymi daňovými povinnosťami. Technické údaje o prehliadaní sa uchovávajú maximálne 12 mesiacov.</p>
+<p>Údaje súvisiace s objednávkami sa uchovávajú počas doby, ktorú vyžadujú daňové a účtovné predpisy vzťahujúce sa na spoločnosť a objednávku. Technické údaje o prehliadaní sa uchovávajú maximálne 12 mesiacov.</p>
 <h2>6. Príjemcovia údajov</h2>
 <p>Vaše údaje môžu byť zdieľané s:</p>
 <ul>
-<li>partnerskí kuriéri na prepravu (napr. BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>kuriéri na prepravu podľa cieľovej krajiny</li>
 <li>daňové a správne orgány, ak to vyžaduje zákon</li>
 <li>Poskytovatelia IT spravujúci infraštruktúru stránok (na základe osobitnej zmluvy o spracovaní údajov podľa čl. 28 GDPR)</li>
 </ul>
 <h2>7. Vaše práva (GDPR)</h2>
-<p>Svoje práva na prístup, opravu, vymazanie, obmedzenie spracovania, prenosnosť údajov a námietku môžete kedykoľvek uplatniť napísaním na info@gadgetspothub.com. Máte tiež právo podať sťažnosť talianskemu úradu na ochranu údajov ( www.garanteprivacy.it ) alebo vášmu národnému dozornému orgánu.</p>
+<p>Svoje práva na prístup, opravu, vymazanie, obmedzenie spracovania, prenosnosť údajov a námietku môžete kedykoľvek uplatniť napísaním na info@gadgetspothub.com. Máte tiež právo podať sťažnosť úradu na ochranu údajov v krajine EÚ, v ktorej žijete.</p>
 <h2>8. Prevody mimo EÚ</h2>
-<p>Vaše údaje sú uložené na serveroch umiestnených v Európskej únii. Akékoľvek prevody mimo EÚ sa uskutočňujú iba do krajín s rozhodnutím o primeranosti alebo podľa štandardných zmluvných doložiek.</p>
+<p>Prevádzkovateľ sídli v Spojených štátoch, preto môžu byť vaše údaje spracúvané v Spojených štátoch a v EÚ so zárukami, ako sú štandardné zmluvné doložky.</p>
 <h2>9. Zmeny týchto zásad ochrany osobných údajov</h2>
 <p>Netmart LLC si vyhradzuje právo kedykoľvek zmeniť tieto Zásady ochrany osobných údajov. Aktualizácie budú zverejnené na tejto stránke s dátumom zmeny.</p>
 <h2>10. Kontakt</h2>

@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="sl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -32,7 +44,7 @@ window.SITE_CONFIG = {
   LP_ID: 'si-3293',
   FORM_ENDPOINT: 'https://hook.eu2.make.com/7nudarijfrsvnhnwfnpqfh2t8vqt109i',
   SUBMITTING_LABEL: 'Pošiljanje...',
-  COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb za izboljšanje izkušnje in analitiko.',
+  COOKIE_TEXT: 'Uporabljamo shrambo, nujno za delovanje strani, in samo z vašim soglasjem piškotke Google Ads za merjenje oglasov.',
   COOKIE_ACCEPT: 'Sprejmi',
   COOKIE_LEARN: 'Izvedi več'
 };
@@ -41,13 +53,13 @@ window.SITE_CONFIG = {
 </head>
 <body>
 
-<div class="topbar">🔥 BREZPLAČNA DOSTAVA — PLAČILO PO POVZETJU 🔥</div>
+<div class="topbar">BREZPLAČNA DOSTAVA — PLAČILO PO POVZETJU</div>
 
 
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Hitra dostava v 24/48 urah + Garancija zadovoljstva ali vračilo denarja</span>
+    <span class="gift-strip">🚚 Dostava v 24/48 urah</span>
     <h1>Prenosni hladilni ventilator <span class="hl">GlacierAir™</span>: osveži, navlaži in prefiltrira zrak v prostoru — <span class="hl">brez namestitve</span></h1>
     <p class="lead"><strong>GlacierAir™</strong> povleče zrak iz prostora, ga potisne skozi vlažen filter in ga vrne občutno svežejšega, čistejšega in prijetneje vlažnega. Filtri <strong>HEPA</strong>, tih nočni način, kolesca za premikanje iz sobe v sobo — in plačate šele ob dostavi.</p>
     <div class="hero-image hero-image-mobile-only">
@@ -116,19 +128,6 @@ window.SITE_CONFIG = {
   </div>
 </section>
 
-<section class="why-block wrap">
-  <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-2.webp?v=20261007" alt="GlacierAir čist zrak s filtri HEPA" loading="lazy"></div>
-    <div>
-      <div class="num-eyebrow">02 — Čistejši zrak in več vlage v suhih prostorih</div>
-      <h3>Filtri HEPA in samodejni način za zdravo udobje</h3>
-      <div class="tag-row"><span class="tag">Filter HEPA</span><span class="tag">Aktivno oglje</span><span class="tag">Samodejni način</span></div>
-      <p>V samodejnem načinu naprava sama prilagodi hitrost ventilatorja, vlažen filter pa doda vlago suhemu zraku zaprtih prostorov. Filter <strong>HEPA</strong> in predfilter zadržita prah, dlačice in delce iz zraka.</p>
-      <p class="italic">Pralni in večkrat uporabni filtri za leta: brez stalnih stroškov zamenjave.</p>
-    </div>
-  </div>
-</section>
-
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
     <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-3.webp?v=20261007" alt="GlacierAir tih nočni način" loading="lazy"></div>
@@ -153,7 +152,6 @@ window.SITE_CONFIG = {
     <tr><td>Vzdrževanje</td><td>Servisi in redni pregledi</td><td class="win">Filter sperete, rezervoar napolnite z vodo</td></tr>
     <tr><td>Ponoči</td><td>Pogosto moteč</td><td class="win">Nočni način na najnižji hitrosti</td></tr>
     <tr><td>Zrak</td><td>Osnovni filtri</td><td class="win">HEPA + pralno aktivno oglje</td></tr>
-    <tr><td>Cena</td><td>330,00 €</td><td class="win">Le 99,00 €</td></tr>
   </table>
 </section>
 
@@ -173,10 +171,11 @@ window.SITE_CONFIG = {
       <ul>
         <li><strong>1× GlacierAir</strong> prenosni hladilni ventilator z vlažnim filtrom in funkcijo vlaženja</li>
         <li>Daljinec + pametni nadzor prek aplikacije</li>
-        <li>3× pralni predfiltri z aktivnim ogljem (2 gratis)</li>
-        <li>3× pralni filtri HEPA (2 gratis)</li>
+        <li>3× pralni predfiltri z aktivnim ogljem</li>
+        <li>3× pralni filtri HEPA</li>
         <li>Snemljiv rezervoar za vodo, ki ga lahko sperete</li>
-        <li>Priročnik v slovenščini · 2 leti garancije · 30 dni za vračilo · Dostava 24/48 h po povzetju</li>
+        <li>Priročnik v slovenščini · 2-letna zakonska garancija · Dostava 24/48 h po povzetju</li>
+        <li>30-dnevno vračilo; stroške povratnega pošiljanja plača kupec, razen če je izdelek okvarjen.</li>
       </ul>
       <a href="#order-form" class="cta-btn">NAROČI ZDAJ! →</a>
     </div>
@@ -192,11 +191,11 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Ali osveži celotno stanovanje?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>GlacierAir je prenosna naprava in deluje na zrak v prostoru, v katerem stoji, predvsem v smeri, kamor je obrnjen. Na kolescih ga premaknete tja, kjer ste vi. Ni nadomestilo za trajno vgrajen sistem za celotno stanovanje.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Ali je ponoči glasen?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>V nočnem načinu ventilator deluje na najnižji hitrosti, zato ga mnogi puščajo prižganega med spanjem.</p></div></div>
+    <div class="faq-a"><p>V nočnem načinu ventilator deluje na najnižji hitrosti, zato ga lahko puščate prižganega med spanjem.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Ali lahko plačam po povzetju?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Da. Plačate po povzetju kurirju, ko izdelek prispe na dom. Pripravite <strong>99,00 €</strong>.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Kaj če nisem zadovoljen?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Imate 30 dni za vračilo. Naprava ima tudi 2 leti garancije, naša služba za stranke pa vam pomaga pri vračilu in podpori.</p></div></div>
+  <div class="faq-item"><button class="faq-q" type="button"><span>Ali lahko izdelek vrnem?</span><span class="arrow">▾</span></button>
+    <div class="faq-a"><p>30-dnevno vračilo; stroške povratnega pošiljanja plača kupec, razen če je izdelek okvarjen. Velja 2-letna zakonska garancija.</p></div></div>
 </section>
 
 <footer class="site-footer">

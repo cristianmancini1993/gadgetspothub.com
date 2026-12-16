@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,26 +25,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HyperTrimmer™ 3000 — Tagliaerba a batteria 4-in-1</title>
-<meta name="description" content="HyperTrimmer™ 3000: decespugliatore con motore brushless 3000 W e doppia batteria agli ioni di litio 60 V (12h di autonomia totale, 1,2 kg). Taglia erba alta, arbusti e bordi senza cavi e senza benzina. Pagamento alla consegna, spedizione gratuita 24/48h.">
+<meta name="description" content="HyperTrimmer™ 3000: decespugliatore a batteria con due batterie, caricabatterie e tre teste di taglio. Pagamento alla consegna, spedizione gratuita 24/48h.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#16a34a">
 <link rel="canonical" href="https://gadgetspothub.com/it/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="it" href="https://gadgetspothub.com/it/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="es" href="https://gadgetspothub.com/es/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="fr" href="https://gadgetspothub.com/fr/hypertrimmer/landing.html">
-<link rel="alternate" hreflang="de" href="https://gadgetspothub.com/de/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="en" href="https://gadgetspothub.com/en/hypertrimmer/landing.html">
 <link rel="alternate" hreflang="x-default" href="/">
 <meta property="og:type" content="product">
 <meta property="og:title" content="HyperTrimmer™ 3000">
-<meta property="og:description" content="Decespugliatore brushless 3000 W con doppia batteria 60 V (12h autonomia, 1,2 kg). Taglia erba alta e arbusti senza cavi. Pagamento alla consegna.">
+<meta property="og:description" content="Decespugliatore a batteria con due batterie e tre teste di taglio. Pagamento alla consegna.">
 <meta property="og:image" content="https://gadgetspothub.com/assets/img/products/hypertrimmer/hero.png">
 <meta property="og:url" content="https://gadgetspothub.com/it/hypertrimmer/landing.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/webp" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://connect.facebook.net">
 <link rel="preload" as="image" type="image/webp" href="/assets/img/products/hypertrimmer/hero.webp" imagesrcset="/assets/img/products/hypertrimmer/hero-sm.webp 520w, /assets/img/products/hypertrimmer/hero.webp 1040w" imagesizes="(max-width: 600px) 100vw, 520px" fetchpriority="high">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap">
 <link rel="stylesheet" href="/assets/css/variables.css">
@@ -45,7 +53,7 @@
   "@type": "Product",
   "name": "HyperTrimmer™ 3000",
   "image": "https://gadgetspothub.com/assets/img/products/hypertrimmer/hero.png",
-  "description": "Tagliaerba e decespugliatore con motore brushless da 3000 W e doppia batteria agli ioni di litio da 60 V (6 ore di autonomia per batteria). Solo 1,2 kg, manico telescopico e testa girevole a 180°. Sistema 4-in-1 con teste di taglio intercambiabili.",
+  "description": "Decespugliatore a batteria con due batterie, caricabatterie e tre teste di taglio.",
   "brand": { "@type": "Brand", "name": "HyperTrimmer" },
   "offers": {
     "@type": "Offer",
@@ -101,12 +109,12 @@ window.SITE_CONFIG = {
 <section class="hero-headline">
   <div class="container">
     
-    <h1 class="hero-headline__title">Come polverizzare erbacce, rovi spessi e curare i bordi del tuo prato nella metà del tempo, senza l'ingombro di un rasaerba da 18 kg <em>(grazie a un sistema a triplo taglio da soli 1,2 kg)</em></h1>
-    <p class="hero-headline__subtitle">Chi ha un giardino hanno già abbandonato i vecchi motori a benzina per HyperTrimmer: la nuova e potente soluzione senza fili a doppia batteria. Scopri il segreto per arrivare a tagliare esattamente dove il tuo vecchio tagliaerba si arrende, pagando comodamente al corriere. <strong>Continua a leggere…</strong></p>
+    <h1 class="hero-headline__title">Decespugliatore a batteria per erba, sterpaglie e bordi, con tre sistemi di taglio</h1>
+    <p class="hero-headline__subtitle">HyperTrimmer è un decespugliatore senza fili con due batterie. Paghi al corriere alla consegna.</p>
     <div class="hero-headline__image">
       <picture>
         <source type="image/webp" srcset="/assets/img/products/hypertrimmer/hero-sm.webp 520w, /assets/img/products/hypertrimmer/hero.webp 1040w" sizes="(max-width: 600px) 100vw, 520px">
-        <img src="/assets/img/products/hypertrimmer/hero.png" alt="HyperTrimmer 3000 — decespugliatore a batteria 60V brushless 3000W con doppia batteria al litio, 3 teste di taglio intercambiabili e cintura ergonomica" title="HyperTrimmer™ 3000 — Kit completo decespugliatore a batteria" width="520" height="400" loading="eager" fetchpriority="high" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+        <img src="/assets/img/products/hypertrimmer/hero.png" alt="HyperTrimmer 3000 — decespugliatore a batteria con 3 teste di taglio intercambiabili" title="HyperTrimmer™ 3000 — Kit completo decespugliatore a batteria" width="520" height="400" loading="eager" fetchpriority="high" decoding="async">
       </picture>
     </div>
   </div>
@@ -124,7 +132,7 @@ window.SITE_CONFIG = {
     <div class="price-discount__cards">
       <div class="price-card">
         <span class="price-card__icon" aria-hidden="true">🚚</span>
-        <span class="price-card__text"><strong>Spedizione gratuita</strong> entro 24 ore</span>
+        <span class="price-card__text">Spedizione gratuita</span>
       </div>
       <div class="price-card">
         <span class="price-card__icon" aria-hidden="true">💵</span>
@@ -141,11 +149,11 @@ window.SITE_CONFIG = {
 <!-- 5. BULLET POINTS -->
 <section class="bullet-points container">
   <ul class="bullet-list-checkmark">
-    <li>Motore <strong>brushless da 3000 W</strong> — taglia erba alta, arbusti spessi e vegetazione folta senza mai perdere potenza</li>
-    <li><strong>2 batterie agli ioni di litio da 60 V</strong> incluse — <strong>6 ore di autonomia per batteria</strong> (fino a 12 ore totali), lavora tutto il giorno senza fermarti</li>
+    <li>Motore brushless</li>
+    <li>2 batterie agli ioni di litio incluse</li>
     <li><strong>3 sistemi di taglio intercambiabili</strong> — filo in nylon, lama metallica e disco circolare per ogni tipo di lavoro</li>
-    <li>Solo <strong>1,2 kg</strong>, <strong>manico telescopico</strong> e <strong>testa girevole a 180°</strong> — massimo comfort e libertà di movimento anche dopo ore di utilizzo</li>
-    <li><strong>Eco-Power Zero Emissioni</strong> — niente fumi tossici, niente benzina, solo energia pulita per un giardino sano e un comfort assoluto</li>
+    <li>Manico telescopico e testa girevole</li>
+    <li><strong>Eco-Power Zero Emissioni</strong> — niente fumi tossici, niente benzina, solo energia pulita</li>
     <li>Perfetto per <strong>bordi, recinzioni, vialetti e angoli</strong> — arriva dove il tagliaerba normale non può</li>
     <li>Cintura ergonomica + protezione piante incluse — distribuisce il peso e protegge fiori e decorazioni</li>
   </ul>
@@ -156,12 +164,9 @@ window.SITE_CONFIG = {
   <div class="container">
     <form class="cod-form" novalidate>
       <h2 class="cod-form__title">COMPLETA L'ORDINE IN 30 SECONDI</h2>
-      <p class="cod-form__subtitle">Compila il modulo qui sotto. Verrai contattato entro 1 ora per confermare consegna e indirizzo.</p>
+      <p class="cod-form__subtitle">Compila il modulo qui sotto. Verrai contattato per confermare consegna e indirizzo.</p>
       <ul class="cod-form__social-proof" aria-live="polite">
-        <li class="cod-form__social-proof-item cod-form__social-proof-item--neutral">
-          <span class="cod-form__social-proof-icon" aria-hidden="true">👁</span>
-          <span>Attualmente <strong>338 persone</strong> stanno visualizzando questo prodotto</span>
-        </li>
+        
         
       </ul>
       <div class="cod-form__field">
@@ -195,17 +200,12 @@ window.SITE_CONFIG = {
     <div class="feature-benefit__inner">
       <div>
         <span class="feature-benefit__label">Caratteristica n°1</span>
-        <h2 class="feature-benefit__title">Doppia Batteria agli Ioni di Litio da 60 V <em>(Potenza continua, 100% Ecologico)</em></h2>
-        <p class="feature-benefit__text">I vecchi motori a scoppio richiedono <strong>miscela sporca</strong>, ti intossicano con i <strong>gas di scarico</strong> e ti costringono a una continua e costosa manutenzione. HyperTrimmer è totalmente elettrico con <strong>doppia batteria agli ioni di litio da 60 V</strong>: <strong>6 ore di autonomia per batteria</strong>, fino a <strong>12 ore totali</strong> di lavoro ininterrotto. Risparmierai centinaia di euro in carburante e ti godrai un taglio silenzioso e rilassante, che non disturberà mai la tranquillità del tuo vicinato.</p>
+        <h2 class="feature-benefit__title">Doppia batteria agli ioni di litio</h2>
+        <p class="feature-benefit__text">HyperTrimmer è elettrico, con due batterie agli ioni di litio: niente miscela e niente gas di scarico.</p>
       </div>
-      <figure class="feature-benefit__image">
-        <video width="540" height="400" autoplay muted loop playsinline preload="none" poster="/assets/img/products/hypertrimmer/feature-1-poster.jpg" aria-label="HyperTrimmer 3000 in azione con doppia batteria al litio 60V — zero benzina, zero gas di scarico, taglio silenzioso e ecologico" title="Video — HyperTrimmer 3000 con doppia batteria 60V">
-          <source src="/assets/img/products/hypertrimmer/feature-1.mp4" type="video/mp4">
-        </video>
-      </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora — Ricevilo entro 48 ore</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora</a>
     </div>
   </div>
 </section>
@@ -217,17 +217,17 @@ window.SITE_CONFIG = {
       <div>
         <span class="feature-benefit__label">Caratteristica n°2</span>
         <h2 class="feature-benefit__title">3 teste di taglio intercambiabili — un attrezzo per tutto</h2>
-        <p class="feature-benefit__text"><strong>Filo in nylon</strong> per erba e bordi rifiniti. <strong>Lama a 3 punte</strong> per erba alta e sterpaglie. <strong>Disco metallico circolare</strong> per arbusti e rami fino a 2 cm. Cambi la testa in 30 secondi senza attrezzi: un solo prodotto sostituisce 3 macchine diverse.</p>
+        <p class="feature-benefit__text"><strong>Filo in nylon</strong> per erba e bordi rifiniti. <strong>Lama a 3 punte</strong> per erba alta e sterpaglie. <strong>Disco metallico circolare</strong> per arbusti e rami. Cambi la testa: un solo prodotto sostituisce 3 macchine diverse.</p>
       </div>
       <figure class="feature-benefit__image">
         <picture>
           <source type="image/webp" srcset="/assets/img/products/hypertrimmer/feature-2.webp">
-          <img src="/assets/img/products/hypertrimmer/feature-2.png" alt="HyperTrimmer 3000 — sistema 3-in-1 con teste di taglio intercambiabili: filo in nylon, lama a 3 punte e disco metallico per ogni tipo di vegetazione" title="HyperTrimmer 3000 — 3 teste di taglio intercambiabili (filo, lama, disco)" width="540" height="400" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+          <img src="/assets/img/products/hypertrimmer/feature-2.png" alt="HyperTrimmer 3000 — sistema 3-in-1 con teste di taglio intercambiabili: filo in nylon, lama a 3 punte e disco metallico per ogni tipo di vegetazione" title="HyperTrimmer 3000 — 3 teste di taglio intercambiabili (filo, lama, disco)" width="540" height="400" loading="lazy" decoding="async">
         </picture>
       </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora — Ricevilo entro 48 ore</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora</a>
     </div>
   </div>
 </section>
@@ -238,17 +238,12 @@ window.SITE_CONFIG = {
     <div class="feature-benefit__inner">
       <div>
         <span class="feature-benefit__label">Caratteristica n°3</span>
-        <h2 class="feature-benefit__title">Taglio Chirurgico a 8.800 RPM <em>— Rifinisci i bordi nel 70% del tempo in meno</em></h2>
-        <p class="feature-benefit__text">Polverizza l'erba ribelle attorno ad <strong>aiuole, muretti e recinzioni</strong> in un singolo passaggio netto. Grazie al <strong>manico telescopico</strong> e alla <strong>testa girevole a 180°</strong> rifinisci <strong>oltre 50 metri di perimetro</strong> senza doverti mai inginocchiare o usare le vecchie forbici manuali, abbattendo il tempo di lavoro del <strong>70%</strong> e manovrando con una sola mano uno strumento che pesa appena <strong>1,2 kg</strong>!</p>
+        <h2 class="feature-benefit__title">Rifinitura dei bordi</h2>
+        <p class="feature-benefit__text">Rifinisci l'erba attorno ad aiuole, muretti e recinzioni. Il manico telescopico e la testa girevole ti aiutano a lavorare senza inginocchiarti.</p>
       </div>
-      <figure class="feature-benefit__image">
-        <video width="540" height="400" autoplay muted loop playsinline preload="none" poster="/assets/img/products/hypertrimmer/feature-3-poster.jpg" aria-label="HyperTrimmer 3000 — taglio chirurgico ad alta precisione lungo i bordi a 8.800 RPM con manico telescopico e testa girevole a 180°" title="Video — Rifinitura bordi con HyperTrimmer 3000">
-          <source src="/assets/img/products/hypertrimmer/feature-3.mp4" type="video/mp4">
-        </video>
-      </figure>
     </div>
     <div class="section-cta">
-      <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora — Ricevilo entro 48 ore</a>
+      <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora</a>
     </div>
   </div>
 </section>
@@ -267,13 +262,10 @@ window.SITE_CONFIG = {
           </tr>
         </thead>
         <tbody>
-          <tr><td class="is-bad">❌ Pesa 7-9 kg, schiena distrutta dopo 1 ora</td><td class="is-good">✅ Solo 1,2 kg, lavori ore senza affaticarti</td></tr>
-          <tr><td class="is-bad">❌ Rumore 95+ dB, devi indossare cuffie</td><td class="is-good">✅ Silenzioso, lavori in qualsiasi orario</td></tr>
-          <tr><td class="is-bad">❌ Benzina + olio + manutenzione costante</td><td class="is-good">✅ 2 batterie agli ioni di litio da 60 V, 6 ore di lavoro continuo ciascuna</td></tr>
+          <tr><td class="is-bad">❌ Motore a scoppio</td><td class="is-good">✅ Motore elettrico</td></tr>
+          <tr><td class="is-bad">❌ Benzina + olio + manutenzione costante</td><td class="is-good">✅ 2 batterie agli ioni di litio</td></tr>
           <tr><td class="is-bad">❌ Difficile partire a freddo, motore capriccioso</td><td class="is-good">✅ Avvio istantaneo con grilletto</td></tr>
-          <tr><td class="is-bad">❌ Una sola testa di taglio (filo)</td><td class="is-good">✅ 3 teste intercambiabili in 30 secondi</td></tr>
-          <tr><td class="is-bad">❌ Costo: 250-450€ + carburante annuo</td><td class="is-good">✅ 79,90€ tutto incluso, zero costi annui</td></tr>
-          <tr><td class="is-bad">❌ Inquinante, vietato in alcune zone urbane</td><td class="is-good">✅ Zero emissioni, usabile ovunque</td></tr>
+          <tr><td class="is-bad">❌ Una sola testa di taglio (filo)</td><td class="is-good">✅ 3 teste intercambiabili</td></tr>
         </tbody>
       </table>
     </div>
@@ -296,7 +288,7 @@ window.SITE_CONFIG = {
         <div class="limited-offer__trust">
           <div class="limited-offer__trust-card">
             <span class="limited-offer__trust-icon" aria-hidden="true">🚚</span>
-            <span>Spedizione veloce in 24 ore</span>
+            <span>Spedizione veloce</span>
           </div>
           <div class="limited-offer__trust-card">
             <span class="limited-offer__trust-icon" aria-hidden="true">💳</span>
@@ -320,25 +312,25 @@ window.SITE_CONFIG = {
 <section class="package-content">
   <div class="container">
     <h2 class="section__title">Cosa trovi nel pacco HyperTrimmer™ 3000</h2>
-    <p class="section__subtitle">Tutto incluso — pronto all'uso in 5 minuti</p>
+    <p class="section__subtitle">Contenuto della confezione</p>
     <div class="package-content__inner">
       <figure class="package-content__image">
         <picture>
           <source type="image/webp" srcset="/assets/img/products/hypertrimmer/package.webp">
-          <img src="/assets/img/products/hypertrimmer/package.png" alt="Contenuto completo della confezione HyperTrimmer 3000: corpo macchina, 2 batterie 60V agli ioni di litio, caricabatterie rapido, 3 teste di taglio (filo, lama, disco), cintura ergonomica, guanti, occhiali e manuale" title="Cosa trovi nella confezione di HyperTrimmer 3000" width="640" height="480" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+          <img src="/assets/img/products/hypertrimmer/package.png" alt="Contenuto della confezione HyperTrimmer 3000: corpo macchina, 2 batterie, caricabatterie, 3 teste di taglio, cintura, guanti, occhiali e manuale" title="Cosa trovi nella confezione di HyperTrimmer 3000" width="640" height="480" loading="lazy" decoding="async">
         </picture>
       </figure>
       <ul class="package-content__list">
-        <li><strong>1× HyperTrimmer™ 3000</strong> — corpo macchina con motore brushless da 3000 W, manico telescopico e testa girevole a 180° (solo 1,2 kg)</li>
-        <li><strong>2× Batterie agli ioni di litio da 60 V</strong> (6 ore di autonomia ciascuna, fino a 12 ore totali)</li>
+        <li>1× HyperTrimmer™ 3000 — corpo macchina con motore brushless, manico telescopico e testa girevole</li>
+        <li>2× Batterie agli ioni di litio</li>
         <li><strong>1× Caricabatterie rapido</strong></li>
         <li><strong>1× Bobina con filo da taglio</strong> in nylon (per erba e bordi)</li>
         <li><strong>1× Lama a 3 punte</strong> in acciaio (per sterpaglie ed erba alta)</li>
         <li><strong>1× Disco circolare metallico</strong> (per arbusti e rami)</li>
         <li><strong>1× Cintura ergonomica</strong> con imbottitura</li>
         <li><strong>1× Protezione integrata</strong> per piante e fiori</li>
-        <li class="is-bonus"><strong>1× Paio di guanti</strong> da lavoro <em>(in regalo)</em></li>
-        <li class="is-bonus"><strong>1× Occhiali di protezione</strong> <em>(in regalo)</em></li>
+        <li class="is-bonus"><strong>1× Paio di guanti</strong> da lavoro</li>
+        <li class="is-bonus"><strong>1× Occhiali di protezione</strong></li>
         <li><strong>1× Manuale d'uso in italiano</strong> + chiave di montaggio</li>
         <li class="is-bonus"><strong>Garanzia ufficiale 24 mesi</strong> inclusa</li>
       </ul>
@@ -349,7 +341,7 @@ window.SITE_CONFIG = {
           
         </div>
         <div class="section-cta section-cta--tight">
-          <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora — Ricevilo entro 48 ore</a>
+          <a href="#form-2" class="cta-button cta-button--orange">⚡ Ordina ora</a>
         </div>
       </div>
     </div>
@@ -361,7 +353,7 @@ window.SITE_CONFIG = {
   <div class="container">
     <form class="cod-form" novalidate>
       <h2 class="cod-form__title">⚡ ORDINA ORA — RICEVILO IN 24/48H</h2>
-      <p class="cod-form__subtitle">Compila il modulo qui sotto. Verrai contattato entro 1 ora per confermare consegna e indirizzo.</p>
+      <p class="cod-form__subtitle">Compila il modulo qui sotto. Verrai contattato per confermare consegna e indirizzo.</p>
       <div class="cod-form__field">
         <label class="cod-form__label" for="name2">Nome e cognome *</label>
         <input class="cod-form__input" type="text" id="name2" name="name" placeholder="Es. Mario Rossi" required minlength="3" autocomplete="name">
@@ -385,10 +377,7 @@ window.SITE_CONFIG = {
 
 <!-- 17. INCENTIVE BADGES 2 -->
 <section class="incentive-badges-2">
-  <div class="container">
-    <h2>⏰ ULTIMA POSSIBILITÀ — L'offerta scade oggi</h2>
-    <p>Il prezzo di lancio a <strong>79,90€</strong> è valido solo fino a esaurimento scorte. Dopodiché il prezzo torna a 159,80€. Non perdere l'occasione — conferma il tuo ordine adesso e ricevilo in 24/48h.</p>
-  </div>
+  
 </section>
 
 <!-- 18. GUARANTEE BADGES 2 -->
@@ -397,7 +386,7 @@ window.SITE_CONFIG = {
     <div class="guarantee-badges__grid">
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">✅</span>
-        <span class="guarantee-badges__title">Soddisfatti o rimborsati</span>
+        <span class="guarantee-badges__title">Reso 30 giorni</span>
         <span class="guarantee-badges__sub">30 giorni per cambiare idea</span>
       </div>
       <div class="guarantee-badges__item">
@@ -408,7 +397,7 @@ window.SITE_CONFIG = {
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">📞</span>
         <span class="guarantee-badges__title">Assistenza in italiano</span>
-        <span class="guarantee-badges__sub">Operatori italiani 7/7</span>
+        <span class="guarantee-badges__sub">Scrivi a info@gadgetspothub.com</span>
       </div>
       <div class="guarantee-badges__item">
         <span class="guarantee-badges__icon">🛡️</span>
@@ -430,15 +419,15 @@ window.SITE_CONFIG = {
       </details>
       <details>
         <summary>Quanto dura davvero la batteria?</summary>
-        <div class="faq-accordion__body">Ogni batteria agli ioni di litio da 60 V offre <strong>fino a 6 ore di autonomia</strong> a piena carica, quindi con le 2 batterie incluse arrivi fino a <strong>12 ore di lavoro totali</strong>. Su un uso intenso (erba alta, arbusti) ogni batteria copre circa 4 ore reali. Il caricabatterie rapido riempie una batteria in circa 60 minuti, quindi puoi sempre alternarle.</div>
+        <div class="faq-accordion__body">La durata dipende dal tipo di vegetazione e dall'uso. Sono incluse due batterie, da alternare, e il caricabatterie.</div>
       </details>
       <details>
         <summary>Funziona anche su sterpaglie e arbusti grossi?</summary>
-        <div class="faq-accordion__body">Sì. Cambiando testa di taglio (lama a 3 punte o disco metallico) tagli anche rami fino a 2 cm di diametro, sterpaglie, ortica e rovi. Il motore brushless da 3000 W alimentato da batterie 60 V mantiene la potenza costante anche sotto sforzo.</div>
+        <div class="faq-accordion__body">Sì. Cambiando testa di taglio (lama a 3 punte o disco metallico) lavori anche su sterpaglie e rovi.</div>
       </details>
       <details>
         <summary>Se non sono soddisfatto posso restituirlo?</summary>
-        <div class="faq-accordion__body">Certo. Hai 30 giorni dalla consegna per restituirlo se non ti soddisfa. Reso gratuito, rimborso completo. Nessuna domanda, nessuna penale. Garanzia ufficiale di 24 mesi su difetti di fabbrica.</div>
+        <div class="faq-accordion__body">30 giorni per il reso; le spese di reso sono a carico del cliente, salvo prodotto difettoso. Garanzia di 24 mesi sui difetti di fabbrica.</div>
       </details>
       <details>
         <summary>I miei dati personali sono al sicuro?</summary>
@@ -450,7 +439,7 @@ window.SITE_CONFIG = {
       </details>
       <details>
         <summary>Come faccio a confermare l'ordine adesso?</summary>
-        <div class="faq-accordion__body">È semplicissimo. <a href="#form-1">Compila il modulo qui sopra</a> con nome, telefono e indirizzo. Un nostro operatore ti chiamerà entro 1 ora per confermare. Ricevi HyperTrimmer™ 3000 in 24/48h e paghi solo alla consegna. <a href="#form-2"><strong>✓ CONFERMA ORA</strong></a></div>
+        <div class="faq-accordion__body">È semplicissimo. <a href="#form-1">Compila il modulo qui sopra</a> con nome, telefono e indirizzo. Un nostro operatore ti chiamerà per confermare. Paghi solo alla consegna. <a href="#form-2"><strong>✓ CONFERMA ORA</strong></a></div>
       </details>
     </div>
   </div>

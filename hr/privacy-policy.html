@@ -2,6 +2,18 @@
 
 <html lang="hr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Politika privatnosti | __FOLIJA IZRADE__</title>
+<title>Politika privatnosti | gadgetspothub.com</title>
 <meta content="Politika privatnosti gadgetspothub.com (Netmart LLC) — Kako prikupljamo, obrađujemo i štitimo vaše osobne podatke u skladu s GDPR-om." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <meta content="index, follow" name="robots"/>
@@ -23,7 +35,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
+<script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo pohranu nužnu za rad stranice i, samo uz vaš pristanak, Google Ads kolačiće za mjerenje oglasa.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -39,30 +51,31 @@
 <h2>1. Voditelj obrade podataka</h2>
 <p>Netmart LLC — County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 <h2>2. Podaci koje prikupljamo</h2>
-<p>Prilikom narudžbe prikupljamo sljedeće osobne podatke: ime i prezime, broj telefona, adresu za dostavu. Također automatski prikupljamo tehničke podatke (IP adresu, vrstu preglednika, posjećene stranice) u sigurnosne i analitičke svrhe.</p>
+<p>Prilikom narudžbe prikupljamo sljedeće osobne podatke: ime i prezime, broj telefona, adresu za dostavu. Također automatski prikupljamo tehničke podatke (IP adresu, vrstu preglednika, posjećene stranice) u sigurnosne svrhe, kao i parametre klika na oglas radi pripisivanja narudžbi.</p>
 <h2>3. Svrha obrade</h2>
 <p>Vaši podaci se obrađuju isključivo za:</p>
 <ul>
 <li>obraditi vašu narudžbu i dogovoriti dostavu</li>
 <li>kontaktirati Vas za potvrdu narudžbe</li>
 <li>obraditi povrate ili zahtjeve korisničke službe</li>
-<li>ispuniti porezne i računovodstvene obveze prema talijanskom i zakonu EU</li>
+<li>ispuniti porezne i računovodstvene obveze prema primjenjivim propisima</li>
 </ul>
 <h2>4. Pravna osnova</h2>
 <p>Obrada se temelji na izvršenju kupoprodajnog ugovora (čl. 6.1.b GDPR) i na poštivanju zakonskih obveza (čl. 6.1.c GDPR).</p>
 <h2>5. Zadržavanje podataka</h2>
-<p>Podaci povezani s narudžbom čuvaju se 10 godina u skladu s talijanskim poreznim obvezama. Tehnički podaci o pregledavanju čuvaju se najviše 12 mjeseci.</p>
+<p>Podaci povezani s narudžbom čuvaju se onoliko dugo koliko to zahtijevaju porezni i računovodstveni propisi primjenjivi na društvo i narudžbu. Tehnički podaci o pregledavanju čuvaju se najviše 12 mjeseci.</p>
 <h2>6. Primatelji podataka</h2>
 <p>Vaši se podaci mogu dijeliti s:</p>
 <ul>
-<li>partnerski kuriri za dostavu (npr. BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>kurirske službe ovisno o zemlji odredišta</li>
+<li>Google (Google Ads, mjerenje oglasa)</li>
 <li>porezne i upravne vlasti kada to zahtijeva zakon</li>
 <li>IT pružatelji usluga koji upravljaju infrastrukturom stranice (prema posebnom Ugovoru o obradi podataka u skladu s čl. 28 GDPR)</li>
 </ul>
 <h2>7. Vaša prava (GDPR)</h2>
-<p>U svakom trenutku možete ostvariti svoja prava na pristup, ispravak, brisanje, ograničenje obrade, prenosivost podataka i prigovor pisanjem na info@gadgetspothub.com . Također imate pravo podnijeti žalbu talijanskom tijelu za zaštitu podataka (www.garanteprivacy.it) ili vašem nacionalnom nadzornom tijelu.</p>
-<h2>8. Transferi izvan EU</h2>
-<p>Vaši podaci pohranjeni su na poslužiteljima koji se nalaze u Europskoj uniji. Svaki prijenos izvan EU-a događa se samo u zemljama s odlukom o primjerenosti ili prema standardnim ugovornim klauzulama.</p>
+<p>U svakom trenutku možete ostvariti svoja prava na pristup, ispravak, brisanje, ograničenje obrade, prenosivost podataka i prigovor pisanjem na info@gadgetspothub.com . Također imate pravo podnijeti žalbu tijelu za zaštitu podataka države EU u kojoj živite.</p>
+<h2>8. Međunarodni prijenosi</h2>
+<p>Voditelj obrade ima sjedište u Sjedinjenim Američkim Državama, stoga se vaši podaci mogu obrađivati u Sjedinjenim Američkim Državama i u EU, uz odgovarajuće zaštitne mjere poput standardnih ugovornih klauzula.</p>
 <h2>9. Promjene ove Politike privatnosti</h2>
 <p>Netmart LLC zadržava pravo izmjene ove Politike privatnosti u bilo kojem trenutku. Ažuriranja će biti objavljena na ovoj stranici s datumom promjene.</p>
 <h2>10. Kontakt</h2>
@@ -87,7 +100,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Sva prava pridržana. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hr" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Neke slike na ovoj stranici izrađene su ili izmijenjene uz pomoć umjetne inteligencije i služe isključivo u ilustrativne svrhe. Možda ne prikazuju vjerno stvarni izgled, veličinu, boje, značajke ili performanse proizvoda.</p></footer>
 </body>
 </html>

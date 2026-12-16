@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -74,8 +86,8 @@ window.SITE_CONFIG = {
   <div class="trust-grid">
     <div class="trust-card"><div class="ico">🚚</div><h4>Envio rápido</h4><p>A encomenda chega a casa em 24–48 horas.</p></div>
     <div class="trust-card"><div class="ico">💰</div><h4>Paga na entrega</h4><p>Sem cobrança antecipada: paga só quando receber o pacote</p></div>
-    <div class="trust-card"><div class="ico">🔒</div><h4>Compra protegida</h4><p>Os seus dados pessoais estão protegidos a 100%</p></div>
-    <div class="trust-card"><div class="ico">🛡️</div><h4>Garantia 2 anos</h4><p>Pode devolver sem preocupações em 30 dias</p></div>
+    <div class="trust-card"><div class="ico">🔒</div><h4>Compra protegida</h4><p>Os seus dados são tratados de acordo com a Política de Privacidade</p></div>
+    <div class="trust-card"><div class="ico">🛡️</div><h4>Garantia 2 anos</h4><p>Devolução em 30 dias: portes de devolução a cargo do cliente, salvo produto com defeito</p></div>
   </div>
 </div>
 
@@ -156,7 +168,7 @@ window.SITE_CONFIG = {
   <div class="mid-cta-note">
     <span>💵 Pagamento à cobrança</span>
     <span>🚚 Envio 24/48 h</span>
-    <span>↩️ 30 dias de prova</span>
+    <span>↩️ Devolução 30 dias</span>
   </div>
 </div>
 
@@ -184,7 +196,6 @@ window.SITE_CONFIG = {
     <h2>Tudo na caixa.<br>Zero compras extra. Zero surpresas.</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/climaair/kit.webp" alt="Kit completo ClimaAir arrefecedor evaporativo portátil 4 em 1" loading="lazy">
     <div class="kit-content">
       <p style="margin-bottom:16px;color:var(--color-text-muted);">Abre a caixa, pousa no chão, enche o depósito, liga a ficha e já está a soprar ar fresco. É só isto.</p>
       <div class="price-block" style="margin-bottom:16px;">
@@ -221,7 +232,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Como funciona o pagamento?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Paga em numerário ao estafeta quando a encomenda chega a casa. Sem pagamento antecipado, sem cartão.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>E se não me convencer?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Tem 30 dias para devolver e receber o reembolso completo. Sem perguntas, sem complicações.</p></div></div>
+    <div class="faq-a">30 dias para devolução; os portes de devolução são a cargo do cliente, salvo produto com defeito.</div></div>
 </section>
 
 <div class="wrap bottom-trust">

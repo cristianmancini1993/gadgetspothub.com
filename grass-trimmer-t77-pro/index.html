@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,7 +24,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>T77 PRO — Decespugliatore a batteria brushless | 99 €</title>
-<meta name="description" content="T77 PRO™: taglia, rifila e sagoma con 2 batterie e motore brushless. 300 m² con una ricarica. Pagamento alla consegna. Oggi 99 €.">
+<meta name="description" content="T77 PRO™: decespugliatore a batteria con 2 batterie e motore brushless. Pagamento alla consegna. 99 €.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://gadgetspothub.com/grass-trimmer-t77-pro/">
@@ -45,15 +57,13 @@ window.SITE_CONFIG = {
       </div>
 
       <h1>
-        300m² di giardino con una sola ricarica.
+        Decespugliatore a batteria con due batterie incluse.
         <span class="trim-green-highlight">
           Addio per sempre a benzina, miscela e strappi.
         </span>
       </h1>
 
-      <p class="trim-subtitle">
-        T77 PRO™: Taglia, rifila e sagoma con precisione millimetrica. Dimentica le seccature degli attrezzi vecchi: con soli <b>1,2 kg</b> e la potenza di <b>2 batterie agli ioni di litio da 60V</b>, prendersi cura del prato diventa un piacere rapido e leggero. Pura potenza, zero ostacoli.
-      </p>
+      <p class="trim-subtitle">T77 PRO™: taglia, rifila e sagoma. Con 2 batterie agli ioni di litio, curi il prato senza benzina e senza cavi.</p>
 
       <div class="trim-hero__image mobile-only">
         <img decoding="async" src="/assets/img/products/t77pro/hero.webp" alt="T77 PRO Kit Completo" width="1024" height="1024" fetchpriority="high">
@@ -79,15 +89,15 @@ window.SITE_CONFIG = {
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 batterie in regalo = lavoro continuo senza pause.</strong>
-            Una in uso, l'altra in carica. Non ti fermi mai a metà giardino con la batteria scarica.
+            <strong>2 batterie incluse.</strong>
+            Una in uso, l'altra in carica.
           </div>
         </li>
 
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Motore brushless 3500W — dura 3 volte di più.</strong>
+            <strong>Motore brushless.</strong>
             Nessun pezzo che si consuma, nessuna manutenzione, nessun meccanico. Accende e funziona per anni.
           </div>
         </li>
@@ -103,17 +113,14 @@ window.SITE_CONFIG = {
         <li>
           <span>🔇</span>
           <div>
-            <strong>Solo 70 dB di rumore.</strong>
-            Il decespugliatore a benzina ne fa 95–105 dB. Lavori alle 8 del sabato senza svegliare i vicini.
+            <strong>Motore elettrico.</strong>
+            Senza motore a scoppio e senza fumi di scarico.
           </div>
         </li>
 
         <li>
           <span>💸</span>
-          <div>
-            <strong>Una ricarica costa meno di €0,15</strong>
-            Addio alle taniche di benzina miscelata con olio. Il risparmio del primo mese copre già parte del kit.
-          </div>
+          
         </li>
       </ul>
 
@@ -123,7 +130,7 @@ window.SITE_CONFIG = {
 
       <div class="trim-trust">
         <span>💵 Paghi alla consegna</span>
-        <span>↩️ 30 giorni di prova</span>
+        <span>↩️ Reso 30 giorni</span>
         <span>🚚 Consegna rapida</span>
       </div>
     </div>
@@ -158,14 +165,14 @@ window.SITE_CONFIG = {
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
         <strong>Acquisto blindato</strong><br>
-        I tuoi dati personali sono protetti al 100%
+        I tuoi dati sono trattati secondo la Privacy Policy
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Garanzia 2 anni</strong><br>
-        Puoi restituirlo senza pensieri entro 30 giorni
+        Reso entro 30 giorni: spese di reso a carico del cliente, salvo prodotto difettoso
       </div>
     </div>
   </div>
@@ -307,8 +314,8 @@ window.SITE_CONFIG = {
         <div class="t77bn-c">
           <div class="t77bn-ic">⏱️</div>
           <h3>Basta Weekend Sacrificati in Giardino</h3>
-          <p>Se lo strumento corre e non ti obbliga a soste continue, curare il verde smette di pesarti addosso. Hai 2 batterie e 4 lame che si scambiano al volo: passi da un tipo di taglio all'altro senza mai fermarti per ricaricare o per andare a prendere un altro attrezzo.</p>
-          <div class="t77bn-hl">Un terreno da 300m² chiuso in meno di un'ora.</div>
+          <p>Hai 2 batterie e più lame intercambiabili: passi da un tipo di taglio all'altro con lo stesso attrezzo.</p>
+          <div class="t77bn-hl">Un solo attrezzo per erba, bordi e sterpaglie.</div>
           <p>Come impieghi le ore che ti restano, decidi tu.</p>
         </div>
       </div>
@@ -333,8 +340,8 @@ window.SITE_CONFIG = {
         <div class="t77bn-c">
           <div class="t77bn-ic">🔇</div>
           <h3>Tagli All'Ora che Preferisci. Senza Scusarti con i Vicini.</h3>
-          <p>Siamo su 70 dB, quanto due persone che discutono con foga. Un modello a benzina in funzione viaggia invece tra i 95-105 dB: praticamente un martello pneumatico.</p>
-          <div class="t77bn-hl">Parti alle 8 di sabato lasciando dormire tutto il palazzo.</div>
+          <p>È un attrezzo elettrico: nessun motore a scoppio.</p>
+          <div class="t77bn-hl">Lavori nel rispetto degli orari consentiti nella tua zona.</div>
           <p>T77 PRO ti lascia rifinire accanto alle aiuole senza cuffie antirumore e senza proteste di nessuno. Prendersi cura del giardino torna a essere un piacere.</p>
         </div>
       </div>
@@ -348,7 +355,7 @@ window.SITE_CONFIG = {
     <div class="t77bn-trust">
       <span>💵 Paghi quando arriva</span>
       <span>🚚 Consegna in 24/48h</span>
-      <span>↩️ Provalo per 30 giorni</span>
+      <span>↩️ Reso 30 giorni</span>
     </div>
 
   </div>
@@ -367,9 +374,7 @@ window.SITE_CONFIG = {
         Niente Spese Extra. Niente Sorprese.
       </h2>
 
-      <p>
-        Apri il pacco, assembli in 3 minuti e cominci a tagliare. Non serve altro.
-      </p>
+      <p>Apri il pacco, assembli e cominci a tagliare.</p>
     </div>
 
     <div class="kit-table">
@@ -380,27 +385,21 @@ window.SITE_CONFIG = {
       </div>
 
       <div class="kit-row">
-        <div class="kit-component">
-          ⚙️ Unità centrale con motore brushless 21V
-        </div>
+        <div class="kit-component">⚙️ Unità centrale con motore brushless</div>
         <div class="kit-benefit">
           Propulsore che non chiede manutenzione e regge negli anni — il cuore di tutto
         </div>
       </div>
 
       <div class="kit-row">
-        <div class="kit-component">
-          🔋 2 batterie LiPo da 21V in dotazione
-        </div>
+        <div class="kit-component">🔋 2 batterie in dotazione</div>
         <div class="kit-benefit">
           Mentre una è in uso, l'altra torna carica — non ti fermi mai
         </div>
       </div>
 
       <div class="kit-row">
-        <div class="kit-component">
-          ⚡ Caricabatterie veloce da 60–90 min
-        </div>
+        <div class="kit-component">⚡ Caricabatterie</div>
         <div class="kit-benefit">
           La metti sotto carica a pranzo e nel pomeriggio riparti subito
         </div>
@@ -410,9 +409,7 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🌿 Testina automatica a filo
         </div>
-        <div class="kit-benefit">
-          Perfetta su erba alta e per bordature nette — filo da 1,6mm di misura universale
-        </div>
+        <div class="kit-benefit">Per erba alta e bordature</div>
       </div>
 
       <div class="kit-row">
@@ -503,7 +500,7 @@ window.SITE_CONFIG = {
         </summary>
         <div class="faq-answer">
           La lama d'acciaio a 3 denti nasce proprio per gli interventi gravosi: ceppi, radici e vegetazione coriacea.
-          Con i suoi 21V e il motore brushless, T77 PRO sviluppa una coppia all'altezza dell'uso domestico più intenso.
+          T77 PRO è pensato per l'uso domestico.
           Di giocattoli qui non ce ne sono.
         </div>
       </details>
@@ -514,7 +511,7 @@ window.SITE_CONFIG = {
           <strong>+</strong>
         </summary>
         <div class="faq-answer">
-          Basta rimpiazzare la sola batteria da 21V, senza riacquistare l'intero kit.
+          Scrivi a info@gadgetspothub.com per l'assistenza e la garanzia.
           Il corpo macchina è costruito per reggere anni: sostituisci soltanto il pezzo necessario, quando serve.
         </div>
       </details>
@@ -535,10 +532,7 @@ window.SITE_CONFIG = {
           <span>E se poi non mi trovo bene?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Puoi metterlo alla prova per 30 giorni. Se per un motivo qualsiasi non ti convince,
-          chiedi il rimborso seguendo le condizioni di reso. Tu non rischi nulla.
-        </div>
+        <div class="faq-answer">30 giorni per il reso; le spese di reso sono a carico del cliente, salvo prodotto difettoso.</div>
       </details>
 
     </div>
@@ -550,9 +544,7 @@ window.SITE_CONFIG = {
       <div>
         🚚 Consegna in 24/48h
       </div>
-      <div>
-        ↩️ Provalo per 30 giorni
-      </div>
+      <div>↩️ Reso 30 giorni</div>
     </div>
 
   </div>

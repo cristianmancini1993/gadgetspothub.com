@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="sk">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -100,12 +112,12 @@ window.SITE_CONFIG = {
     <div class="trust-card">
       <div class="ico">🔒</div>
       <h4>Nákup pod ochranou</h4>
-      <p>Vaše osobné údaje sú 100% chránené</p>
+      <p>Vaše údaje spracúvame podľa Zásad ochrany osobných údajov</p>
     </div>
     <div class="trust-card">
       <div class="ico">🛡️</div>
       <h4>Záruka 2 roky</h4>
-      <p>Môžete ho vrátiť bez starostí do 30 dní</p>
+      <p>Vrátenie do 30 dní: náklady na vrátenie hradí zákazník, ak výrobok nie je chybný</p>
     </div>
   </div>
 </div>
@@ -251,7 +263,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Ako funguje platba?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Zaplatíte v hotovosti kuriérovi, keď balík dorazí domov. Žiadna platba vopred, žiadna karta.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>A keď ma to nepresvedčí?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Máte 30 dní na vrátenie a plnú náhradu. Bez otázok, bez komplikácií.</p></div></div>
+    <div class="faq-a">30 dní na vrátenie; náklady na vrátenie hradí zákazník, ak výrobok nie je chybný.</div></div>
 </section>
 
 <div class="wrap bottom-trust">

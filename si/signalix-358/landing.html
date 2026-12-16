@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="sl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,8 +24,8 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Signalix™ — Notranja digitalna TV antena | Glejte brez mesečnih naročnin</title>
-<meta name="description" content="Signalix™: notranja digitalna TV antena. Poveže se s katerim koli televizorjem v 60 sekundah, tisoče kanalov, brez naročnine, brez dekoderja, brez mesečnih stroškov. Plačilo po povzetju, brezplačna dostava 24/48h.">
+<title>Signalix™ — Notranja antena za prostodostopno digitalno TV</title>
+<meta name="description" content="Signalix™: notranja antena za prostodostopno digitalno TV, brez mesečne naročnine. Kanali so odvisni od lokalne pokritosti in združljivega televizorja ali sprejemnika. Plačilo po povzetju.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://gadgetspothub.com/si/signalix-358/landing.html">
@@ -42,7 +54,7 @@ window.SITE_CONFIG = {
   LP_ID: 'si-358',
   FORM_ENDPOINT: 'https://hook.eu2.make.com/7nudarijfrsvnhnwfnpqfh2t8vqt109i',
   SUBMITTING_LABEL: 'Pošiljanje...',
-  COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb za izboljšanje izkušnje in analitiko.',
+  COOKIE_TEXT: 'Uporabljamo shrambo, nujno za delovanje strani, in samo z vašim soglasjem piškotke Google Ads za merjenje oglasov.',
   COOKIE_ACCEPT: 'Sprejmi',
   COOKIE_LEARN: 'Izvedi več'
 };
@@ -53,15 +65,15 @@ window.SITE_CONFIG = {
 </head>
 <body>
 
-<div class="topbar">🔥 70 % POPUST + BREZPLAČNA DOSTAVA — PLAČILO PO POVZETJU 🔥</div>
+<div class="topbar">BREZPLAČNA DOSTAVA — PLAČILO PO POVZETJU</div>
 
 
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Hitra dostava v 24/48 urah + Garancija zadovoljstva</span>
-    <h1>Nehajte zapravljati denar za naročnine: glejte TV <span class="hl">brez mesečnih stroškov</span> — Signalix™ je pripravljen v <span class="hl">60 sekundah</span></h1>
-    <p class="lead"><strong>Signalix™</strong> samodejno najde razpoložljiv signal, se poveže s katerim koli televizorjem v manj kot minuti in vam omogoči dostop do <strong>tisočih kanalov</strong> — brez naročnine, brez dekoderja, brez mesečnih stroškov. Plačate šele ob dostavi.</p>
+    <span class="gift-strip">🚚 Dostava v 24/48 urah</span>
+    <h1><span class="hl">Signalix™</span>: notranja antena za prostodostopno digitalno TV</h1>
+    <p class="lead"><strong>Signalix™</strong> je notranja antena za sprejem prostodostopnih digitalnih TV programov, brez mesečne naročnine. Razpoložljivi kanali so odvisni od lokalne pokritosti in od združljivega televizorja ali sprejemnika. Plačate šele ob dostavi.</p>
     <div class="hero-image hero-image-mobile-only">
       <img decoding="async" src="/assets/img/products/signalix/hero.png" alt="Komplet notranje digitalne TV antene Signalix™" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
@@ -78,9 +90,9 @@ window.SITE_CONFIG = {
 
 <div class="wrap">
   <div class="feature-row">
-    <div class="feature-item"><div class="ico">📡</div><h4>Brez mesečnih stroškov</h4><p>En nakup, brez naročnin</p></div>
-    <div class="feature-item"><div class="ico">📺</div><h4>Deluje s katerim koli TV</h4><p>Tudi s starejšimi modeli</p></div>
-    <div class="feature-item"><div class="ico">⚡</div><h4>Pripravljeno v 60 sekundah</h4><p>Priklopite in glejte</p></div>
+    <div class="feature-item"><div class="ico">📡</div><h4>Brez naročnine</h4><p>Za prostodostopne programe</p></div>
+    <div class="feature-item"><div class="ico">📺</div><h4>Združljiv TV ali sprejemnik</h4><p>Potreben digitalni sprejemnik</p></div>
+    <div class="feature-item"><div class="ico">🔌</div><h4>Preprosta priključitev</h4><p>Priklopite in zaženite iskanje</p></div>
     <div class="feature-item"><div class="ico">💳</div><h4>Plačilo po povzetju</h4><p>Priročno, varno, brez predplačila</p></div>
   </div>
 </div>
@@ -116,56 +128,41 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™: en nakup, brez mesečnih TV stroškov" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™ notranja TV antena" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">01 — En nakup, brez mesečnih stroškov</div>
-      <h3>Prihranite stotine evrov vsako leto</h3>
-      <div class="tag-row"><span class="tag">Brez naročnin</span><span class="tag">Brez samodejnih podaljšanj</span><span class="tag">Plačate enkrat</span></div>
-      <p>Vsak mesec plačujete TV naročnine, pretočne platforme, dekoderje in skrite stroške, ki obremenjujejo proračun. S <strong>Signalix™</strong> vse to odpravite z enim nakupom.</p>
-      <p class="italic">Uživajte v športu, filmih, serijah in novicah brez mesečnih stroškov. Plačajte enkrat in takoj začnite varčevati.</p>
+      <div class="num-eyebrow">01 — Brez mesečne naročnine</div>
+      <h3>Prostodostopna digitalna televizija</h3>
+      <div class="tag-row"><span class="tag">Brez naročnine</span><span class="tag">Notranja antena</span></div>
+      <p>S <strong>Signalix™</strong> sprejemate prostodostopne digitalne programe, ki so na voljo na vašem območju.</p>
+      <p class="italic">Plačljivi programi in pretočne storitve niso vključeni.</p>
     </div>
   </div>
 </section>
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-2.png" alt="Signalix™ priključen na TV — pripravljen v 60 sekundah" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-2.png" alt="Signalix™ priključen na televizor" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">02 — Pripravljeno v 60 sekundah</div>
-      <h3>Priklopite, počakajte 60 sekund, glejte</h3>
-      <div class="tag-row"><span class="tag">60 sekund</span><span class="tag">Kateri koli TV</span><span class="tag">Samodejno iskanje</span></div>
-      <p>Pozabite na zapletene namestitve, tehnike in drago opremo. <strong>Signalix™</strong> se poveže s skoraj vsakim televizorjem in samodejno poišče razpoložljive kanale.</p>
-      <p class="italic">Tudi starejši televizorji lahko spet sprejemajo signal v le nekaj trenutkih. Priklopite ga in prepustite mu ostalo.</p>
+      <div class="num-eyebrow">02 — Priključitev</div>
+      <h3>Priklopite in zaženite iskanje kanalov</h3>
+      <div class="tag-row"><span class="tag">Antenski priključek</span><span class="tag">Iskanje kanalov</span></div>
+      <p><strong>Signalix™</strong> priključite na združljiv televizor ali sprejemnik in v njegovem meniju zaženete iskanje kanalov.</p>
+      <p class="italic">Kakovost sprejema je odvisna od lokalne pokritosti in postavitve antene.</p>
     </div>
   </div>
 </section>
 
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ stabilen sprejem na podeželju in v gorah" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ postavitev antene v prostoru" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">03 — Močan signal, tudi kjer je pokritost šibka</div>
-      <h3>Zmogljiv sprejem na podeželju, obali in v gorah</h3>
-      <div class="tag-row"><span class="tag">Šibka pokritost</span><span class="tag">Do 4K</span><span class="tag">Prenosno</span></div>
-      <p>Živite tam, kjer signal pogosto izgine ali se prekine? <strong>Signalix™</strong> je zasnovan za stabilen in zanesljiv sprejem tudi na podeželju, ob obali, v gorah ali daleč od velikih mest. Uživajte v jasni sliki, tekoči predvajanju in kakovosti do <strong>4K</strong> — brez prekinitev med priljubljenimi oddajami, filmi in športom.</p>
-      <p class="italic">Lahko in prenosno: uporabljajte ga doma, v avtodomu, na počitnicah ali kjerkoli imate televizor.</p>
+      <div class="num-eyebrow">03 — Postavitev</div>
+      <h3>Lahka notranja antena</h3>
+      <div class="tag-row"><span class="tag">Notranja uporaba</span><span class="tag">Prenosna</span></div>
+      <p>Preizkusite različna mesta v prostoru, na primer ob oknu, in po vsaki spremembi preverite sprejem.</p>
+      <p class="italic">Uporabite jo lahko doma ali drugje, kjer imate televizor in pokritost s signalom.</p>
     </div>
   </div>
-</section>
-
-<section class="compare wrap">
-  <div class="section-label">Praktična izbira za gledanje TV brez naročnin</div>
-  <h2>Signalix™ v primerjavi z mesečnimi TV naročninami</h2>
-  <table>
-    <tr><th></th><th>Kabel / satelit / pretakanje</th><th class="highlight">Signalix™</th></tr>
-    <tr><td>Mesečni strošek</td><td>Ponavljajoči se računi in samodejna podaljšanja</td><td class="win">En nakup, brez mesečnih stroškov</td></tr>
-    <tr><td>Namestitev</td><td>Tehnik, dekoder, pogodbe</td><td class="win">Pripravljeno v 60 sekundah</td></tr>
-    <tr><td>Združljivost</td><td>Pogosto potreben nov TV ali dekoder</td><td class="win">Deluje s skoraj vsakim TV</td></tr>
-    <tr><td>Pokritost</td><td>Šibka na podeželju / v gorah</td><td class="win">Zasnovan za območja s šibkim signalom</td></tr>
-    <tr><td>Kanali</td><td>Omejeni z vašim paketom</td><td class="win">Tisoče prostodostopnih kanalov</td></tr>
-    <tr><td>Prenosnost</td><td>Fiksno doma</td><td class="win">Dom, avtodom, počitnice</td></tr>
-    <tr><td>Cena</td><td>199,97 €</td><td class="win">Samo 59,99 €</td></tr>
-  </table>
 </section>
 
 
@@ -173,21 +170,20 @@ window.SITE_CONFIG = {
 <section class="kit-section wrap">
   <div class="section-heading">
     <span class="eyebrow">Kaj dobite s Signalix</span>
-    <h2>Kompletni komplet Signalix™</h2>
+    <h2>Komplet Signalix™</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/signalix/kit.png" alt="Kompletni komplet digitalne TV antene Signalix™" loading="lazy">
+    <img decoding="async" src="/assets/img/products/signalix/kit.png" alt="Komplet digitalne TV antene Signalix™" loading="lazy">
     <div class="kit-content">
       <div class="price-block" style="margin-bottom:16px;">
         <span class="now">59,99 €</span>
         </div>
       <ul>
-        <li><strong>1× Signalix</strong> digitalna TV antena za takojšen dostop do kanalov</li>
-        <li>Deluje s skoraj vsakim televizorjem, tudi s starejšimi modeli</li>
-        <li>Pripravljeno za uporabo v 60 sekundah — brez dekoderja</li>
-        <li>Lahko in prenosno: dom, avtodom ali počitnice</li>
+        <li><strong>1× Signalix™</strong> notranja digitalna TV antena</li>
+        <li>Za združljiv televizor ali sprejemnik</li>
         <li>Navodila v slovenščini</li>
-        <li>2-letna garancija · 30 dni zadovoljstva ali vračila · Dostava 24/48h po povzetju</li>
+        <li>2-letna zakonska garancija · Dostava 24/48h po povzetju</li>
+        <li>30-dnevno vračilo; stroške povratnega pošiljanja plača kupec, razen če je izdelek okvarjen.</li>
       </ul>
       <a href="#order-form" class="cta-btn">NAROČI ZDAJ! →</a>
     </div>
@@ -199,15 +195,15 @@ window.SITE_CONFIG = {
     <h2>Pogosta vprašanja</h2>
   </div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Ali Signalix potrebuje namestitev ali dekoder?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Ne. Priklopite ga na televizor, počakajte približno 60 sekund in samodejno poišče razpoložljive kanale. Brez dekoderja, brez tehnika, brez naročnine. Naročila obdelamo v 24–48 urah.</p></div></div>
+    <div class="faq-a"><p>Priključite ga na antenski vhod in v meniju zaženete iskanje kanalov. Potreben je televizor z ustreznim digitalnim sprejemnikom ali zunanji sprejemnik. Naročila obdelamo v 24–48 urah.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Ali deluje tudi s starejšimi televizorji?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Da. Signalix™ se poveže s skoraj vsakim televizorjem — tudi s starejšimi modeli, ki imajo težave s sodobnim digitalnim signalom.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Ali bo deloval na podeželju ali v gorah?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Da. Sprejemnik je zasnovan za zajem signala tudi na podeželju, ob obali, v gorah ali na slabo pokritih območjih, z jasno sliko do 4K.</p></div></div>
+    <div class="faq-a"><p>Če starejši televizor nima ustreznega digitalnega sprejemnika, potrebujete zunanji sprejemnik.</p></div></div>
+  <div class="faq-item"><button class="faq-q" type="button"><span>Ali bo deloval na mojem območju?</span><span class="arrow">▾</span></button>
+    <div class="faq-a"><p>Sprejem je odvisen od lokalne pokritosti, oddaljenosti od oddajnika in ovir v okolici. Antena signala ne more zagotoviti tam, kjer ga ni.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Ali lahko plačam po povzetju?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Da. Plačate kurirju, ko izdelek prispe — brez spletnega plačila. Pripravite <strong>59,99 €</strong>.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Kaj če nisem zadovoljen?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Imate 30 dni zadovoljstva ali vračila in 2 leti garancije za tovarniške napake. Podpora strankam pomaga pri vračilu. Potrebujete pomoč pred naročilom ali po njem? Kontaktirajte nas kadarkoli.</p></div></div>
+  <div class="faq-item"><button class="faq-q" type="button"><span>Ali lahko izdelek vrnem?</span><span class="arrow">▾</span></button>
+    <div class="faq-a"><p>30-dnevno vračilo; stroške povratnega pošiljanja plača kupec, razen če je izdelek okvarjen. Velja 2-letna zakonska garancija. Pišite nam na info@gadgetspothub.com.</p></div></div>
 </section>
 
 <footer class="site-footer">

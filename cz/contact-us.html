@@ -2,6 +2,18 @@
 
 <html lang="cs">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Kontaktujte nás | gadgetspothub.com</title>
-<meta content="Kontaktujte gadgetspothub.com (Netmart LLC): e-mail info@gadgetspothub.com, centrála v Lewes, Delaware, Spojené státy, podpora v rodném jazyce Po-So." name="description"/>
+<meta content="Kontaktujte gadgetspothub.com (Netmart LLC): e-mail info@gadgetspothub.com, sídlo v Lewes, Delaware, Spojené státy." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -63,27 +75,19 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Kontaktujte nás</h1>
-<p class="policy-page__updated">Potřebujete pomoci s objednávkou, dopravou nebo vrácením peněz? Napište nám – ve všední dny obvykle odpovídáme do 1 hodiny.</p>
+<p class="policy-page__updated">Potřebujete pomoci s objednávkou, dopravou nebo vrácením peněz? Napište nám.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-mail</h3>
 <p>V případě jakýchkoli dotazů pište na:</p>
 <p>info@gadgetspothub.com</p>
-<p style="font-size:0.875rem">Ve všední dny odpovídáme do 1 hodiny, o víkendu do 24 hodin.</p>
 </div><div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Velitelství</h3>
 <p>Netmart LLC</p>
 <p>County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Často kladené otázky</h3>
-<p>Než nás oslovíte, podívejte se na často kladené otázky – možná najdete okamžitou odpověď:</p>
-<p>Přejděte na FAQ →</p>
-</div>
-</div>
+</div></div>
 <form class="contact-form" id="contact-form" novalidate="">
 <h2 style="text-align:center;margin-bottom:0.5rem">Pošlete nám zprávu</h2>
 <p style="text-align:center;color:var(--color-text-muted);margin-bottom:1.5rem;font-size:0.875rem">Vyplňte formulář a váš e-mailový klient se otevře se zprávou připravenou k odeslání na adresu info@gadgetspothub.com</p>

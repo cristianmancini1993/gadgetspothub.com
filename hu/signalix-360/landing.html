@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,8 +24,8 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Signalix™ — Beltéri digitális TV-antenna | Nézzen havidíj nélkül</title>
-<meta name="description" content="Signalix™: beltéri digitális TV-antenna. Bármely tévéhez csatlakozik 60 másodperc alatt, több ezer csatorna, előfizetés, dekóder és havidíj nélkül. Utánvét, ingyenes 24/48 órás szállítás.">
+<title>Signalix™ — Beltéri digitális TV-antenna</title>
+<meta name="description" content="Signalix™: beltéri digitális TV-antenna a szabadon fogható adásokhoz. A fogható csatornák a helyi lefedettségtől és a kompatibilis tévétől vagy tunertől függenek. Utánvét.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://gadgetspothub.com/hu/signalix-360/landing.html">
@@ -53,15 +65,15 @@ window.SITE_CONFIG = {
 </head>
 <body>
 
-<div class="topbar">🔥 70% KEDVEZMÉNY + INGYENES SZÁLLÍTÁS — UTÁNVÉT 🔥</div>
+<div class="topbar">🚚 INGYENES SZÁLLÍTÁS — UTÁNVÉT</div>
 
 
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Gyors szállítás 24/48 órán belül + Elégedettségi garancia</span>
-    <h1>Ne költsön feleslegesen előfizetésekre: nézze a TV-t <span class="hl">havidíj nélkül</span> — a Signalix™ <span class="hl">60 másodperc</span> alatt készen áll</h1>
-    <p class="lead">A <strong>Signalix™</strong> automatikusan megtalálja az elérhető jelet, kevesebb mint egy perc alatt csatlakozik bármely tévéhez, és <strong>több ezer csatornához</strong> ad hozzáférést — előfizetés, dekóder és havidíj nélkül. Csak átvételkor fizet.</p>
+    <span class="gift-strip">🚚 Szállítás 24/48 órán belül</span>
+    <h1>Beltéri digitális TV-antenna a <span class="hl">szabadon fogható</span> adásokhoz — Signalix™</h1>
+    <p class="lead">A <strong>Signalix™</strong> beltéri antenna szabadon fogható digitális tévéadásokhoz. A fogható csatornák a helyi lefedettségtől és a kompatibilis tévétől vagy tunertől függenek. Csak átvételkor fizet.</p>
     <div class="hero-image hero-image-mobile-only">
       <img decoding="async" src="/assets/img/products/signalix/hero.png" alt="Signalix™ beltéri digitális TV-antenna készlet" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
@@ -78,9 +90,9 @@ window.SITE_CONFIG = {
 
 <div class="wrap">
   <div class="feature-row">
-    <div class="feature-item"><div class="ico">📡</div><h4>Nincs havidíj</h4><p>Egy vásárlás, semmi előfizetés</p></div>
-    <div class="feature-item"><div class="ico">📺</div><h4>Bármely tévével működik</h4><p>Még a régebbi modellekkel is</p></div>
-    <div class="feature-item"><div class="ico">⚡</div><h4>60 másodperc alatt kész</h4><p>Csatlakoztassa és nézze</p></div>
+    <div class="feature-item"><div class="ico">📡</div><h4>Szabadon fogható adások</h4><p>Előfizetés nélkül vehető csatornák</p></div>
+    <div class="feature-item"><div class="ico">📺</div><h4>Kompatibilis tévé vagy tuner</h4><p>Digitális vétel szükséges</p></div>
+    <div class="feature-item"><div class="ico">⚡</div><h4>Egyszerű csatlakoztatás</h4><p>Csatlakoztassa, majd keressen csatornákat</p></div>
     <div class="feature-item"><div class="ico">💳</div><h4>Utánvét</h4><p>Kényelmes, biztonságos, előleg nélkül</p></div>
   </div>
 </div>
@@ -116,59 +128,42 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™: egy vásárlás, havidíj nélkül" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™ beltéri antenna" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">01 — Egy vásárlás, nincs havidíj</div>
-      <h3>Spóroljon évente több ezer forintot</h3>
-      <div class="tag-row"><span class="tag">Nincs előfizetés</span><span class="tag">Nincs automatikus megújítás</span><span class="tag">Egyszer fizet</span></div>
-      <p>Minden hónapban TV-előfizetéseket, streaming platformokat, dekódereket és rejtett költségeket fizet, amelyek felemésztik a keretet. A <strong>Signalix™</strong> mindezt egyetlen vásárlással kiváltja.</p>
-      <p class="italic">Élvezze a sportot, filmeket, sorozatokat és híreket havidíj nélkül. Fizessen egyszer, és azonnal spórolni kezd.</p>
+      <div class="num-eyebrow">01 — Szabadon fogható adások</div>
+      <h3>Földfelszíni digitális adás antennával</h3>
+      <div class="tag-row"><span class="tag">Beltéri</span><span class="tag">Szabadon fogható adások</span></div>
+      <p>A <strong>Signalix™</strong> a szabadon fogható digitális adások vételére szolgál; ezekhez nem kell előfizetés.</p>
+      <p class="italic">A kínálat a helyi lefedettségtől függ.</p>
     </div>
   </div>
 </section>
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-2.png" alt="Signalix™ a tévéhez csatlakoztatva — 60 másodperc alatt kész" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-2.png" alt="Signalix™ a tévéhez csatlakoztatva" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">02 — 60 másodperc alatt kész</div>
-      <h3>Csatlakoztassa, várjon 60 másodpercet, nézze</h3>
-      <div class="tag-row"><span class="tag">60 másodperc</span><span class="tag">Bármely TV</span><span class="tag">Automatikus keresés</span></div>
-      <p>Felejtse el a bonyolult telepítést, a szerelőt és a drága eszközöket. A <strong>Signalix™</strong> szinte bármely tévéhez csatlakozik, és automatikusan megkeresi az elérhető csatornákat.</p>
-      <p class="italic">Még a régebbi tévék is néhány perc alatt újra jelet kaphatnak. Csatlakoztassa, a többit hagyja rá.</p>
+      <div class="num-eyebrow">02 — Egyszerű csatlakoztatás</div>
+      <h3>Csatlakoztassa, és indítsa el a csatornakeresést</h3>
+      <div class="tag-row"><span class="tag">Antennabemenet</span><span class="tag">Csatornakeresés</span></div>
+      <p>Csatlakoztassa a <strong>Signalix™</strong> antennát a tévé vagy a tuner antennabemenetéhez, majd indítsa el a csatornakeresést.</p>
+      <p class="italic">Digitális vételre alkalmas tévé vagy tuner szükséges.</p>
     </div>
   </div>
 </section>
 
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ stabil vétel vidéken és hegyvidéken" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ beltéri antenna elhelyezése" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">03 — Erős jel ott is, ahol gyenge a lefedettség</div>
-      <h3>Erős vétel vidéken, a parton és a hegyekben</h3>
-      <div class="tag-row"><span class="tag">Gyenge lefedettség</span><span class="tag">Akár 4K</span><span class="tag">Hordozható</span></div>
-      <p>Olyan helyen él, ahol a jel gyakran eltűnik vagy megszakad? A <strong>Signalix™</strong> stabil, megbízható vételre készült vidéken, a tengerparton, a hegyekben vagy a nagyvárosoktól távol is. Élvezze a tiszta képet, a folyamatos lejátszást és akár <strong>4K</strong> minőséget — megszakítás nélkül a kedvenc műsorok, filmek és sportesemények alatt.</p>
-      <p class="italic">Könnyű és hordozható: használja otthon, lakókocsiban, nyaraláskor vagy bárhol, ahol van tévé.</p>
+      <div class="num-eyebrow">03 — Elhelyezés</div>
+      <h3>Beltéri antenna a lakásban</h3>
+      <div class="tag-row"><span class="tag">Beltéri</span><span class="tag">Hordozható</span></div>
+      <p>A vétel minősége a helyi lefedettségtől és az antenna elhelyezésétől függ: próbálja ki több helyen, például az ablak közelében.</p>
+      <p class="italic">Könnyű és hordozható.</p>
     </div>
   </div>
 </section>
-
-<section class="compare wrap">
-  <div class="section-label">A gyakorlati választás TV-nézéshez előfizetés nélkül</div>
-  <h2>Signalix™ vs havi TV-előfizetések</h2>
-  <table>
-    <tr><th></th><th>Kábel / műhold / streaming</th><th class="highlight">Signalix™</th></tr>
-    <tr><td>Havi költség</td><td>Ismétlődő számlák és automatikus megújítás</td><td class="win">Egy vásárlás, nincs havidíj</td></tr>
-    <tr><td>Telepítés</td><td>Szerelő, dekóder, szerződések</td><td class="win">60 másodperc alatt kész</td></tr>
-    <tr><td>Kompatibilitás</td><td>Gyakran új tévé vagy dekóder kell</td><td class="win">Szinte bármely tévével működik</td></tr>
-    <tr><td>Lefedettség</td><td>Gyenge vidéken / hegyvidéken</td><td class="win">Gyenge jelű területekre tervezve</td></tr>
-    <tr><td>Csatornák</td><td>A csomagja korlátozza</td><td class="win">Több ezer ingyenes csatorna</td></tr>
-    <tr><td>Hordozhatóság</td><td>Otthon rögzített</td><td class="win">Otthon, lakókocsi, nyaralás</td></tr>
-    <tr><td>Ár</td><td>73.330 Ft</td><td class="win">Csak 21.999 Ft</td></tr>
-  </table>
-</section>
-
-
 
 <section class="kit-section wrap">
   <div class="section-heading">
@@ -182,12 +177,11 @@ window.SITE_CONFIG = {
         <span class="now">21.999 Ft</span>
         </div>
       <ul>
-        <li><strong>1× Signalix</strong> digitális TV-antenna azonnali csatornaeléréshez</li>
-        <li>Szinte minden tévével működik, a régebbi modellekkel is</li>
-        <li>60 másodperc alatt használható — dekóder nélkül</li>
-        <li>Könnyű és hordozható: otthon, lakókocsi vagy nyaralás</li>
+        <li><strong>1× Signalix</strong> beltéri digitális TV-antenna</li>
+        <li>Digitális vételre alkalmas tévéhez vagy tunerhez</li>
+                <li>Könnyű és hordozható: otthon, lakókocsi vagy nyaralás</li>
         <li>Magyar nyelvű útmutató</li>
-        <li>2 év garancia · 30 napos elégedettségi garancia · 24/48 órás utánvétes szállítás</li>
+        <li>2 év törvényes garancia · 30 napos visszaküldés · 24/48 órás utánvétes szállítás</li>
       </ul>
       <a href="#order-form" class="cta-btn">RENDELJE MEG MOST! →</a>
     </div>
@@ -199,15 +193,15 @@ window.SITE_CONFIG = {
     <h2>Gyakori kérdések</h2>
   </div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Szükséges a Signalixhez telepítés vagy dekóder?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Nem. Csatlakoztassa a tévéhez, várjon körülbelül 60 másodpercet, és automatikusan megkeresi az elérhető csatornákat. Nincs dekóder, nincs szerelő, nincs előfizetés. A rendeléseket 24–48 órán belül feldolgozzuk.</p></div></div>
+    <div class="faq-a"><p>Szerelő és előfizetés nem kell: csatlakoztassa az antennát a tévéhez vagy a tunerhez, majd indítsa el a csatornakeresést.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Működik régebbi tévékkel is?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Igen. A Signalix™ szinte bármely tévéhez csatlakozik — a régebbi modellekhez is, amelyeknek gondot okoz a modern digitális jel.</p></div></div>
+    <div class="faq-a"><p>Digitális vételre alkalmas tévé szükséges; régebbi készülékhez külön digitális tuner kellhet.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Működik vidéken vagy hegyvidéken?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Igen. A vevőegység úgy készült, hogy a jelet vidéken, a parton, a hegyekben vagy gyengén lefedett területeken is fogja, tiszta, akár 4K képpel.</p></div></div>
+    <div class="faq-a"><p>Ez a helyi lefedettségtől függ. Beltéri antennával a vétel nem garantálható minden helyen.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Fizethetek utánvéttel?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Igen. A futárnak fizet, amikor a termék megérkezik — nincs online fizetés. Tartson készen <strong>21.999 Ft</strong>-t.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Mi van, ha nem vagyok elégedett?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>30 napos elégedettségi garancia és 2 év gyártási hibára vonatkozó jótállás. Az ügyfélszolgálat segít a visszaküldésben. Segítség kell rendelés előtt vagy után? Keressen minket bármikor.</p></div></div>
+    <div class="faq-a"><p>30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</p></div></div>
 </section>
 
 <footer class="site-footer">

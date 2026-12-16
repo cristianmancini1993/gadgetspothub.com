@@ -2,6 +2,18 @@
 
 <html lang="pl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Polityka plików cookie | gadgetspothub.com</title>
-<meta content="Polityka plików cookie firmy gadgetspothub.com: pliki cookie techniczne, analityczne i marketingowe. Jak zarządzać swoimi preferencjami." name="description"/>
+<meta content="Polityka plików cookie firmy gadgetspothub.com: niezbędna pamięć i reklamowe pliki cookie. Jak zarządzać swoimi preferencjami." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -36,31 +48,20 @@
 <p class="policy-page__updated">Ostatnia aktualizacja: 2026</p>
 <p>Niniejsza Polityka dotycząca plików cookie wyjaśnia, które pliki cookie są używane na stronie <a href="/">gadgetspothub.com</a> i w jaki sposób możesz zarządzać swoimi preferencjami, zgodnie z dyrektywą UE o prywatności i łączności elektronicznej (2002/58/WE) oraz RODO.</p>
 <h2>1. Czym są pliki cookie</h2>
-<p>Pliki cookie to małe pliki tekstowe zapisywane przez witryny internetowe na Twoim urządzeniu w celu poprawy komfortu przeglądania, zapamiętywania preferencji i gromadzenia informacji statystycznych.</p>
-<h2>2. Techniczne pliki cookie (zawsze aktywne)</h2>
-<p>Stosujemy techniczne pliki cookies niezbędne do działania serwisu (zarządzanie zgodami, bezpieczeństwo, sesja). Te pliki cookie nie wymagają zgody użytkownika zgodnie z obowiązującymi przepisami.</p>
+<p>Pliki cookie to małe pliki tekstowe zapisywane przez witryny internetowe na Twoim urządzeniu w celu poprawy komfortu przeglądania i zapamiętywania preferencji.</p>
+<h2>2. Niezbędna pamięć (zawsze aktywna)</h2>
 <ul>
-<li>df_cookie_consent — przechowuje Twoją zgodę na pliki cookie (czas trwania: 12 miesięcy)</li>
-<li>df_countdown_end — licznik czasu oferty promocyjnej (czas trwania: 24 godziny)</li>
+<li>df_cookie_consent — Twój wybór dotyczący plików cookie, przechowywany w przeglądarce do czasu usunięcia.</li>
+<li>Parametry śledzenia z kliknięcia reklamy (df_gclid, df_subid, df_utm_* i inne) w pamięci lokalnej przeglądarki, służące do przypisywania zamówień.</li>
+<li>Plik cookie df_cashbolt_submit (2 godziny) — potwierdza wysłanie formularza zamówienia.</li>
 </ul>
-<h2>3. Analityczne i marketingowe pliki cookies (wymagana zgoda)</h2>
-<p>Tylko za Twoją wyraźną zgodą używamy plików cookie stron trzecich do celów analitycznych, marketingowych i remarketingowych poprzez:</p>
-<ul>
-<li>Meta (Facebook) Pixel — do pomiaru efektywności naszych kampanii reklamowych i tworzenia odbiorców remarketingowych. Metapolityka prywatności: facebook.com/policy.php</li>
-<li>Google Analytics – do anonimowej analizy ruchu. Polityka prywatności: policy.google.com/privacy</li>
-<li>Google Ads – do śledzenia konwersji i remarketingu</li>
-</ul>
-<p>Te pliki cookie są instalowane wyłącznie po wyraźnej zgodzie użytkownika za pośrednictwem banera dotyczącego plików cookie, który pojawia się podczas pierwszej wizyty.</p>
+<h2>3. Reklama (tylko za zgodą)</h2>
+<p>Korzystamy z Google Ads (tag AW-18358316754) wyłącznie po wyrażeniu zgody (Google Consent Mode v2, domyślnie odmowa). Przed wyrażeniem zgody Google może otrzymywać sygnały bez plików cookie.</p>
+<p>Czcionki są ładowane z Google Fonts, co oznacza żądanie do serwera strony trzeciej.</p>
 <h2>4. Jak zarządzać plikami cookies</h2>
-<p>Możesz zaakceptować lub odrzucić pliki cookie za pomocą banera wyświetlanego podczas pierwszej wizyty. Możesz także w każdej chwili zmienić swoje preferencje poprzez ustawienia swojej przeglądarki:</p>
-<ul>
-<li>GoogleChrome</li>
-<li>Mozilla Firefox</li>
-<li>Safari</li>
-<li>Microsoft Edge’a</li>
-</ul>
+<p>Baner oferuje opcje „Zaakceptuj wszystkie”, „Odrzuć wszystkie” i „Preferencje”. Wybór możesz w każdej chwili zmienić przyciskiem „Ustawienia cookies” w stopce.</p>
 <h2>5. Konsekwencje odmowy</h2>
-<p>Odrzucenie nietechnicznych plików cookie nie ma wpływu na użyteczność witryny ani możliwość realizacji zamówienia. Wyłączone zostaną jedynie funkcje analityczne i marketingowe.</p>
+<p>Odrzucenie nietechnicznych plików cookie nie ma wpływu na użyteczność witryny ani możliwość realizacji zamówienia. Wyłączone zostaną jedynie funkcje reklamowe.</p>
 <h2>6. Twoje prawa</h2>
 <p>Wszelkie prawa dotyczące danych osobowych gromadzonych za pomocą plików cookies znajdziesz w naszej Polityce Prywatności.</p>
 <h2>7. Kontakt</h2>

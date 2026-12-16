@@ -2,6 +2,18 @@
 
 <html lang="de">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Produkte | gadgetspothub.com</title>
-<meta content="gadgetspothub.com ist die Marke von Netmart LLC: Wir wählen handverlesene, nützliche Produkte für den Alltag aus und versenden sie 24–48 Stunden per Nachnahme in 18 europäische Länder." name="description"/>
+<meta content="gadgetspothub.com ist die Marke von Netmart LLC: nützliche Produkte für den Alltag, Zahlung per Nachnahme, Versand in 18 europäische Länder." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -38,7 +50,6 @@
       <ul class="lang-index">
         <li class="lang-index__item"><a href="/de/glacierair-1278/landing.html">GlacierAir™</a></li>
         <li class="lang-index__item"><a href="/de/glacierair-3063/landing.html">GlacierAir™</a></li>
-        <li class="lang-index__item"><a href="/de/hypertrimmer/landing.html">HyperTrimmer™ 3000</a></li>
       </ul>
     </div>
   </section>
@@ -61,7 +72,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Alle Rechte vorbehalten. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="de" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Einige Bilder auf dieser Seite wurden mithilfe künstlicher Intelligenz erstellt oder bearbeitet und dienen ausschließlich zu Illustrationszwecken. Sie geben das tatsächliche Aussehen, die Größe, die Farben, die Eigenschaften oder die Leistung des Produkts möglicherweise nicht naturgetreu wieder.</p></footer>
 </body>
 </html>

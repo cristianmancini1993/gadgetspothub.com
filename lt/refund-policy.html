@@ -2,6 +2,18 @@
 
 <html lang="lt">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Grąžinimo politika | gadgetspothub.com</title>
-<meta content="30 dienų pasitenkinimo garantija. Kaip grąžinti prekę ir susigrąžinti visus pinigus." name="description"/>
+<meta content="30 dienų grąžinimo terminas; grąžinimo siuntimo išlaidas apmoka klientas, nebent prekė yra su defektais." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -34,26 +46,21 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Pinigų grąžinimo ir grąžinimo politika</h1>
 <p class="policy-page__updated">Paskutinį kartą atnaujinta: 2026 m</p>
-<p>Jūsų pasitenkinimas yra mūsų prioritetas. Jūs turite 30 dienų grąžinti prekę, jei nesate patenkinti, ir grąžinti visą sumokėtą sumą.</p>
+<p>30 dienų grąžinimo terminas; grąžinimo siuntimo išlaidas apmoka klientas, nebent prekė yra su defektais.</p>
 <h2>1. Teisė atsisakyti sutarties</h2>
-<p>Pagal ES vartotojų teisių direktyvą (2011/83/ES) ir Italijos įstatyminį dekretą 206/2005, vartotojas turi 14 dienų nuo sutarties gavimo dienos atsisakyti sutarties. Netmart LLC savanoriškai pratęsia šį laikotarpį iki 30 dienų.</p>
+<p>Pagal ES vartotojų teisių direktyvą (2011/83/ES), vartotojas turi 14 dienų nuo prekės gavimo dienos atsisakyti sutarties. Netmart LLC savanoriškai pratęsia šį laikotarpį iki 30 dienų.</p>
 <h2>2. Kaip pateikti prašymą grąžinti pinigus</h2>
 <p>Norėdami pradėti grąžinimo procesą, susisiekite su mumis per 30 dienų nuo pristatymo parašydami adresu info@gadgetspothub.com . Įtraukite:</p>
 <ul>
 <li>Užsakymo numeris (jį rasite patvirtinime)</li>
 <li>Grąžintina prekė</li>
 <li>Grąžinimo priežastis (neprivaloma, bet naudinga gerinant mūsų paslaugą)</li>
-<li>IBAN už pinigų grąžinimą</li>
 </ul>
-<p>Išsamias grąžinimo instrukcijas atsiųsime per 24 valandas.</p>
+<p>IBAN paprašysime tik grąžindami pinigus.</p>
+<p>Tada atsiųsime išsamias grąžinimo instrukcijas.</p>
 <h2>3. Prekės būklė</h2>
-<p>Prekė turi būti grąžinta:</p>
-<ul>
-<li>originalioje pakuotėje</li>
-<li>su visais priedais (baterijomis, pakrovėju, instrukcija ir kt.)</li>
-<li>nepažeistos būklės</li>
-</ul>
-<p>Priimami įprasti apžiūros požymiai: sutarties atsisakymo teisė leidžia „apžiūrėti“ prekę taip, kaip fizinėje parduotuvėje.</p>
+<p>Galite apžiūrėti prekę taip, kaip tai darytumėte parduotuvėje. Atsakote tik už prekės vertės sumažėjimą dėl veiksmų, kurie viršija tokią apžiūrą.</p>
+<p>Kartu su preke grąžinkite gautus priedus (baterijas, įkroviklį, instrukciją ir kt.).</p>
 <h2>4. Grąžinimo siuntimo išlaidos</h2>
 <p>Grąžinimo siuntimo išlaidas padengia klientas, išskyrus šiuos atvejus, kai Netmart LLC taip pat padengia grąžinimo siuntimo išlaidas:</p>
 <ul>
@@ -62,14 +69,14 @@
 <li>Gaminys sugadintas transportavimo metu</li>
 </ul>
 <h2>5. Grąžinimo laiko juosta</h2>
-<p>Pinigai grąžinami per 14 dienų nuo grąžinamos prekės gavimo, banko pavedimu į kliento pateiktą IBAN. Grąžinama visa sumokėta suma, neįskaitant grąžinimo siuntimo išlaidų, kurias padengia klientas.</p>
+<p>Pinigai grąžinami per 14 dienų nuo grąžinamos prekės gavimo, banko pavedimu į IBAN, kurio paprašome grąžindami pinigus. Grąžinama visa sumokėta suma, neįskaitant grąžinimo siuntimo išlaidų, kurias padengia klientas.</p>
 <h2>6. Sugedusi prekė</h2>
 <p>Jei gaminys yra brokuotas arba neatitinka reikalavimų, jūs savo pasirinkimu turite teisę:</p>
 <ul>
 <li>Nemokamas pakeitimas identišku veikiančiu gaminiu</li>
 <li>Visas sumokėtos sumos grąžinimas</li>
 </ul>
-<p>Teisinė atitikties garantija gaminiams taikoma 24 mėnesius nuo pristatymo, kaip nustatyta Italijos vartotojų kodekso 128–135 straipsniuose.</p>
+<p>Pagal Direktyvą (ES) 2019/771 gaminiams taikoma 2 metų teisinė atitikties garantija nuo pristatymo.</p>
 <h2>7. Prekės, kurių grąžinti negalima</h2>
 <p>Pagal įstatymą tam tikriems gaminiams sutarties atsisakymo teisė netaikoma (pvz., asmeniniams poreikiams pritaikytoms prekėms, užklijuotiems higienos sumetimais, atidarius, programinei įrangai/skaitmeniniam turiniui atplėšti). Šie atvejai netaikomi daugumai mūsų produktų, tačiau, jei reikia, jie bus aiškiai pažymėti produkto puslapyje.</p>
 <h2>8. Supaprastinta procedūra</h2>
@@ -102,7 +109,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visos teisės saugomos. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lt" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Kai kurie šiame puslapyje esantys vaizdai buvo sukurti arba pakeisti naudojant dirbtinį intelektą ir pateikiami tik iliustraciniais tikslais. Jie gali tiksliai neatspindėti tikrosios gaminio išvaizdos, dydžio, spalvų, savybių ar veikimo.</p></footer>
 </body>
 </html>

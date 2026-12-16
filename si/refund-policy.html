@@ -2,6 +2,18 @@
 
 <html lang="sl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Politika vračil | gadgetspothub.com</title>
-<meta content="30-dnevna garancija na zadovoljstvo. Kako vrniti izdelek in dobiti celotno povračilo." name="description"/>
+<meta content="30-dnevno vračilo; stroške povratnega pošiljanja plača kupec, razen če je izdelek okvarjen." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -22,7 +34,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
+<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo shrambo, nujno za delovanje strani, in samo z vašim soglasjem piškotke Google Ads za merjenje oglasov.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -32,28 +44,22 @@
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
-<h1>Politika vračil in vračil</h1>
+<h1>Politika vračil in povračil</h1>
 <p class="policy-page__updated">Zadnja posodobitev: 2026</p>
-<p>Vaše zadovoljstvo je naša prioriteta. Če z izdelkom ne boste zadovoljni, imate 30 dni časa za vračilo, s celotnim povračilom plačanega zneska.</p>
+<p>30-dnevno vračilo; stroške povratnega pošiljanja plača kupec, razen če je izdelek okvarjen.</p>
 <h2>1. Pravica do odstopa od pogodbe</h2>
-<p>V skladu z Direktivo EU o pravicah potrošnikov (2011/83/EU) in italijansko zakonodajno uredbo 206/2005 ima potrošnik 14 dni od prejema, da odstopi od pogodbe. Netmart LLC prostovoljno podaljša to obdobje na 30 dni.</p>
+<p>V skladu z Direktivo EU o pravicah potrošnikov (2011/83/EU) ima potrošnik 14 dni od prejema, da odstopi od pogodbe. Netmart LLC prostovoljno podaljša to obdobje na 30 dni.</p>
 <h2>2. Kako zahtevati vračilo</h2>
 <p>Za začetek postopka vračila nas kontaktirajte v 30 dneh po dostavi tako, da nam pišete na info@gadgetspothub.com. Vključite:</p>
 <ul>
 <li>Številka naročila (najdete jo v potrditvi)</li>
 <li>Izdelek za vračilo</li>
 <li>Razlog za vračilo (izbirno, vendar koristno za izboljšanje naše storitve)</li>
-<li>IBAN za vračilo</li>
 </ul>
-<p>Podrobna navodila za vračilo vam bomo poslali v 24 urah.</p>
+<p>Poslali vam bomo navodila za vračilo. IBAN vas prosimo šele ob vračilu kupnine.</p>
 <h2>3. Stanje izdelka</h2>
-<p>Izdelek je treba vrniti:</p>
-<ul>
-<li>v originalni embalaži</li>
-<li>skupaj z vsemi dodatki (baterije, polnilec, priročnik itd.)</li>
-<li>v nepoškodovanem stanju</li>
-</ul>
-<p>Sprejemajo se običajni znaki pregleda: pravica do odstopa vam omogoča, da "pregledate" artikel, kot bi ga v fizični trgovini.</p>
+<p>Izdelek lahko pregledate tako, kot bi ga v fizični trgovini. Odgovarjate le za zmanjšanje vrednosti, ki nastane zaradi ravnanja, ki presega tak pregled.</p>
+<p>Vrnite tudi vse prejete dodatke (baterije, polnilec, priročnik itd.).</p>
 <h2>4. Stroški povratnega pošiljanja</h2>
 <p>Stroške povratnega pošiljanja krije stranka, razen v naslednjih primerih, ko Netmart LLC krije tudi stroške povratnega pošiljanja:</p>
 <ul>
@@ -66,10 +72,10 @@
 <h2>6. Pokvarjen izdelek</h2>
 <p>V primeru pokvarjenega ali neustreznega izdelka imate pravico – po vaši izbiri – do:</p>
 <ul>
-<li>Brezplačna zamenjava z enakim delujočim izdelkom</li>
+<li>Zamenjava z enakim delujočim izdelkom brez stroškov</li>
 <li>Popolno vračilo plačanega zneska</li>
 </ul>
-<p>Zakonsko jamstvo o skladnosti zajema izdelke 24 mesecev od dobave, kot je določeno v členih 128–135 italijanskega potrošniškega zakonika.</p>
+<p>Zakonsko jamstvo za skladnost blaga velja 2 leti od dobave v skladu z Direktivo (EU) 2019/771.</p>
 <h2>7. Predmeti, ki niso primerni za vračilo</h2>
 <p>Po zakonu za nekatere izdelke ne velja pravica do odstopa od pogodbe (npr. personalizirani predmeti, zapečateni iz higienskih razlogov po odprtju, nezapečatena programska oprema/digitalna vsebina). Ti primeri ne veljajo za večino naših izdelkov, vendar bodo izrecno označeni na strani izdelka, če bodo ustrezni.</p>
 <h2>8. Poenostavljeni postopek</h2>
@@ -81,7 +87,7 @@
 <li>Vračilo kupnine obdelamo v 14 dneh</li>
 </ol>
 <h2>9. Kontakt za povračila in vračila</h2>
-<p>Za vse informacije o vračilih in vračilih: info@gadgetspothub.com</p>
+<p>Za vse informacije o vračilih in povračilih: info@gadgetspothub.com</p>
 </div>
 </main>
 <footer class="site-footer"><div class="container">
@@ -102,7 +108,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Vse pravice pridržane. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="sl" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Nekatere slike na tej strani so bile ustvarjene ali spremenjene s pomočjo umetne inteligence in se uporabljajo izključno v ponazoritvene namene. Morda ne prikazujejo verodostojno dejanskega videza, velikosti, barv, lastnosti ali zmogljivosti izdelka.</p></footer>
 </body>
 </html>

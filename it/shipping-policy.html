@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politica di Spedizione | gadgetspothub.com</title>
-<meta name="description" content="Spedizione gratuita in 24/48 ore, pagamento alla consegna in tutta Italia. Tutti i dettagli sui tempi e modalità di consegna.">
+<meta name="description" content="Spedizione gratuita in 18 paesi europei e pagamento alla consegna. Tempi e modalità.">
 <meta name="contact" content="info@gadgetspothub.com">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
@@ -39,20 +51,20 @@
     <p>Su <strong><a href="/">gadgetspothub.com</a></strong> la spedizione è sempre <strong>gratuita</strong> e veloce. Ecco tutti i dettagli sulla nostra politica di consegna.</p>
 
     <h2>1. Tempi di consegna</h2>
-    <p>Le consegne avvengono entro <strong>24-48 ore lavorative</strong> dalla conferma telefonica dell'ordine. Per le isole minori e le zone disagiate i tempi possono estendersi a <strong>3-5 giorni lavorativi</strong>.</p>
+    <p>Le consegne avvengono di norma entro 24-48 ore lavorative dalla conferma dell'ordine. Per isole e zone remote i tempi possono arrivare a 3-5 giorni lavorativi .</p>
 
     <h2>2. Costi di spedizione</h2>
-    <p><strong>La spedizione è completamente gratuita</strong> su tutti gli ordini, in qualunque parte d'Italia, senza importo minimo richiesto.</p>
+    <p>La spedizione è gratuita su tutti gli ordini, senza importo minimo.</p>
 
-    <h2>3. Corrieri partner</h2>
-    <p>Lavoriamo con i principali corrieri italiani:</p>
+    <h2>3. Corrieri</h2>
+    <p>Il corriere è assegnato in base al paese di destinazione; nome e numero di tracking vengono comunicati al cliente.</p>
     <ul>
-      <li>BRT (Bartolini)</li>
-      <li>GLS</li>
-      <li>Poste Italiane / SDA</li>
-      <li>InPost</li>
+      
+      
+      
+      
     </ul>
-    <p>La scelta del corriere dipende dalla zona di consegna e viene comunicata al cliente.</p>
+    
 
     <h2>4. Tracking dell'ordine</h2>
     <p>Una volta che il pacco è in consegna riceverai un <strong>SMS o una email</strong> con il numero di tracking, per seguire la spedizione in tempo reale sul sito del corriere.</p>
@@ -74,8 +86,8 @@
     <h2>8. Indirizzi non raggiungibili</h2>
     <p>Se il corriere non riesce a effettuare la consegna per indirizzo errato o destinatario assente, sarai contattato per riprogrammare la consegna. In caso di mancato ritiro entro 7 giorni, il pacco torna al mittente e l'ordine viene annullato.</p>
 
-    <h2>9. Spedizioni in altri paesi UE</h2>
-    <p>Le spedizioni in altri paesi dell'Unione Europea sono possibili e vengono gestite direttamente sul sito locale (es. <a href="/es/">/es/</a>, <a href="/de/">/de/</a>, ecc.). I tempi e costi possono variare in base al paese di destinazione.</p>
+    <h2>9. Paesi serviti</h2>
+    <p>Spediamo in 18 paesi europei: Italia, Spagna, Francia, Germania, Portogallo, Grecia, Bulgaria, Romania, Repubblica Ceca, Polonia, Estonia, Lettonia, Lituania, Croazia, Ungheria, Slovenia, Slovacchia e Regno Unito. Tempi e condizioni possono variare in base al paese di destinazione.</p>
 
     <h2>10. Contatti per assistenza spedizione</h2>
     <p>Per qualsiasi problema relativo alla spedizione: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>

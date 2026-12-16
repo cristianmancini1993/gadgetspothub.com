@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,7 +24,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>T77 PRO — Podkaszarka akumulatorowa brushless | 299 zł</title>
-<meta name="description" content="T77 PRO™: tnie, przycina i kształtuje z 2 bateriami i silnikiem brushless. 300 m² na jednym ładowaniu. Płatność przy odbiorze. Dziś 299 zł zamiast 598 zł.">
+<meta name="description" content="T77 PRO™: podkaszarka akumulatorowa z 2 bateriami i silnikiem brushless. Płatność przy odbiorze. 299 zł.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://gadgetspothub.com/grass-trimmer-t77-pro-pl/">
@@ -45,15 +57,13 @@ window.SITE_CONFIG = {
       </div>
 
       <h1>
-        300 m² ogrodu na jednym ładowaniu.
+        Podkaszarka na baterie do ogrodu.
         <span class="trim-green-highlight">
           Żegnaj benzyno, mieszance i szarpaniu sznurka.
         </span>
       </h1>
 
-      <p class="trim-subtitle">
-        T77 PRO™: Tnie, przycina i kształtuje z milimetrową precyzją. Zapomnij o utrapieniach starych narzędzi: przy zaledwie <b>1,2 kg</b> i mocy <b>2 baterii litowo-jonowych 60V</b> pielęgnacja trawnika staje się szybka i lekka. Czysta moc, zero przeszkód.
-      </p>
+      <p class="trim-subtitle">T77 PRO™: podkaszarka akumulatorowa z 2 bateriami do trawy i krawędzi.</p>
 
       <div class="trim-hero__image mobile-only">
         <img decoding="async" src="/assets/img/products/t77pro/hero.webp" alt="T77 PRO zestaw kompletny" width="1024" height="1024" fetchpriority="high">
@@ -79,23 +89,23 @@ window.SITE_CONFIG = {
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 baterie w prezencie = praca bez przerw.</strong>
-            Jedna w użyciu, druga się ładuje. Nigdy nie stajesz w pół ogrodu z rozładowaną baterią.
+            <strong>2 baterie w zestawie.</strong>
+            Jedna w użyciu, druga się ładuje.
           </div>
         </li>
 
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Silnik brushless 3500W — wytrzymuje 3 razy dłużej.</strong>
-            Żadnej części, która się zużywa, zero konserwacji, zero mechanika. Włącza się i działa przez lata.
+            <strong>Silnik brushless.</strong>
+            Silnik bez szczotek węglowych.
           </div>
         </li>
 
         <li>
           <span>🪚</span>
           <div>
-            <strong>Wymiana tarczy w 10 sekund, bez narzędzi.</strong>
+            <strong>Wymienne tarcze.</strong>
             Automatyczna żyłka, tarcza 40 zębów, tarcza 3 zęby, tarcza wielofunkcyjna. Zestaw do trawy, ostów, krzewów i krawędzi.
           </div>
         </li>
@@ -103,16 +113,16 @@ window.SITE_CONFIG = {
         <li>
           <span>🔇</span>
           <div>
-            <strong>Tylko 70 dB hałasu.</strong>
-            Podkaszarka spalinowa robi 95–105 dB. Pracujesz w sobotę o 8 rano bez budzenia sąsiadów.
+            <strong>Napęd elektryczny.</strong>
+            Bez mieszanki i bez linki rozrusznika.
           </div>
         </li>
 
         <li>
           <span>💸</span>
           <div>
-            <strong>Jedno ładowanie kosztuje mniej niż 0,15 €</strong>
-            Żegnajcie kanistry benzyny zmieszanej z olejem. Oszczędność z pierwszego miesiąca już pokrywa część zestawu.
+            <strong>Bez benzyny</strong>
+            Żegnajcie kanistry benzyny zmieszanej z olejem.
           </div>
         </li>
       </ul>
@@ -158,14 +168,14 @@ window.SITE_CONFIG = {
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
         <strong>Zakup chroniony</strong><br>
-        Twoje dane osobowe są chronione w 100%
+        Dane przetwarzamy zgodnie z Polityką prywatności
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Gwarancja 2 lata</strong><br>
-        Możesz go zwrócić bez stresu w ciągu 30 dni
+        Zwrot w 30 dni: koszt zwrotu ponosi klient, chyba że produkt jest wadliwy
       </div>
     </div>
   </div>
@@ -275,16 +285,14 @@ window.SITE_CONFIG = {
           <div class="t77bx-ic">🔧</div>
           <div class="t77bx-txt">
             <strong>To dokładnie ten silnik, który jest w T77 PRO.</strong>
-            Dlatego jego żywotność wykracza daleko poza zwykłe tanie kosiarki.
+            
           </div>
         </div>
       </div>
 
-      <p class="t77bx-note">
-        To ta sama logika, która oddziela silnik spalinowy od elektrycznego wysokiej wydajności: mniej elementów, które się ocierają, lepsza sprawność, dłuższa żywotność.
-      </p>
+      
 
-      <div class="t77bx-final">Tu nie chodzi o reklamę. <b>Mówi inżynieria.</b></div>
+      
     </div>
 
   </div>
@@ -308,7 +316,7 @@ window.SITE_CONFIG = {
           <div class="t77bn-ic">⏱️</div>
           <h3>Koniec z weekendami poświęconymi ogrodowi</h3>
           <p>Jeśli narzędzie działa i nie zmusza Cię do ciągłych przerw, pielęgnacja ogrodu przestaje ciążyć. Masz 2 baterie i 4 tarcze wymieniane w lot: przechodzisz z jednego cięcia na drugie bez zatrzymywania się na ładowanie ani po inne narzędzie.</p>
-          <div class="t77bn-hl">Działka 300 m² ogarnięta w mniej niż godzinę.</div>
+          <div class="t77bn-hl">Czas pracy zależy od wielkości ogrodu i roślinności.</div>
           <p>Jak spędzisz pozostałe godziny, decydujesz Ty.</p>
         </div>
       </div>
@@ -321,8 +329,8 @@ window.SITE_CONFIG = {
           <div class="t77bn-ic">🔧</div>
           <h3>Twój ostatni rachunek za naprawę podkaszarki</h3>
           <p>W silniku brushless nie ma nic, co by się zużywało. A każdą baterię wymieniasz osobno — bez obowiązku kupowania całego zestawu od nowa.</p>
-          <div class="t77bn-hl">Części łatwe do zdobycia. Niższe wydatki. Mniej zmartwień.</div>
-          <p>Tarcze mają uniwersalny rozmiar: kupisz je w sieci albo w sklepie żelaznym za rogiem. Trzy lata po zakupie tego zestawu konserwacja kosztowała Cię zero euro.</p>
+          <div class="t77bn-hl">Baterię można wymienić osobno.</div>
+          <p>Przy wymianie tarcz sprawdź rozmiar w instrukcji.</p>
         </div>
       </div>
 
@@ -333,9 +341,9 @@ window.SITE_CONFIG = {
         <div class="t77bn-c">
           <div class="t77bn-ic">🔇</div>
           <h3>Tnij o dowolnej porze. Bez przeprosin wobec sąsiadów.</h3>
-          <p>Mamy 70 dB, jak dwie osoby kłócące się z zapałem. Spalinowy model w ruchu to 95–105 dB: praktycznie młot pneumatyczny.</p>
-          <div class="t77bn-hl">Zaczynasz w sobotę o 8 i pozwalasz spać całemu blokowi.</div>
-          <p>T77 PRO pozwala wykańczać przy rabatach bez nauszników i bez protestów. Pielęgnacja ogrodu znów sprawia przyjemność.</p>
+          <p>Napęd elektryczny nie wymaga mieszanki paliwowej.</p>
+          
+          <p>T77 PRO pozwala wykańczać przy rabatach. Używaj środków ochrony zalecanych w instrukcji.</p>
         </div>
       </div>
 
@@ -490,9 +498,9 @@ window.SITE_CONFIG = {
           <strong>+</strong>
         </summary>
         <div class="faq-answer">
-          Wierzymy. Prawie wszystkie mają silniki szczotkowe, które zużywają się koło 18 miesięcy.
-          W T77 PRO jest brushless bez szczotek: żywotność bywa 3 razy dłuższa.
-          To skok między rzeczą do wyrzucenia a narzędziem zbudowanym, by wytrzymać.
+          T77 PRO ma silnik bezszczotkowy.
+          
+          
         </div>
       </details>
 
@@ -503,7 +511,7 @@ window.SITE_CONFIG = {
         </summary>
         <div class="faq-answer">
           Stalowa tarcza 3-zębowa jest właśnie do ciężkiej roboty: pniaki, korzenie, twarda roślinność.
-          Przy 21V i silniku brushless T77 PRO daje moment obrotowy na intensywne użycie domowe.
+          T77 PRO jest przeznaczona do użytku domowego.
           Zabawek tu nie ma.
         </div>
       </details>
@@ -537,7 +545,7 @@ window.SITE_CONFIG = {
         </summary>
         <div class="faq-answer">
           Możesz go wypróbować przez 30 dni. Jeśli z dowolnego powodu Cię nie przekona,
-          poproś o zwrot według warunków reklamacji. Niczego nie ryzykujesz.
+          możesz go zwrócić; koszt zwrotu ponosi klient, chyba że produkt jest wadliwy.
         </div>
       </details>
 

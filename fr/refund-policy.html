@@ -2,6 +2,18 @@
 
 <html lang="fr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -34,26 +46,26 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Politique de remboursement et de retour</h1>
 <p class="policy-page__updated">Dernière mise à jour : 2026</p>
-<p>Votre satisfaction est notre priorité. Vous disposez d'un délai de 30 jours pour retourner un produit si vous n'êtes pas satisfait, avec un remboursement intégral du montant payé.</p>
+<p>30 jours pour le retour ; les frais de retour sont à la charge du client, sauf produit défectueux.</p>
 <h2>1. Droit de rétractation</h2>
-<p>Conformément à la directive européenne sur les droits des consommateurs (2011/83/UE) et au décret législatif italien 206/2005, le consommateur dispose d'un délai de 14 jours à compter de la réception pour résilier le contrat. Netmart LLC étend volontairement ce délai à 30 jours.</p>
+<p>Conformément à la directive européenne sur les droits des consommateurs (2011/83/UE), le consommateur dispose d'un délai de 14 jours à compter de la réception pour se rétracter. Netmart LLC étend volontairement ce délai à 30 jours.</p>
 <h2>2. Comment demander un remboursement</h2>
 <p>Pour démarrer le processus de retour, contactez-nous dans les 30 jours suivant la livraison en écrivant à info@gadgetspothub.com . Veuillez inclure :</p>
 <ul>
 <li>Numéro de commande (vous le trouverez dans la confirmation)</li>
 <li>Produit à retourner</li>
 <li>Raison du retour (facultatif mais utile pour améliorer notre service)</li>
-<li>IBAN pour le remboursement</li>
+
 </ul>
 <p>Nous vous enverrons les instructions de retour détaillées dans les 24 heures.</p>
 <h2>3. État du produit</h2>
-<p>Le produit doit être retourné :</p>
+<p>Retournez le produit :</p>
 <ul>
-<li>dans son emballage d'origine</li>
+
 <li>complet avec tous les accessoires (batteries, chargeur, manuel, etc.)</li>
-<li>en bon état</li>
+
 </ul>
-<p>Les signes normaux de contrôle sont acceptés : le droit de rétractation vous permet d'« examiner » l'article comme vous le feriez dans un magasin physique.</p>
+<p>Vous pouvez examiner l'article comme dans un magasin ; vous n'êtes responsable que de la dépréciation résultant d'une manipulation allant au-delà.</p>
 <h2>4. Frais de retour</h2>
 <p>Les frais de retour sont à la charge du client, sauf dans les cas suivants où Netmart LLC prend également en charge les frais de retour :</p>
 <ul>
@@ -62,14 +74,14 @@
 <li>Produit endommagé pendant le transport</li>
 </ul>
 <h2>5. Délai de remboursement</h2>
-<p>Le remboursement est effectué dans les 14 jours suivant la réception du produit retourné, par virement bancaire sur l'IBAN fourni par le client. Le remboursement couvre la totalité du montant payé, hors éventuels frais de retour supportés par le client.</p>
+<p>Le remboursement est effectué dans les 14 jours suivant la réception du produit retourné, par virement bancaire ; l'IBAN n'est demandé qu'au moment du remboursement. Il couvre la totalité du montant payé, hors frais de retour à la charge du client.</p>
 <h2>6. Produit défectueux</h2>
 <p>En cas de produit défectueux ou non conforme, vous avez le droit — à votre choix — de :</p>
 <ul>
 <li>Remplacement gratuit par un produit fonctionnel identique</li>
 <li>Remboursement intégral du montant payé</li>
 </ul>
-<p>La garantie légale de conformité couvre les produits pendant 24 mois à compter de la livraison, comme prévu aux articles 128-135 du Code de la consommation italien.</p>
+<p>La garantie légale de conformité couvre les produits pendant 2 ans à compter de la livraison (directive (UE) 2019/771).</p>
 <h2>7. Articles non éligibles au retour</h2>
 <p>Selon la loi, certains produits ne sont pas couverts par le droit de rétractation (ex : articles personnalisés, scellés pour des raisons d'hygiène une fois ouverts, logiciels/contenus numériques descellés). Ces cas ne s'appliquent pas à la plupart de nos produits, mais ils seront signalés explicitement sur la page produit le cas échéant.</p>
 <h2>8. Procédure simplifiée</h2>

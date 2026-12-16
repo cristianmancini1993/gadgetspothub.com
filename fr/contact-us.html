@@ -2,6 +2,18 @@
 
 <html lang="fr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -63,22 +75,16 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Contactez-nous</h1>
-<p class="policy-page__updated">Besoin d'aide pour une commande, une expédition ou un remboursement ? Écrivez-nous – nous répondons généralement dans un délai d’une heure en semaine.</p>
+<p class="policy-page__updated">Besoin d'aide pour une commande, une expédition ou un remboursement ? Écrivez-nous par e-mail.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-mail</h3>
 <p>Pour toute demande, écrivez à :</p>
 <p>info@gadgetspothub.com</p>
-<p style="font-size:0.875rem">Nous répondons sous 1 heure en semaine, sous 24 heures le week-end.</p>
+<p style="font-size:0.875rem">Nous répondons par e-mail.</p>
 </div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Horaires du centre d'appels</h3>
-<p style="margin-bottom:0.25rem">Du lundi au vendredi : 09h00 – 19h00 CET</p>
-<p style="margin-bottom:0.25rem">Samedi : 09h00 – 13h00 CET</p>
-<p>Dimanche : fermé</p>
-</div>
+
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Quartier général</h3>

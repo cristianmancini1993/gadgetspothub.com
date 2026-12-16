@@ -2,6 +2,18 @@
 
 <html lang="es">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -34,26 +46,26 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Política de reembolso y devolución</h1>
 <p class="policy-page__updated">Última actualización: 2026</p>
-<p>Su satisfacción es nuestra prioridad. Tienes 30 días para devolver un producto si no estás satisfecho, con la devolución íntegra del importe pagado.</p>
+<p>30 días para la devolución; los gastos de devolución corren a cargo del cliente, salvo producto defectuoso.</p>
 <h2>1. Derecho de desistimiento</h2>
-<p>De conformidad con la Directiva de la UE sobre derechos del consumidor (2011/83/UE) y el Decreto Legislativo italiano 206/2005, el Consumidor tiene 14 días desde la recepción para rescindir el contrato. Netmart LLC amplía voluntariamente este plazo a 30 días.</p>
+<p>De conformidad con la Directiva de la UE sobre derechos de los consumidores (2011/83/UE), el Consumidor tiene 14 días desde la recepción para desistir del contrato. Netmart LLC amplía voluntariamente este plazo a 30 días.</p>
 <h2>2. Cómo solicitar un reembolso</h2>
 <p>Para iniciar el proceso de devolución, contáctanos dentro de los 30 días posteriores a la entrega escribiéndonos a info@gadgetspothub.com. Por favor incluya:</p>
 <ul>
 <li>Número de pedido (lo encontrarás en la confirmación)</li>
 <li>Producto a devolver</li>
 <li>Motivo de la devolución (opcional pero útil para mejorar nuestro servicio)</li>
-<li>IBAN para el reembolso</li>
+
 </ul>
 <p>Le enviaremos las instrucciones detalladas de devolución dentro de las 24 horas.</p>
 <h2>3. Estado del producto</h2>
-<p>El producto deberá ser devuelto:</p>
+<p>Devuelva el producto:</p>
 <ul>
-<li>en su embalaje original</li>
+
 <li>completo con todos los accesorios (baterías, cargador, manual, etc.)</li>
-<li>en condiciones intactas</li>
+
 </ul>
-<p>Se aceptan las señales normales de inspección: el derecho de desistimiento le permite "examinar" el artículo como lo haría en una tienda física.</p>
+<p>Puede examinar el artículo como lo haría en una tienda física; solo responde de la disminución de valor por una manipulación que vaya más allá.</p>
 <h2>4. Gastos de envío de devolución</h2>
 <p>El costo de envío de devolución corre a cargo del cliente, excepto en los siguientes casos donde Netmart LLC también cubre los costos de envío de devolución:</p>
 <ul>
@@ -62,14 +74,14 @@
 <li>Producto dañado durante el transporte.</li>
 </ul>
 <h2>5. Cronograma de reembolso</h2>
-<p>El reembolso se realiza dentro de los 14 días siguientes a la recepción del producto devuelto, mediante transferencia bancaria al IBAN facilitado por el cliente. El reembolso cubre el importe total pagado, excluyendo los gastos de envío de devolución a cargo del cliente.</p>
+<p>El reembolso se realiza en los 14 días siguientes a la recepción del producto devuelto, por transferencia bancaria; le pediremos el IBAN solo en el momento del reembolso. Cubre el importe total pagado, sin los gastos de devolución a cargo del cliente.</p>
 <h2>6. Producto defectuoso</h2>
 <p>En caso de un producto defectuoso o no conforme, usted tiene derecho, a su elección, a:</p>
 <ul>
 <li>Reemplazo gratuito con un producto idéntico que funcione</li>
 <li>Reembolso total del importe pagado</li>
 </ul>
-<p>La garantía legal de conformidad cubre los productos durante 24 meses desde la entrega, según lo establecido en los artículos 128-135 del Código del Consumo italiano.</p>
+<p>La garantía legal de conformidad cubre los productos durante 2 años desde la entrega (Directiva (UE) 2019/771).</p>
 <h2>7. Artículos no elegibles para devolución</h2>
 <p>Por ley, ciertos productos no están cubiertos por el derecho de desistimiento (por ejemplo, artículos personalizados, sellados por razones de higiene una vez abiertos, software/contenido digital sin sellar). Estos casos no se aplican a la mayoría de nuestros productos, pero se marcarán explícitamente en la página del producto, si corresponde.</p>
 <h2>8. Procedimiento simplificado</h2>

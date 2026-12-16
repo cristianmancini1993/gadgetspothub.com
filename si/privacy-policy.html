@@ -2,6 +2,18 @@
 
 <html lang="sl">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -23,7 +35,7 @@
 <link href="/assets/css/reset.css" rel="stylesheet"/>
 <link href="/assets/css/components.css" rel="stylesheet"/>
 <link href="/assets/css/home.css" rel="stylesheet"/>
-<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
+<script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo shrambo, nujno za delovanje strani, in samo z vašim soglasjem piškotke Google Ads za merjenje oglasov.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
 <script defer="" src="/assets/js/main.js"></script>
 </head>
 <body>
@@ -39,30 +51,31 @@
 <h2>1. Upravljavec podatkov</h2>
 <p>Netmart LLC — County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 <h2>2. Podatki, ki jih zbiramo</h2>
-<p>Ob oddaji naročila zbiramo naslednje osebne podatke: ime in priimek, telefonsko številko, naslov za dostavo. Avtomatsko zbiramo tudi tehnične podatke (naslov IP, vrsto brskalnika, obiskane strani) za varnostne in analitične namene.</p>
+<p>Ob oddaji naročila zbiramo naslednje osebne podatke: ime in priimek, telefonsko številko, naslov za dostavo. Samodejno se zbirajo tudi tehnični podatki (naslov IP, vrsta brskalnika, obiskane strani) za varnost ter parametri klika na oglas za pripisovanje naročil. Merjenje oglasov s piškotki Google Ads poteka samo z vašim soglasjem (glejte <a href="/si/cookie-policy.html">Politiko piškotkov</a>).</p>
 <h2>3. Namen obdelave</h2>
 <p>Vaši podatki se obdelujejo izključno za:</p>
 <ul>
 <li>obdelamo vaše naročilo in uredimo dostavo</li>
 <li>vas kontaktira za potrditev naročila</li>
 <li>obravnava vračila ali zahteve za pomoč strankam</li>
-<li>izpolnjevati davčne in računovodske obveznosti v skladu z italijansko zakonodajo in zakonodajo EU</li>
+<li>izpolnjevati davčne in računovodske obveznosti v skladu z veljavno zakonodajo</li>
 </ul>
 <h2>4. Pravna podlaga</h2>
-<p>Obdelava temelji na izvajanju prodajne pogodbe (člen 6.1.b GDPR) in na izpolnjevanju zakonskih obveznosti (člen 6.1.c GDPR).</p>
+<p>Obdelava temelji na izvajanju prodajne pogodbe (člen 6.1.b GDPR) in na izpolnjevanju zakonskih obveznosti (člen 6.1.c GDPR). Piškotki za oglaševanje temeljijo na vašem soglasju (člen 6.1.a GDPR).</p>
 <h2>5. Hramba podatkov</h2>
-<p>Podatki, povezani z naročilom, se hranijo 10 let v skladu z italijanskimi davčnimi obveznostmi. Tehnični podatki o brskanju se hranijo največ 12 mesecev.</p>
+<p>Podatki, povezani z naročilom, se hranijo toliko časa, kot zahteva davčna in računovodska zakonodaja, ki velja za družbo in za naročilo. Tehnični podatki o brskanju se hranijo največ 12 mesecev.</p>
 <h2>6. Prejemniki podatkov</h2>
 <p>Vaši podatki se lahko delijo z:</p>
 <ul>
-<li>partnerski kurirji za pošiljanje (npr. BRT, GLS, DHL, DPD, Royal Mail)</li>
-<li>davčnih in upravnih organov, kadar to zahteva zakon</li>
+<li>kurirji, določeni glede na namembno državo</li>
+<li>davčni in upravni organi, kadar to zahteva zakon</li>
+<li>Google (Google Ads), samo z vašim soglasjem oziroma kot signali brez piškotkov</li>
 <li>Ponudniki IT, ki upravljajo infrastrukturo spletnega mesta (v skladu s posebno pogodbo o obdelavi podatkov v skladu s členom 28 GDPR)</li>
 </ul>
 <h2>7. Vaše pravice (GDPR)</h2>
-<p>Kadarkoli lahko uveljavljate svoje pravice do dostopa, popravka, izbrisa, omejitve obdelave, prenosljivosti podatkov in ugovora tako, da pišete na info@gadgetspothub.com. Prav tako imate pravico do vložitve pritožbe pri italijanskem organu za varstvo podatkov ( www.garanteprivacy.it ) ali vašem nacionalnem nadzornem organu.</p>
-<h2>8. Nakazila izven EU</h2>
-<p>Vaši podatki so shranjeni na strežnikih, ki se nahajajo v Evropski uniji. Vsi prenosi izven EU se zgodijo samo v državah z odločitvijo o ustreznosti ali v skladu s standardnimi pogodbenimi klavzulami.</p>
+<p>Kadarkoli lahko uveljavljate svoje pravice do dostopa, popravka, izbrisa, omejitve obdelave, prenosljivosti podatkov in ugovora tako, da pišete na info@gadgetspothub.com. Prav tako imate pravico vložiti pritožbo pri organu za varstvo podatkov v državi EU, v kateri živite.</p>
+<h2>8. Mednarodni prenosi podatkov</h2>
+<p>Upravljavec ima sedež v Združenih državah Amerike, zato se vaši podatki lahko obdelujejo v Združenih državah in v EU, z zaščitnimi ukrepi, kot so standardne pogodbene klavzule.</p>
 <h2>9. Spremembe tega pravilnika o zasebnosti</h2>
 <p>Netmart LLC si pridržuje pravico, da kadar koli spremeni ta pravilnik o zasebnosti. Posodobitve bodo objavljene na tej strani z datumom spremembe.</p>
 <h2>10. Kontakt</h2>
@@ -87,7 +100,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Vse pravice pridržane. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="sl" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Nekatere slike na tej strani so bile ustvarjene ali spremenjene s pomočjo umetne inteligence in se uporabljajo izključno v ponazoritvene namene. Morda ne prikazujejo verodostojno dejanskega videza, velikosti, barv, lastnosti ali zmogljivosti izdelka.</p></footer>
 </body>
 </html>

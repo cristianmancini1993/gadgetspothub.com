@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -12,8 +24,8 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ordine ricevuto — Attendi la chiamata di conferma | HyperTrimmer™ 3000</title>
-<meta name="description" content="Il tuo ordine HyperTrimmer™ 3000 è stato ricevuto. Un nostro operatore ti chiamerà entro 1 ora per confermare consegna e indirizzo.">
+<title>Order received — Await the confirmation call | HyperTrimmer™</title>
+<meta name="description" content="Your HyperTrimmer™ order has been received. Our operator will call you to confirm the delivery address.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#16a34a">
 <meta name="robots" content="noindex, nofollow">
@@ -35,9 +47,9 @@ window.SITE_CONFIG = {
   GOOGLE_TAG_ID: '',
   GOOGLE_ADS_CONVERSION_ID: '',
   TY_CONVERSION_LABEL: '',
-  COOKIE_TEXT: 'Usiamo cookie tecnici e di terze parti per migliorare la tua esperienza e per analisi.',
-  COOKIE_ACCEPT: 'Accetta',
-  COOKIE_LEARN: 'Scopri di più'
+  COOKIE_TEXT: 'We use technical and third-party cookies.',
+  COOKIE_ACCEPT: 'Accept',
+  COOKIE_LEARN: 'Learn more'
 };
 </script>
 <script src="/assets/js/tracking.js" defer></script>
@@ -58,40 +70,33 @@ window.SITE_CONFIG = {
 <!-- 1. HEADLINE WARNING -->
 <section class="ty-headline-warning">
   <div class="container">
-    <div class="ty-headline-warning__loader">
-      <svg viewBox="0 0 100 100" width="96" height="96" aria-hidden="true">
-        <circle class="ty-headline-warning__loader-track" cx="50" cy="50" r="42"/>
-        <circle class="ty-headline-warning__loader-progress" cx="50" cy="50" r="42"/>
-      </svg>
-      <div class="ty-headline-warning__percent">90%</div>
-    </div>
-    <h1 class="ty-headline-warning__title">⚠️ ATTENZIONE: il tuo ordine è quasi completo (90%)</h1>
-    <p class="ty-headline-warning__text">Hai compilato i tuoi dati correttamente, ma l'ordine <strong>NON è ancora finalizzato</strong>. Per completarlo dobbiamo confermare insieme l'indirizzo per telefono. <strong>Tieni il cellulare a portata di mano</strong> nei prossimi minuti.</p>
+    <h1 class="ty-headline-warning__title">Your order has been received</h1>
+    <p class="ty-headline-warning__text">To complete it, we need to confirm your address with you by phone. <strong>Please keep your phone nearby.</strong></p>
   </div>
 </section>
 
 <!-- 2. NEXT STEPS -->
 <section class="ty-next-steps">
   <div class="container">
-    <h2 class="section__title">📞 Cosa succede adesso?</h2>
-    <p class="section__subtitle">3 passi semplici per ricevere il tuo HyperTrimmer™ 3000</p>
+    <h2 class="section__title">📞 What happens next?</h2>
+    <p class="section__subtitle">3 simple steps to receive your HyperTrimmer™</p>
     <ol class="ty-next-steps__list">
       <li class="ty-next-steps__item">
         <div>
-          <div class="ty-next-steps__title">Riceverai una chiamata entro 1 ora</div>
-          <p class="ty-next-steps__text">Un nostro operatore italiano ti contatterà al numero che hai indicato per confermare l'ordine, l'indirizzo e darti la finestra di consegna.</p>
+          <div class="ty-next-steps__title">You will receive a call</div>
+          <p class="ty-next-steps__text">Our operator will contact you on the number you provided to confirm the order, the address and the delivery window.</p>
         </div>
       </li>
       <li class="ty-next-steps__item">
         <div>
-          <div class="ty-next-steps__title">Confermi i dati al telefono — bastano 30 secondi</div>
-          <p class="ty-next-steps__text">Ti chiediamo solo di confermare nome, indirizzo e di scegliere se preferisci la consegna in mattinata o nel pomeriggio.</p>
+          <div class="ty-next-steps__title">Confirm your details by phone</div>
+          <p class="ty-next-steps__text">We only ask you to confirm your name and address.</p>
         </div>
       </li>
       <li class="ty-next-steps__item">
         <div>
-          <div class="ty-next-steps__title">Ricevi il prodotto in 24-48h e paghi alla consegna</div>
-          <p class="ty-next-steps__text">Il corriere ti consegna HyperTrimmer™ 3000 a casa entro 1-2 giorni lavorativi. Paghi in contanti solo quando hai il pacco in mano.</p>
+          <div class="ty-next-steps__title">Receive the product and pay on delivery</div>
+          <p class="ty-next-steps__text">Delivery normally takes 24–48 working hours after phone confirmation; it may take longer depending on destination. You pay the courier in cash when you receive the package.</p>
         </div>
       </li>
     </ol>
@@ -103,8 +108,8 @@ window.SITE_CONFIG = {
   <div class="container">
     <div class="ty-call-hours__box">
       <div class="ty-call-hours__promise">
-        <strong>🤝 La nostra promessa Cash On Delivery</strong><br>
-        Niente carte, niente bonifici, niente anticipi. Vedi il prodotto, lo provi, se ti convince paghi in contanti al corriere. Se qualcosa non va, rifiuti la consegna e non paghi nulla. Trasparenza totale.
+        <strong>🤝 Cash on delivery</strong><br>
+        No card, no bank transfer, no advance payment: you pay the courier in cash when the package arrives.
       </div>
     </div>
   </div>
@@ -112,9 +117,6 @@ window.SITE_CONFIG = {
 <!-- Site photos: team & operator -->
 <section class="ty-site-photos" aria-label="gadgetspothub.com">
   <div class="container">
-    <figure class="ty-site-photos__figure">
-      <img src="/assets/img/site/thank_you_draftin.png" alt="gadgetspothub.com team COD logistics" loading="lazy" width="2848" height="1331" decoding="async">
-    </figure>
   </div>
 </section>
 
@@ -123,11 +125,8 @@ window.SITE_CONFIG = {
   <div class="container">
     <div class="ty-product-recall__inner ty-product-recall__inner--text-only">
       <div>
-        <h2 class="ty-product-recall__title">Stai per ricevere un decespugliatore che cambierà il tuo modo di curare il giardino</h2>
-        <p class="ty-product-recall__text">Niente più benzina che puzza. Niente più cavi che si impigliano. Niente più schiena spezzata. <strong>HyperTrimmer™ 3000</strong> è leggero, silenzioso, potente e arriva pronto all'uso con tutto il necessario nella confezione. In pochi giorni il tuo giardino sarà perfetto.</p>
-        <a class="ty-whatsapp-btn" href="https://wa.me/393000000000?text=Ciao%2C%20vorrei%20confermare%20il%20mio%20ordine%20HyperTrimmer%203000" target="_blank" rel="noopener">
-          💬 Non puoi rispondere ora? Conferma via WhatsApp
-        </a>
+        <h2 class="ty-product-recall__title">Your HyperTrimmer™</h2>
+        <p class="ty-product-recall__text">A battery grass trimmer with two batteries, charger and three cutting heads.</p>
       </div>
     </div>
   </div>

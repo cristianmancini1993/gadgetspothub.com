@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -229,22 +241,12 @@ window.SITE_CONFIG = {
   <h1 class="ty-headline">Comanda ta a fost înregistrată cu succes!</h1>
   <p class="ty-subhead">Perfect — comanda ta este în curs de procesare. Mai rămâne doar <strong>un ultim pas</strong> pentru a o finaliza și a porni livrarea.</p>
 
-  <figure class="ty-hero">
-    <img src="/assets/img/site/thank_you_draftin.png" alt="Echipa gadgetspothub la lucru logistică ramburs" width="2848" height="1331" loading="lazy" decoding="async">
-  </figure>
 
   <section class="ty-action">
     <div class="ty-action__eyebrow">👇 Ce trebuie să faci acum</div>
     <h2 class="ty-action__title">📞 Răspunde la apelul de confirmare</h2>
-    <p class="ty-action__body">Un operator te va contacta <strong>în următoarele ore</strong> pentru a confirma comanda.</p>
+    <p class="ty-action__body">Un operator te va contacta pentru a confirma comanda.</p>
     <p class="ty-action__warning">Dacă nu răspunzi la apel, comanda va fi anulată automat.</p>
-  </section>
-
-  <section class="ty-box">
-    <div class="ty-box__header">🕒 Program de contact</div>
-    <div class="ty-box__body">
-      <div class="ty-hours-line"><strong>Luni – Sâmbătă</strong> · 9:00 – 18:00</div>
-    </div>
   </section>
 
   <section class="ty-box">
@@ -260,7 +262,7 @@ window.SITE_CONFIG = {
 
   <div class="ty-trust">
     <span class="ty-trust__badge">🔒 Ramburs la livrare</span>
-    <span class="ty-trust__badge">🛡️ Garanție 2 ani</span>
+    <span class="ty-trust__badge">🛡️ Garanție legală 2 ani</span>
     <span class="ty-trust__badge">🔐 Protecție SSL</span>
   </div>
 

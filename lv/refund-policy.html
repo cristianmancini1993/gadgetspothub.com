@@ -2,6 +2,18 @@
 
 <html lang="lv">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Atmaksas politika | gadgetspothub.com</title>
-<meta content="30 dienu apmierinātības garantija. Kā atgriezt preci un saņemt pilnu naudas atmaksu." name="description"/>
+<meta content="30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -34,42 +46,38 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Atmaksas un atgriešanas politika</h1>
 <p class="policy-page__updated">Pēdējo reizi atjaunināts: 2026</p>
-<p>Jūsu apmierinātība ir mūsu prioritāte. Jums ir 30 dienas, lai atgrieztu preci, ja neesat apmierināts, ar pilnu samaksātās summas atmaksu.</p>
+<p>30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva.</p>
 <h2>1. Atteikuma tiesības</h2>
-<p>Saskaņā ar ES Patērētāju tiesību direktīvu (2011/83/ES) un Itālijas Likumdošanas dekrētu 206/2005 Patērētājam ir 14 dienas pēc līguma saņemšanas, lai atkāptos no līguma. Netmart LLC brīvprātīgi pagarina šo periodu līdz 30 dienām.</p>
+<p>Saskaņā ar ES Patērētāju tiesību direktīvu (2011/83/ES) Patērētājam ir 14 dienas pēc preces saņemšanas, lai atkāptos no līguma. Netmart LLC brīvprātīgi pagarina šo periodu līdz 30 dienām.</p>
 <h2>2. Kā pieprasīt atmaksu</h2>
 <p>Lai sāktu atgriešanas procesu, sazinieties ar mums 30 dienu laikā pēc piegādes, rakstot uz info@gadgetspothub.com . Lūdzu, iekļaujiet:</p>
 <ul>
 <li>Pasūtījuma numurs (to atradīsit apstiprinājumā)</li>
 <li>Prece, kas jāatgriež</li>
 <li>Atgriešanas iemesls (nav obligāti, bet noder mūsu pakalpojuma uzlabošanai)</li>
-<li>IBAN par naudas atmaksu</li>
 </ul>
+<p>IBAN atgriešanas uzsākšanai nav nepieciešams: mēs to lūgsim tikai naudas atmaksas brīdī.</p>
 <p>Mēs nosūtīsim jums detalizētus atgriešanas norādījumus 24 stundu laikā.</p>
 <h2>3. Produkta stāvoklis</h2>
-<p>Prece ir jāatgriež:</p>
-<ul>
-<li>tā oriģinālajā iepakojumā</li>
-<li>komplektā ar visiem piederumiem (akumulatoriem, lādētāju, rokasgrāmatu utt.)</li>
-<li>nebojātā stāvoklī</li>
-</ul>
-<p>Tiek pieņemtas parastās apskates pazīmes: atteikuma tiesības ļauj "pārbaudīt" preci tā, kā to darītu fiziskajā veikalā.</p>
+<p>Atgrieziet preci kopā ar visiem saņemtajiem piederumiem (akumulatoriem, lādētāju, rokasgrāmatu utt.).</p>
+<p>Jūs varat preci apskatīt un pārbaudīt tā, kā to darītu fiziskajā veikalā. Jūs atbildat tikai par preces vērtības samazinājumu, kas radies, rīkojoties ar to vairāk, nekā tam nepieciešams.</p>
 <h2>4. Atgriešanas piegādes izmaksas</h2>
-<p>Atgriešanas piegādes izmaksas sedz klients, izņemot šādus gadījumus, kad Netmart LLC sedz arī atgriešanas piegādes izmaksas:</p>
+<p>30 dienu preču atgriešana; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva. Netmart LLC sedz atgriešanas piegādes izmaksas šādos gadījumos:</p>
 <ul>
+<li>Prece ir defektīva</li>
 <li>Prece saņemšanas brīdī bojāta</li>
 <li>Prece neatbilst pasūtījumam (piegādes kļūda)</li>
 <li>Produkts bojāts transportēšanas laikā</li>
 </ul>
 <h2>5. Atmaksas laika skala</h2>
-<p>Naudas atmaksa tiek izsniegta 14 dienu laikā no atgrieztās preces saņemšanas, ar bankas pārskaitījumu uz klienta norādīto IBAN. Atmaksa sedz visu samaksāto summu, izņemot atgriešanas piegādes izmaksas, ko sedz klients.</p>
+<p>Naudas atmaksa tiek izsniegta 14 dienu laikā no atgrieztās preces saņemšanas, ar bankas pārskaitījumu uz IBAN, ko lūgsim atmaksas brīdī. Atmaksa sedz visu samaksāto summu; atgriešanas piegādes izmaksas sedz klients, ja vien prece nav defektīva, bojāta vai nepareiza.</p>
 <h2>6. Bojāta prece</h2>
 <p>Bojāta vai neatbilstoša produkta gadījumā jums ir tiesības pēc jūsu izvēles:</p>
 <ul>
 <li>Bezmaksas nomaiņa pret identisku darba produktu</li>
 <li>Pilna samaksātās summas atmaksa</li>
 </ul>
-<p>Juridiskā atbilstības garantija attiecas uz produktiem 24 mēnešus no piegādes, kā noteikts Itālijas Patērētāju kodeksa 128.-135. pantā.</p>
+<p>Juridiskā atbilstības garantija attiecas uz produktiem 24 mēnešus no piegādes, kā noteikts Direktīvā (ES) 2019/771.</p>
 <h2>7. Preces, kuras nevar atgriezt</h2>
 <p>Saskaņā ar likumu uz noteiktiem produktiem neattiecas atteikuma tiesības (piemēram, personalizētas preces, kas pēc atvēršanas aizzīmogotas higiēnas apsvērumu dēļ, programmatūra/digitālais saturs ir atvērts). Šie gadījumi neattiecas uz lielāko daļu mūsu produktu, taču, ja nepieciešams, tie tiks skaidri atzīmēti produkta lapā.</p>
 <h2>8. Vienkāršota procedūra</h2>
@@ -80,7 +88,7 @@
 <li>Saņemam paku un pārbaudām tās stāvokli</li>
 <li>Mēs apstrādājam atmaksu 14 dienu laikā</li>
 </ol>
-<h2>9. Sazinieties ar naudas atgriešanu un atgriešanu</h2>
+<h2>9. Kontakti par atmaksu un atgriešanu</h2>
 <p>Lai iegūtu jebkādu informāciju par atmaksu un atgriešanu: info@gadgetspothub.com</p>
 </div>
 </main>
@@ -102,7 +110,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visas tiesības aizsargātas. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lv" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Daži šajā lapā redzamie attēli ir izveidoti vai pārveidoti, izmantojot mākslīgo intelektu, un tiek izmantoti tikai ilustratīviem nolūkiem. Tie var precīzi neatspoguļot izstrādājuma patieso izskatu, izmēru, krāsas, īpašības vai veiktspēju.</p></footer>
 </body>
 </html>

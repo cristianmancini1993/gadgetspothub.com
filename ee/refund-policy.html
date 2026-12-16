@@ -2,6 +2,18 @@
 
 <html lang="et">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Tagasimaksepoliitika | gadgetspothub.com</title>
-<meta content="30-päevane rahulolu garantii. Kuidas toode tagastada ja kogu raha tagasi saada." name="description"/>
+<meta content="30-päevane tagastusõigus; tagastamise saatmiskulud tasub klient, välja arvatud juhul, kui toode on defektne." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -34,26 +46,21 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Tagasimakse ja tagastuspoliitika</h1>
 <p class="policy-page__updated">Viimati värskendatud: 2026</p>
-<p>Teie rahulolu on meie prioriteet. You have 30 days to return a product if you are not satisfied, with a full refund of the amount paid.</p>
+<p>30-päevane tagastusõigus; tagastamise saatmiskulud tasub klient, välja arvatud juhul, kui toode on defektne.</p>
 <h2>1. Taganemisõigus</h2>
-<p>Vastavalt EL tarbijaõiguste direktiivile (2011/83/EL) ja Itaalia seadusandlikule dekreedile 206/2005 on tarbijal lepingust taganemiseks aega 14 päeva alates kättesaamisest. Netmart LLC pikendab seda perioodi vabatahtlikult 30 päevani.</p>
+<p>Vastavalt EL tarbijaõiguste direktiivile (2011/83/EL) on tarbijal lepingust taganemiseks aega 14 päeva alates kättesaamisest. Netmart LLC pikendab seda perioodi vabatahtlikult 30 päevani.</p>
 <h2>2. Kuidas taotleda raha tagasi</h2>
 <p>Tagastamisprotsessi alustamiseks võtke meiega ühendust 30 päeva jooksul pärast kohaletoimetamist, kirjutades aadressile info@gadgetspothub.com . Palun lisage:</p>
 <ul>
 <li>Tellimuse number (leiate selle kinnitusest)</li>
 <li>Toode tagastatav</li>
 <li>Tagastamise põhjus (valikuline, kuid kasulik meie teenuse täiustamiseks)</li>
-<li>IBAN raha tagastamiseks</li>
 </ul>
-<p>Saadame teile üksikasjalikud tagastusjuhised 24 tunni jooksul.</p>
+<p>IBAN-i küsime alles raha tagastamise hetkel.</p>
+<p>Seejärel saadame teile üksikasjalikud tagastusjuhised.</p>
 <h2>3. Toote seisukord</h2>
-<p>Toode tuleb tagastada:</p>
-<ul>
-<li>originaalpakendis</li>
-<li>koos kõigi tarvikutega (akud, laadija, kasutusjuhend jne)</li>
-<li>kahjustamata seisukorras</li>
-</ul>
-<p>Aktsepteeritakse tavalisi ülevaatusmärke: taganemisõigus võimaldab kaupa "uurida" nii, nagu teeksite seda füüsilises poes.</p>
+<p>Võite kaupa uurida nii, nagu teeksite seda poes. Vastutate üksnes kauba väärtuse vähenemise eest, mis tuleneb sellest ulatuslikumast käsitsemisest.</p>
+<p>Tagastage koos tootega ka saadud tarvikud (akud, laadija, kasutusjuhend jne).</p>
 <h2>4. Tagastamise saatmiskulud</h2>
 <p>Tagastamise saatmiskulud kannab klient, välja arvatud järgmistel juhtudel, kui Netmart LLC katab ka tagastamise saatmiskulud:</p>
 <ul>
@@ -62,14 +69,14 @@
 <li>Toode on transpordi käigus kahjustatud</li>
 </ul>
 <h2>5. Tagasimakse ajaskaala</h2>
-<p>Raha tagastamine väljastatakse 14 päeva jooksul alates tagastatava toote kättesaamisest pangaülekandega kliendi poolt antud IBAN-ile. Tagasimakse katab kogu makstud summa, välja arvatud kliendi kanda tagastamise saatmiskulud.</p>
+<p>Raha tagastamine väljastatakse 14 päeva jooksul alates tagastatava toote kättesaamisest pangaülekandega IBAN-ile, mille küsime raha tagastamise hetkel. Tagasimakse katab kogu makstud summa, välja arvatud kliendi kanda tagastamise saatmiskulud.</p>
 <h2>6. Defektne toode</h2>
 <p>Defektse või nõuetele mittevastava toote korral on teil omal valikul õigus:</p>
 <ul>
 <li>Tasuta asendamine identse töötava tootega</li>
 <li>Makstud summa täielik tagastamine</li>
 </ul>
-<p>Vastavalt Itaalia tarbijaseadustiku artiklitele 128-135 kehtib seaduslik vastavusgarantii toodetele 24 kuu jooksul alates tarnimisest.</p>
+<p>Vastavalt direktiivile (EL) 2019/771 kehtib toodetele 2-aastane seaduslik vastavusgarantii alates tarnimisest.</p>
 <h2>7. Kaubad ei kuulu tagastamisele</h2>
 <p>Seaduse järgi ei kuulu teatud toodetele taganemisõigus (nt isikupärastatud esemed, mis on pärast avamist hügieenilistel põhjustel pitseeritud, tarkvara/digitaalne sisu pakendist lahti). Need juhtumid ei kehti enamiku meie toodete kohta, kuid vajaduse korral märgitakse need tootelehel selgesõnaliselt ära.</p>
 <h2>8. Lihtsustatud menetlus</h2>
@@ -102,7 +109,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Kõik õigused kaitstud. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="et" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Mõned sellel lehel olevad pildid on loodud või muudetud tehisintellekti abil ja neid kasutatakse üksnes illustratiivsel eesmärgil. Need ei pruugi täpselt kajastada toote tegelikku välimust, suurust, värve, omadusi ega jõudlust.</p></footer>
 </body>
 </html>

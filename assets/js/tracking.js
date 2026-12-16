@@ -362,34 +362,6 @@
     }, true);
   }
 
-  function initCookieBanner() {
-    if (window.__dfCookieBannerInit) return;
-    // le pagine che lo disattivano non devono vederlo comparire
-    if (window.SITE_CONFIG && window.SITE_CONFIG.COOKIE_BANNER === false) return;
-    window.__dfCookieBannerInit = true;
-    const KEY = 'df_cookie_consent';
-    try {
-      if (localStorage.getItem(KEY)) return;
-    } catch (e) {
-      return;
-    }
-    const banner = document.createElement('div');
-    banner.setAttribute('role', 'dialog');
-    banner.setAttribute('aria-label', 'Cookie consent');
-    banner.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:#0f172a;color:#fff;padding:1rem;z-index:1000;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;font-size:0.875rem;box-shadow:0 -4px 12px rgba(0,0,0,0.2)';
-    const cookieText = C.COOKIE_TEXT || 'We use cookies to improve your experience and for analytics.';
-    const cookieAccept = C.COOKIE_ACCEPT || 'Accept';
-    const cookieLearn = C.COOKIE_LEARN || 'Learn more';
-    banner.innerHTML = '<span>' + cookieText + '</span>'
-      + '<a href="/' + siteGeo() + '/cookie-policy.html" style="color:#86efac;text-decoration:underline">' + cookieLearn + '</a>'
-      + '<button type="button" id="df-cookie-ok" style="background:#16a34a;color:#fff;border:none;padding:0.5rem 1.25rem;border-radius:0.375rem;cursor:pointer;font-weight:700">' + cookieAccept + '</button>';
-    document.body.appendChild(banner);
-    document.getElementById('df-cookie-ok').addEventListener('click', function () {
-      try { localStorage.setItem(KEY, '1'); } catch (err) {}
-      banner.remove();
-    });
-  }
-
   function injectConsentStyles() {
     if (document.getElementById('df-consent-style')) return;
     const style = document.createElement('style');
@@ -400,7 +372,6 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     injectConsentStyles();
-    initCookieBanner();
     wireCashboltForms(getTrackingContext());
     document.querySelectorAll('form').forEach(injectPrivacyConsent);
   });

@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="hr">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Orvyn™ — Kompletan smartwatch, 35 dana baterije, 100+ sportova</title>
-<meta name="description" content="Orvyn™: kompletan smartwatch s autonomijom do 35 dana, više od 100 sportskih načina, praćenjem zdravlja i obavijestima. Kompletan set uključen, plaćanje pouzećem.">
+<meta name="description" content="Orvyn™: kompletan smartwatch s autonomijom do 35 dana, više od 100 sportskih načina, praćenjem aktivnosti i wellnessa te obavijestima. Kompletan set uključen, plaćanje pouzećem.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://gadgetspothub.com/hr/orvyn-369/landing.html">
@@ -31,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/glacierair-landing.css">
-<link as="image" fetchpriority="high" href="/assets/img/products/orvyn/hero.png?v=2" rel="preload">
+<link as="image" fetchpriority="high" href="/assets/img/products/orvyn/desc-3.png?v=3" rel="preload">
 <script>
 window.SITE_CONFIG = {
   GEO: 'hr',
@@ -42,7 +54,7 @@ window.SITE_CONFIG = {
   LP_ID: 'hr-369',
   FORM_ENDPOINT: 'https://hook.eu2.make.com/7nudarijfrsvnhnwfnpqfh2t8vqt109i',
   SUBMITTING_LABEL: "Slanje...",
-  COOKIE_TEXT: "Koristimo tehničke kolačiće i kolačiće trećih strana za poboljšanje iskustva i analitiku.",
+  COOKIE_TEXT: "Koristimo pohranu nužnu za rad stranice i, samo uz vaš pristanak, Google Ads kolačiće za mjerenje oglasa.",
   COOKIE_ACCEPT: "Prihvati",
   COOKIE_LEARN: "Saznaj više"
 };
@@ -52,17 +64,16 @@ window.SITE_CONFIG = {
 </head>
 <body>
 
-<div class="topbar">🔥 POPUST BESPLATNA DOSTAVA — PLAĆANJE POUZEĆEM 🔥</div>
+<div class="topbar">BESPLATNA DOSTAVA — PLAĆANJE POUZEĆEM</div>
 
 
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🎁 POKLON: EXTRA REMEN + MAGNETSKI PUNJAČ</span>
     <h1>Ne kupujte narukvicu, pulsometar i sportski sat.<br>Dovoljan je jedan: <span class="hl">Orvyn™</span></h1>
-    <p class="lead">Do <strong>35 dana baterije</strong>, <strong>više od 100 sportskih načina</strong>, pozivi, obavijesti i praćenje zdravlja 24/7 — sve na zapešću. Elegantan, vodootporan i spreman za korištenje, s kompletnim setom.</p>
+    <p class="lead">Do <strong>35 dana baterije</strong>, <strong>više od 100 sportskih načina</strong>, pozivi, obavijesti i praćenje aktivnosti — sve na zapešću. Elegantan, vodootporan i spreman za korištenje, s kompletnim setom.</p>
     <div class="hero-image hero-image-mobile-only">
-      <img decoding="async" src="/assets/img/products/orvyn/hero.png?v=2" alt="Orvyn kompletan smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
+      <img decoding="async" src="/assets/img/products/orvyn/desc-3.png?v=3" alt="Orvyn™ smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
     <div class="price-block">
       <span class="now">59,99 €</span>
@@ -71,14 +82,14 @@ window.SITE_CONFIG = {
     <p class="form-note">🔒 Bez predujma · Bez kartice · Plaćate tek pri dostavi</p>
   </div>
   <div class="hero-image hero-image-desktop-only">
-    <img decoding="async" src="/assets/img/products/orvyn/hero.png?v=2" alt="Orvyn kompletan smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
+    <img decoding="async" src="/assets/img/products/orvyn/desc-3.png?v=3" alt="Orvyn™ smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
   </div>
 </section>
 
 <div class="wrap">
   <div class="feature-row">
     <div class="feature-item"><div class="ico">📲</div><h4>Uvijek povezan</h4><p>Pozivi · poruke · obavijesti</p></div>
-    <div class="feature-item"><div class="ico">❤️</div><h4>Zdravlje 24/7</h4><p>Puls, san, SpO₂, stres</p></div>
+    <div class="feature-item"><div class="ico">❤️</div><h4>Aktivnost i wellness</h4><p>Puls, san, stres</p></div>
     <div class="feature-item"><div class="ico">🏃</div><h4>100+ sportskih načina</h4><p>Trčanje, plivanje, bicikl, joga i više</p></div>
     <div class="feature-item"><div class="ico">💳</div><h4>Plaćanje pouzećem</h4><p>Ugodno, sigurno, bez predujma</p></div>
   </div>
@@ -122,26 +133,12 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/orvyn/desc-1.png?v=2" alt="Orvyn uvijek povezan na zapešću" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">01 — Uvijek povezan</div>
       <h3>Pozivi, poruke i obavijesti — sve sa zapešća</h3>
       <div class="tag-row"><span class="tag">Pozivi</span><span class="tag">Poruke</span><span class="tag">Obavijesti</span><span class="tag">Bluetooth 5.2</span></div>
       <p>Primajte pozive, odgovarajte na poruke i obavijesti omiljenih aplikacija — bez vađenja telefona. Kompatibilan s <strong>iOS i Android</strong>. <strong>Na zapešću vam više ništa ne treba.</strong></p>
       <p class="italic">Ostanite dostupni od ureda do teretane — jedan sat, uvijek uključen.</p>
-    </div>
-  </div>
-</section>
-
-<section class="why-block wrap">
-  <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/orvyn/desc-2.png?v=2" alt="Orvyn praćenje zdravlja 24/7" loading="lazy"></div>
-    <div>
-      <div class="num-eyebrow">02 — Zdravlje pod kontrolom od prvog dana</div>
-      <h3>Srce, san, kisik i stres — praćeni 24/7</h3>
-      <div class="tag-row"><span class="tag">Puls</span><span class="tag">SpO₂</span><span class="tag">San</span><span class="tag">Stres</span></div>
-      <p>Mjerite puls, tlak, zasićenost kisikom i kvalitetu sna non-stop, s pametnim upozorenjima ako nešto nije u redu. <strong>Orvyn™ prati vaše zdravlje — čak i dok se odmarate.</strong></p>
-      <p class="italic">Nema više nagađanja kako ste spavali ili trenirali — jasni podaci od prvog dana.</p>
     </div>
   </div>
 </section>
@@ -160,16 +157,15 @@ window.SITE_CONFIG = {
 </section>
 
 <section class="compare wrap">
-  <div class="section-label">Zašto se stvarno isplati</div>
+  <div class="section-label">Usporedba</div>
   <h2>Odvojeni gadgeti vs Orvyn™</h2>
   <table>
     <tr><th></th><th>3 odvojena uređaja</th><th class="highlight">Orvyn™</th></tr>
-    <tr><td>Cijena</td><td>≈ 199,97 €</td><td class="win">59,99 € jednokratno</td></tr>
-    <tr><td>Pozivi + zdravlje + sport</td><td>Da, ali 3 uređaja</td><td class="win">Sve u jednom</td></tr>
+    <tr><td>Pozivi + wellness + sport</td><td>Da, ali 3 uređaja</td><td class="win">Sve u jednom</td></tr>
     <tr><td>Baterija</td><td>Punjenje svaki dan</td><td class="win">Do 35 dana</td></tr>
     <tr><td>Vodootpornost</td><td>Različita</td><td class="win">50 metara (5ATM)</td></tr>
     <tr><td>Set pribora</td><td>Često zasebno</td><td class="win">Remen + punjač uključeni</td></tr>
-    <tr><td>Jamstvo</td><td>Različito</td><td class="win">2 godine + povrat 30 dana</td></tr>
+    <tr><td>Jamstvo</td><td>Različito</td><td class="win">2 godine zakonskog jamstva</td></tr>
   </table>
 </section>
 
@@ -181,19 +177,19 @@ window.SITE_CONFIG = {
     <h2>📦 Kompletan set Orvyn™</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/orvyn/kit.png?v=2" alt="Kompletan set Orvyn smartwatch" loading="lazy">
     <div class="kit-content">
       <div class="price-block" style="margin-bottom:16px;">
         <span class="now">59,99 €</span>
         </div>
       <ul>
         <li><strong>1× Smartwatch Orvyn™</strong> (AMOLED HD 1,43")</li>
-        <li>1× Hipoalergenski silikonski remen</li>
+        <li>1× Silikonski remen</li>
+        <li>1× Dodatni remen</li>
         <li>1× Magnetski USB kabel za punjenje</li>
         <li>1× Upute + brzi vodič</li>
-        <li>Jamstvo 2 godine + podrška na hrvatskom</li>
+        <li>2 godine zakonskog jamstva</li>
         <li>Besplatna dostava 24/48 h u cijeloj Hrvatskoj</li>
-        <li>Povrat 30 dana, potpuni povrat novca</li>
+        <li>Povrat u roku od 30 dana; troškove povratne dostave snosi kupac, osim ako je proizvod neispravan.</li>
         <li>Plaćanje pouzećem — plaćate kad stigne</li>
       </ul>
       <a href="#order-form" class="cta-btn">DA, ŽELIM Orvyn™ →</a>
@@ -208,15 +204,15 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Mogu li platiti kad paket stigne?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Da. Plaćate gotovinom kuriru pri dostavi, bez podataka o kartici. Praćenje SMS-om i e-mailom unutar 24–48 sati.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Trebam li tehničara za postavljanje?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Ne: otvorite kutiju, napunite sat i uparite ga s telefonom putem Bluetootha. Spremni ste za oko 60 sekundi. Kompletan set je uključen.</p></div></div>
+    <div class="faq-a"><p>Ne: otvorite kutiju, napunite sat i uparite ga s telefonom putem Bluetootha. Kompletan set je uključen.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Je li kompatibilan s mojim pametnim telefonom?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Da. Orvyn™ radi s iOS-om i Androidom (Bluetooth 5.2). Funkcije poziva i obavijesti mogu varirati ovisno o modelu i zemlji.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Odgovara li i početnicima?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Da. Izbornici su jednostavni, sportski načini kreću jednim dodirom, a praćenje zdravlja radi automatski u pozadini.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Mogu li ga vratiti ako me ne uvjeri?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Imate 30 dana za povrat s potpunim povratom novca, plus 2 godine jamstva i korisničku podršku.</p></div></div>
+    <div class="faq-a"><p>Da. Izbornici su jednostavni, sportski načini kreću jednim dodirom, a praćenje aktivnosti radi automatski u pozadini.</p></div></div>
+  <div class="faq-item"><button class="faq-q" type="button"><span>Mogu li ga vratiti?</span><span class="arrow">▾</span></button>
+    <div class="faq-a"><p>Povrat u roku od 30 dana; troškove povratne dostave snosi kupac, osim ako je proizvod neispravan.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Koliko košta dostava i koliko traje?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Dostava je <strong>besplatna</strong> u cijeloj Hrvatskoj. Narudžbu obrađujemo unutar 24 sata; kurir stiže u 24/48 radnih sati.</p></div></div>
+    <div class="faq-a"><p>Dostava je <strong>besplatna</strong> u cijeloj Hrvatskoj. Dostava je obično 24–48 radnih sati nakon telefonske potvrde; ovisno o odredištu može trajati i dulje.</p></div></div>
 </section>
 
 <footer class="site-footer">

@@ -2,6 +2,18 @@
 
 <html lang="lt">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -35,27 +47,24 @@
 <h1>Apie mus</h1>
 <p class="policy-page__updated">gadgetspothub.com yra Netmart LLC – Lewes (Delaware, Jungtinės Valstijos) įsikūrusios įmonės, kuri į jūsų namus pristato kruopščiai atrinktus, naudingus produktus, prekės ženklas.</p>
 <h2>Mūsų istorija</h2>
-<p>Netmart LLC yra įsikūrusi County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States, turint vieną paprastą idėją: padaryti praktiškus, aukštos kokybės produktus namams, sodui ir kasdieniam gyvenimui prieinamus kiekvienam – nevaikščiojant didžiulėse prekyvietėse ir nepriverčiant klientų mokėti dar nepamačius, ką perka.</p>
-<p>Taip gimė <a href="/">gadgetspothub.com</a>: kuruojama vitrina daiktų, kuriuos išbandome patys prieš įtraukdami juos į sąrašą. Jokių nenaudingų įtaisų, jokių produktų, atrinktų vien dėl maržos – kiekviena gadgetspothub.com esanti prekė išsprendžia tikrą problemą.</p>
+<p>Netmart LLC yra įsikūrusi County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States, turint vieną paprastą idėją: padaryti praktiškus produktus namams, sodui ir kasdieniam gyvenimui prieinamus taip, kad klientas mokėtų tik gavęs prekę.</p>
+<p>Taip gimė <a href="/">gadgetspothub.com</a>: praktiškų kasdienio naudojimo produktų rinkinys.</p>
 <h2>Ką mes darome</h2>
 <ul>
-<li>Kuriame praktinius gaminius namams ir sodui, gaunamus tiesiogiai iš sertifikuotų Europos tiekėjų.</li>
-<li>Kiekvieną prekę išbandome prieš įtraukdami į sąrašą: jei mūsų neįtikina, neparduodame.</li>
-<li>Išsiunčiame per 24-48 valandas per 18 Europos šalių su patikimiausiais kurjeriais.</li>
-<li>Garantuojame grynaisiais pristatymo metu: sumokėsite kurjeriui grynaisiais tik tada, kai paketas bus jūsų rankose.</li>
-<li>Mes palaikome savo klientus skambučių centru gimtąja kalba 6 dienas per savaitę.</li>
+<li>Atrenkame praktiškus gaminius namams ir sodui.</li>
+<li>Pristatome į 18 Europos šalių, paprastai per 24–48 darbo valandas po patvirtinimo telefonu.</li>
+<li>Siūlome mokėjimą pristatymo metu: sumokėsite kurjeriui grynaisiais tik tada, kai siunta bus jūsų rankose.</li>
 </ul>
 <h2>Mūsų vertybės</h2>
 <ul>
 <li>Visiškas skaidrumas – jokių paslėptų išlaidų, jokių netikėtumų. Kaina, kurią matote, yra jūsų mokama kaina, įskaitant siuntimo išlaidas.</li>
-<li>Pirmiausia klientas – jei nesate patenkinti, turite 30 dienų grąžinti prekę ir susigrąžinti visus pinigus. Jokių klausimų, jokio laukimo.</li>
-<li>Kokybė prieš kainą – Dirbame su sertifikuotais Europos tiekėjais. Mūsų gaminiai atitinka ES saugos ir aplinkosaugos reikalavimus.</li>
-<li>Vietinė paslauga – mūsų klientų aptarnavimo komandos kalba jūsų kalba ir atsako per 1 valandą darbo dienomis.</li>
+<li>Grąžinimas – 30 dienų grąžinimo terminas; grąžinimo siuntimo išlaidas apmoka klientas, nebent prekė yra su defektais.</li>
+<li>Kontaktai – rašykite mums adresu <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a>.</li>
 </ul>
 <h2>Pagal skaičius</h2>
 <ul>
-<li>18 Europos šalių aptarnaujama 24-48 val</li>
-<li>Garantuojamas 30 dienų grąžinimas (virš 14 dienų, reikalaujamų pagal ES teisę)</li>
+<li>18 Europos šalių</li>
+<li>30 dienų grąžinimo terminas; grąžinimo siuntimo išlaidas apmoka klientas, nebent prekė yra su defektais.</li>
 <li>Kiekvienam produktui suteikiama 24 mėnesių teisinė garantija</li>
 </ul>
 <h2>Kur mus rasti</h2>
@@ -64,7 +73,7 @@ County of Sussex 16192 Coastal Hwy<br>
 Lewes, DE 19958-3608<br>
 United States<br>
 Email: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>
-<p style="margin-top:2rem">Atraskite mūsų gaminius →</p>
+<p style="margin-top:2rem"><a href="/products.html">Atraskite mūsų gaminius →</a></p>
 </div>
 </main>
 <footer class="site-footer"><div class="container">
@@ -85,7 +94,7 @@ Email: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Visos teisės saugomos. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="lt" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Kai kurie šiame puslapyje esantys vaizdai buvo sukurti arba pakeisti naudojant dirbtinį intelektą ir pateikiami tik iliustraciniais tikslais. Jie gali tiksliai neatspindėti tikrosios gaminio išvaizdos, dydžio, spalvų, savybių ar veikimo.</p></footer>
 </body>
 </html>

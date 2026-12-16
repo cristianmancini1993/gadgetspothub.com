@@ -2,6 +2,18 @@
 
 <html lang="et">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -35,27 +47,24 @@
 <h1>Meie kohta</h1>
 <p class="policy-page__updated">gadgetspothub.com on Netmart LLC kaubamärk — Lewesi (Delaware, Ameerika Ühendriigid) ettevõte, mis toob teie koju hoolikalt valitud kasulikke tooteid.</p>
 <h2>Meie lugu</h2>
-<p>Netmart LLC asub County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States ühe lihtsa ideega: teha praktilised ja kvaliteetsed tooted kodu, aia ja igapäevaelu jaoks kõigile kättesaadavaks – ilma tohutuid turge läbimata ja kliente maksmata enne, kui nad näevad, mida nad ostavad.</p>
-<p>Nii sündiski <a href="/">gadgetspothub.com</a>: kureeritud esitlus esemetest, mida testime enne nende loetlemist. Ei mingeid kasutuid vidinaid ega ainult marginaali jaoks valitud tooteid – iga gadgetspothub.com üksus lahendab tõelise probleemi.</p>
+<p>Netmart LLC asub County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States ühe lihtsa ideega: teha praktilised tooted kodu, aia ja igapäevaelu jaoks kättesaadavaks, nii et klient maksab alles kauba kättesaamisel.</p>
+<p>Nii sündiski <a href="/">gadgetspothub.com</a>: valik praktilisi tooteid igapäevaseks kasutamiseks.</p>
 <h2>Mida me teeme</h2>
 <ul>
-<li>Kureerime praktilisi kodu- ja aiatooteid, mis on hangitud otse sertifitseeritud Euroopa tarnijatelt.</li>
-<li>Testime iga eset enne selle loetlemist: kui see meid ei veena, siis me seda ei müü.</li>
-<li>Saadame kohale 24-48 tunni jooksul 18 Euroopa riigis kõige usaldusväärsemate kulleritega.</li>
-<li>Tagame sularahas kohaletoimetamise: maksate kullerile sularahas alles siis, kui pakk on teie käes.</li>
-<li>Toetame oma kliente emakeelse kõnekeskusega 6 päeva nädalas.</li>
+<li>Valime praktilisi kodu- ja aiatooteid.</li>
+<li>Saadame 18 Euroopa riiki, tavaliselt 24–48 töötunni jooksul pärast telefonikinnitust.</li>
+<li>Pakume tasumist kättesaamisel: maksate kullerile sularahas alles siis, kui pakk on teie käes.</li>
 </ul>
 <h2>Meie väärtused</h2>
 <ul>
 <li>Täielik läbipaistvus – ei mingeid varjatud kulusid ega üllatusi. Hind, mida näete, on hind, mille maksate, koos saatmisega alati kaasas.</li>
-<li>Klient esmalt – kui te ei ole rahul, on teil 30 päeva aega toote tagastamiseks ja kogu raha tagasi. Pole küsimusi ega ootamist.</li>
-<li>Kvaliteet enne hinda — teeme koostööd sertifitseeritud Euroopa tarnijatega. Meie tooted vastavad EL ohutus- ja keskkonnaeeskirjadele.</li>
-<li>Kohalik teenindus – meie klienditeeninduse meeskonnad räägivad teie keelt ja vastavad tööpäeviti 1 tunni jooksul.</li>
+<li>Tagastamine – 30-päevane tagastusõigus; tagastamise saatmiskulud tasub klient, välja arvatud juhul, kui toode on defektne.</li>
+<li>Kontakt – kirjutage meile aadressile <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a>.</li>
 </ul>
 <h2>Numbrite järgi</h2>
 <ul>
-<li>18 Euroopa riiki teenindatakse 24-48h kohaletoimetamisega</li>
-<li>Garanteeritud 30-päevane tagasimakse (üle ELi õigusega nõutud 14 päeva)</li>
+<li>18 Euroopa riiki</li>
+<li>30-päevane tagastusõigus; tagastamise saatmiskulud tasub klient, välja arvatud juhul, kui toode on defektne.</li>
 <li>Igale tootele 24-kuuline seaduslik garantii</li>
 </ul>
 <h2>Kust meid leida</h2>
@@ -64,7 +73,7 @@ County of Sussex 16192 Coastal Hwy<br>
 Lewes, DE 19958-3608<br>
 United States<br>
 Email: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>
-<p style="margin-top:2rem">Tutvuge meie toodetega →</p>
+<p style="margin-top:2rem"><a href="/products.html">Tutvuge meie toodetega →</a></p>
 </div>
 </main>
 <footer class="site-footer"><div class="container">
@@ -85,7 +94,7 @@ Email: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Kõik õigused kaitstud. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="et" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Mõned sellel lehel olevad pildid on loodud või muudetud tehisintellekti abil ja neid kasutatakse üksnes illustratiivsel eesmärgil. Need ei pruugi täpselt kajastada toote tegelikku välimust, suurust, värve, omadusi ega jõudlust.</p></footer>
 </body>
 </html>

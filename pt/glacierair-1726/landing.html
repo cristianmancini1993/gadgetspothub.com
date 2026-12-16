@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -47,7 +59,7 @@ window.SITE_CONFIG = {
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Entrega rápida em 24/48 horas + Garantia de satisfação ou reembolso</span>
+    <span class="gift-strip">🚚 Entrega em 24/48 horas</span>
     <h1>O arrefecedor evaporativo portátil que <span class="hl">refresca e humidifica</span> o ar da divisão onde estiver — e que no inverno sopra <span class="hl">ar quente</span></h1>
     <p class="lead">O <strong>GlacierAir™</strong> refresca a sua casa sem obras e sem instalações complicadas: o ar passa por um filtro humedecido pela água do depósito e volta mais fresco e menos seco. Filtro <strong>HEPA</strong> e pré-filtro de carvão ativo laváveis, modo noturno discreto — e paga só na entrega.</p>
     <div class="hero-image hero-image-mobile-only">
@@ -116,19 +128,6 @@ window.SITE_CONFIG = {
   </div>
 </section>
 
-<section class="why-block wrap">
-  <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-2.webp?v=20261007" alt="GlacierAir ar limpo com filtros HEPA" loading="lazy"></div>
-    <div>
-      <div class="num-eyebrow">02 — Ar mais limpo e menos seco</div>
-      <h3>Filtro HEPA e pré-filtro de carvão ativo, ambos laváveis</h3>
-      <div class="tag-row"><span class="tag">Filtro HEPA</span><span class="tag">Carvão ativo</span><span class="tag">Laváveis</span></div>
-      <p>Enquanto refresca, o GlacierAir™ devolve humidade ao ar seco e faz o ar atravessar o filtro <strong>HEPA</strong> e o pré-filtro de carvão ativo, que retêm pó, pelos e partículas em suspensão.</p>
-      <p class="italic">Filtros laváveis e reutilizáveis durante anos: sem custos contínuos de substituição.</p>
-    </div>
-  </div>
-</section>
-
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
     <div class="why-img"><img decoding="async" src="/assets/img/products/glacierair/desc-3.webp?v=20261007" alt="GlacierAir modo noturno discreto" loading="lazy"></div>
@@ -173,8 +172,8 @@ window.SITE_CONFIG = {
       <ul>
         <li><strong>1× GlacierAir</strong> arrefecedor evaporativo portátil com função de ar quente</li>
         <li>Comando + controlo smart por app</li>
-        <li>3× pré-filtros de carvão ativo laváveis (2 de oferta)</li>
-        <li>3× filtros HEPA laváveis (2 de oferta)</li>
+        <li>3× pré-filtros de carvão ativo laváveis</li>
+        <li>3× filtros HEPA laváveis</li>
         <li>Depósito de água amovível de 10 litros</li>
         <li>Manual em português · Garantia 2 anos · Devolução 30 dias · Envio 24/48h à cobrança</li>
       </ul>
@@ -196,7 +195,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Posso pagar à cobrança?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Sim. Paga à cobrança ao estafeta quando o produto chega a casa. Tenha prontos <strong>99,00 €</strong>.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>O que acontece se não ficar satisfeito?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Tem 30 dias de satisfação ou reembolso. O nosso apoio ao cliente ajuda-o na devolução e assistência.</p></div></div>
+    <div class="faq-a">30 dias para devolução; os portes de devolução são a cargo do cliente, salvo produto com defeito.</div></div>
 </section>
 
 <footer class="site-footer">

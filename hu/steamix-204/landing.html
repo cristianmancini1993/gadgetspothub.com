@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Steamix™ — Hordozható 3 az 1-ben gőztisztító, 140°C</title>
-<meta name="description" content="Steamix™: hordozható 3 az 1-ben gőztisztító. 2000W motor, 140°C gőz, 99,9% baktérium, 1,4L tartály és 9 tartozék. Utánvét, ingyenes szállítás 24/48 óra.">
+<meta name="description" content="Steamix™: hordozható 3 az 1-ben gőztisztító. 2000W motor, 140°C gőz, 1,4L tartály és 9 tartozék. Utánvét, ingyenes szállítás 24/48 óra.">
 <meta name="contact" content="info@gadgetspothub.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://gadgetspothub.com/hu/steamix-204/landing.html">
@@ -31,14 +43,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/glacierair-landing.css">
-<link as="image" fetchpriority="high" href="/assets/img/products/steamix/hero.webp?v=2" rel="preload">
+<link as="image" fetchpriority="high" href="/assets/img/products/steamix/desc-2.webp?v=3" rel="preload">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Steamix™",
-  "image": "https://gadgetspothub.com/assets/img/products/steamix/hero.webp?v=2",
-  "description": "Steamix™: hordozható 3 az 1-ben gőztisztító. 2000W motor, 140°C gőz, 99,9% baktérium, 1,4L tartály és 9 tartozék. Utánvét, ingyenes szállítás 24/48 óra.",
+  "image": "https://gadgetspothub.com/assets/img/products/steamix/desc-2.webp?v=3",
+  "description": "Steamix™: hordozható 3 az 1-ben gőztisztító. 2000W motor, 140°C gőz, 1,4L tartály és 9 tartozék. Utánvét, ingyenes szállítás 24/48 óra.",
   "brand": { "@type": "Brand", "name": "Steamix" },
   "offers": {
     "@type": "Offer",
@@ -75,11 +87,11 @@ window.SITE_CONFIG = {
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🚚 Ingyenes szállítás + 2 év garancia az árban</span>
-    <h1>Állítson helyre és fertőtlenítsen bármilyen felületet <span class="hl">140°C</span>-on. Tisztítson 2 perc alatt egyetlen 3 az 1-ben gőzgéppel.</h1>
-    <p class="lead">A <strong>Steamix™</strong> magas hőmérsékletű gőzzel távolítja el a szennyeződést, zsírt és kórokozókat — vegyszer nélkül, maradék nélkül. <strong>2000W motor</strong>, <strong>140°C gőz</strong>, <strong>1,4L folyamatosan utántölthető tartály</strong> és <strong>9 tartozék</strong> padlóhoz, szőnyeghez, résekhez, autóhoz és textilhez. Tiszta gőz, nulla gond.</p>
+    <span class="gift-strip">🚚 Ingyenes szállítás + 2 év törvényes garancia</span>
+    <h1>Tisztítson <span class="hl">140°C</span>-os gőzzel, csak vízzel — egyetlen 3 az 1-ben géppel.</h1>
+    <p class="lead">A <strong>Steamix™</strong> magas hőmérsékletű gőzzel segít fellazítani a szennyeződést és a zsírt — csak vízzel, vegyszer nélkül. <strong>2000W motor</strong>, <strong>140°C gőz</strong>, <strong>1,4L</strong> utántölthető tartály és <strong>9 tartozék</strong> padlóhoz, szőnyeghez, résekhez, autóhoz és textilhez.</p>
     <div class="hero-image hero-image-mobile-only">
-      <img decoding="async" src="/assets/img/products/steamix/hero.webp?v=2" alt="Steamix 3 az 1-ben hordozható gőztisztító készlet 9 többfelületes tartozékkal" width="560" height="560" loading="eager" fetchpriority="high">
+      <img decoding="async" src="/assets/img/products/steamix/desc-2.webp?v=3" alt="Steamix™" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
     <div class="price-block">
       <span class="now">28.999 Ft</span>
@@ -88,7 +100,7 @@ window.SITE_CONFIG = {
     <p class="form-note">🔒 Nincs előleg · Nincs kártya · Csak átvételkor fizet</p>
   </div>
   <div class="hero-image hero-image-desktop-only">
-    <img decoding="async" src="/assets/img/products/steamix/hero.webp?v=2" alt="Steamix 3 az 1-ben hordozható gőztisztító készlet 9 többfelületes tartozékkal" width="560" height="560" loading="eager" fetchpriority="high">
+    <img decoding="async" src="/assets/img/products/steamix/desc-2.webp?v=3" alt="Steamix™" width="560" height="560" loading="eager" fetchpriority="high">
   </div>
 </section>
 
@@ -96,8 +108,8 @@ window.SITE_CONFIG = {
   <div class="feature-row">
     <div class="feature-item"><div class="ico">🚚</div><h4>Ingyenes szállítás</h4><p>Kiszállítás 24/48 órán belül</p></div>
     <div class="feature-item"><div class="ico">💳</div><h4>Utánvét</h4><p>Nem kell kártya</p></div>
-    <div class="feature-item"><div class="ico">🛡️</div><h4>2 év garancia</h4><p>Teljes fedezet az árban</p></div>
-    <div class="feature-item"><div class="ico">↩️</div><h4>30 napos visszaküldés</h4><p>Teljes visszatérítés, kérdés nélkül</p></div>
+    <div class="feature-item"><div class="ico">🛡️</div><h4>2 év törvényes garancia</h4><p>A törvény szerint</p></div>
+    <div class="feature-item"><div class="ico">↩️</div><h4>30 napos visszaküldés</h4><p>30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</p></div>
   </div>
 </div>
 
@@ -106,8 +118,8 @@ window.SITE_CONFIG = {
     
 
     <div class="order-card">
-      <h2>Foglalja le a Steamixet™ 28.999 Ft áron</h2>
-      <p>Töltse ki az adatokat. 24 órán belül hívjuk a szállítás megerősítéséhez — addig semmit nem fizet.</p>
+      <h2>Rendelje meg a Steamixet™ 28.999 Ft áron</h2>
+      <p>Töltse ki az adatokat. Felhívjuk a szállítás megerősítéséhez — fizetni csak átvételkor kell.</p>
       <form class="tm-order-form order-form cod-form" novalidate>
         <div class="cod-form__field">
           <label for="name">Teljes név*</label>
@@ -132,59 +144,39 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/steamix/desc-1.webp?v=2" alt="A Steamix Hydrosteam magas hőmérsékletű gőzzel tisztítja a nappali szőnyeget" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/steamix/desc-1.webp?v=2" alt="A Steamix magas hőmérsékletű gőzzel tisztítja a nappali szőnyeget" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">01 — Igazi erő, nem játékszer</div>
-      <h3>2000W motor és 140°C gőz: a baktériumok 99,9%-a másodpercek alatt eltűnik</h3>
+      <h3>2000W motor és 140°C gőz, csak vízzel</h3>
       <div class="tag-row"><span class="tag">2000W</span><span class="tag">140°C</span><span class="tag">3 bar</span></div>
-      <p>A nagy teljesítményű <strong>2000W motornak</strong> és a <strong>140°C gőznek</strong> köszönhetően a fertőtlenítés gyors és hatékony — <strong>99,9%</strong> baktériumot és vírust távolít el másodpercek alatt. A <strong>3 bar nyomás</strong> a legmélyebb résekbe is eljut, megoldva a hagyományos tisztítószerek mérgező vegyi maradékának problémáját. Teljes fertőtlenítés minden felületen, drága vegyszerek nélkül.</p>
-      <p class="italic">Ezért a Steamix™ évekre készült, nem egyetlen szezonra.</p>
-    </div>
+      <p>A <strong>2000W</strong> teljesítmény és a <strong>140°C</strong>-os gőz segít fellazítani a szennyeződést, a <strong>3 bar</strong> nyomás pedig a résekbe is eljut. Csak vízzel, vegyszer nélkül.</p>
+      </div>
   </div>
 </section>
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/steamix/desc-2.webp?v=2" alt="A Steamix Hydrosteam kézi fúvóka foltot emel le a nappali szőnyegről" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/steamix/desc-2.webp?v=2" alt="A Steamix kézi fúvóka foltot emel le a nappali szőnyegről" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">02 — Egy szerszám, minden felület</div>
-      <h3>9 tartozék az árban — cserélje le az összes háztartási tisztítószert egy gépre</h3>
+      <h3>9 tartozék a készletben</h3>
       <div class="tag-row"><span class="tag">9 tartozék</span><span class="tag">3 az 1-ben</span><span class="tag">Nulla extra szerszám</span></div>
-      <p>A <strong>9 mellékelt tartozékkal</strong> padlót, szőnyeget, réseket, üveget, autóbelteret és textileket tisztíthat egy univerzális eszközzel. Minden tartozék adott felületre készült, profi eredménnyel bármilyen anyagon. Tökéletes arra, hogy <strong>minden háztartási tisztítószert</strong> ökologikus, teljes megoldásra cseréljen.</p>
-      <p class="italic">Maximális sokoldalúság extra szekrényhely nélkül.</p>
-    </div>
+      <p>A <strong>9 mellékelt tartozékkal</strong> padlót, szőnyeget, réseket, üveget, autóbelteret és textileket tisztíthat.</p>
+      </div>
   </div>
 </section>
 
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/steamix/desc-3.webp?v=2" alt="A Steamix Hydrosteam egy szövetkanapé karfáját gőzöli" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/steamix/desc-3.webp?v=2" alt="A Steamix egy szövetkanapé karfáját gőzöli" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">03 — 10 másodperc alatt kész, órákig gőzöl</div>
+      <div class="num-eyebrow">03 — Folyamatos gőz</div>
       <h3>10 másodperces felfűtés és 45 perc folyamatos gőz</h3>
       <div class="tag-row"><span class="tag">10 másodperc</span><span class="tag">1,4L</span><span class="tag">45 perc</span></div>
-      <p>Az ultra-gyors fűtés mindössze <strong>10 másodperc</strong> alatt használatra kész gőzt ad. Az <strong>1,4L tartály</strong> folyamatos utántöltéssel megszakítás nélküli tisztítást tesz lehetővé — akár <strong>45 perc</strong> folyamatos gőzt. A nyomásmentes utántöltő rendszerrel használat közben is adhat hozzá vizet, megállás nélkül. A rozsdamentes acél kazán állandó hőmérsékletet tart.</p>
-      <p class="italic">Nulla állásidő. Maximális hatékonyság minden menetben.</p>
-    </div>
+      <p>A gőz <strong>10 másodperc</strong> alatt használatra kész. Az <strong>1,4L tartály</strong> használat közben utántölthető, akár <strong>45 perc</strong> folyamatos gőzzel.</p>
+      </div>
   </div>
 </section>
-
-<section class="compare wrap">
-  <div class="section-label">Közvetlen összehasonlítás</div>
-  <h2>Vegyszeres tisztítók / olcsó gőzölők vs Steamix™</h2>
-  <table>
-    <tr><th></th><th>Vegyszer vagy olcsó gőzölő</th><th class="highlight">Steamix™</th></tr>
-    <tr><td>Teljesítmény</td><td>Gyenge gőz, vegyi maradék</td><td class="win">2000W, 140°C, 3 bar</td></tr>
-    <tr><td>Fertőtlenítés</td><td>Mérgező maradék a felületeken</td><td class="win">99,9% baktérium, csak víz</td></tr>
-    <tr><td>Tartozékok</td><td>Gyakran külön árulják</td><td class="win">9 extra ajándékba</td></tr>
-    <tr><td>Felfűtés</td><td>Percekig várakozás</td><td class="win">10 másodperc alatt kész</td></tr>
-    <tr><td>Üzemidő</td><td>Kicsi tartály, folyamatos megállás</td><td class="win">1,4L, akár 45 perc</td></tr>
-    <tr><td>Garancia</td><td>Változó</td><td class="win">2 év + 30 napos visszaküldés</td></tr>
-    <tr><td>Ár</td><td>96.663 Ft</td><td class="win">Csak 28.999 Ft</td></tr>
-  </table>
-</section>
-
-
 
 <section class="kit-section wrap">
   <div class="section-heading">
@@ -192,20 +184,19 @@ window.SITE_CONFIG = {
     <h2>Teljes Steamix™ készlet — töltse, csatlakoztassa, használatra kész</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/steamix/kit.webp?v=2" alt="Teljes Steamix hordozható gőztisztító készlet tartozékokkal" loading="lazy">
     <div class="kit-content">
       <div class="price-block" style="margin-bottom:16px;">
         <span class="now">28.999 Ft</span>
         </div>
       <ul>
-        <li><strong>1× Professzionális Steamix™ hordozható gőztisztító</strong> — ez változtat meg mindent</li>
-        <li>1× Padló kefe + <strong>1 extra AJÁNDÉKBA</strong></li>
+        <li><strong>1× Steamix™ hordozható gőztisztító</strong></li>
+        <li>1× Padló kefe + 1 pótkefe</li>
         <li>1× Rés- és sarokfúvóka</li>
-        <li>1× Üvegtartozék <strong>AJÁNDÉKBA</strong></li>
-        <li>1× Kerek kefe <strong>AJÁNDÉKBA</strong></li>
-        <li>1× Sugárfúvóka <strong>AJÁNDÉKBA</strong></li>
-        <li>1× Tartozéktáska az árban</li>
-        <li>30 napos visszaküldés · Utánvét · Hivatalos 2 év garancia</li>
+        <li>1× Üvegtartozék</li>
+        <li>1× Kerek kefe</li>
+        <li>1× Sugárfúvóka</li>
+        <li>1× Tartozéktáska</li>
+        <li>30 napos visszaküldés · Utánvét · 2 év törvényes garancia</li>
       </ul>
       <a href="#order-form" class="cta-btn">IGEN, KÉREM A STEAMIXET™ →</a>
     </div>
@@ -219,15 +210,13 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Fizethetek utánvéttel?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Igen. Az utánvét a standard módszerünk. Készpénzzel fizet a futárnak, amikor a Steamix™ már Önnél van. Készítsen elő <strong>28.999 Ft</strong>-t. Nincs kártya. Nincs előleg.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Mennyi a szállítási idő?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>1–2 munkanap a rendelés megerősítése után. 24 órán belül hívjuk a rendelés és a szállítási ablak megerősítéséhez.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Az olcsó gőzölőkben már csalódtam.</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>A legtöbb lassan melegszik, elveszíti a nyomást, és félig tiszta felületet hagy. A Steamix™ <strong>140°C</strong>-ot ér el 10 másodperc alatt <strong>2000W</strong> motorral és 3 bar nyomással — ez a különbség a kütyü és az igazi tisztítószerszám között.</p></div></div>
+    <div class="faq-a"><p>24–48 munkaóra a telefonos visszaigazolás után.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Tényleg kiváltja a vegyszeres tisztítókat?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Igen. A magas hőmérsékletű gőz padlót, üveget, réseket, textileket és autóbelteret fertőtlenít csak vízzel. A 9 tartozék minden felületet lefed — nincs második gép, nincs mérgező maradék.</p></div></div>
+    <div class="faq-a"><p>Igen. A magas hőmérsékletű gőz padlót, üveget, réseket, textileket és autóbelteret tisztít csak vízzel. A 9 tartozék minden felületet lefed.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Meddig bírja a tartály?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Az 1,4L tartály akár <strong>45 perc</strong> folyamatos gőzt ad. Használat közben utántölthet, megállás nélkül — nulla állásidő takarítás közben.</p></div></div>
+    <div class="faq-a"><p>Az 1,4L tartály akár <strong>45 perc</strong> folyamatos gőzt ad. Használat közben utántölthet, megállás nélkül.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Mi van, ha nem vagyok elégedett?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>30 nap ingyenes visszaküldés és teljes visszatérítés, kérdés nélkül. Lásd a <a href="/hu/refund-policy.html">Visszatérítési szabályzat</a> oldalt.</p></div></div>
+    <div class="faq-a"><p>30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás. Lásd a <a href="/hu/refund-policy.html">Visszatérítési szabályzat</a> oldalt.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Biztonságban vannak az adataim?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Igen. Biztonságos HTTPS kapcsolatot használunk. Lásd az <a href="/hu/privacy-policy.html">Adatvédelmi irányelveket</a> és a <a href="/hu/cookie-policy.html">Cookie szabályzatot</a>.</p></div></div>
 </section>

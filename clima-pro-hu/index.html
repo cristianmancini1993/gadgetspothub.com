@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -78,7 +90,7 @@ window.SITE_CONFIG = {
       </li>
     </ul>
     <a href="#order-form" class="cta-btn">Igen, hűvösen akarok aludni: most rendelem</a>
-    <p class="secure-line">Biztonságos vásárlás • Expressz szállítás • Teljes garancia</p>
+    <p class="secure-line">Utánvét • Szállítás 24/48 óra • 2 év törvényes garancia</p>
   </div>
   <div class="hero-image hero-image-desktop-only">
     <img decoding="async" src="/assets/img/products/climapro/hero.webp" alt="Clima PRO hordozható párologtatós léghűtő 4 az 1-ben" width="900" height="900" loading="eager" fetchpriority="high">
@@ -99,13 +111,13 @@ window.SITE_CONFIG = {
     </div>
     <div class="trust-card">
       <div class="ico">🔒</div>
-      <h4>Védett vásárlás</h4>
-      <p>Személyes adatai 100%-ban védettek</p>
+      <h4>Adatvédelem</h4>
+      <p>Adatait az adatvédelmi szabályzat szerint kezeljük</p>
     </div>
     <div class="trust-card">
       <div class="ico">🛡️</div>
-      <h4>2 év garancia</h4>
-      <p>30 napon belül gond nélkül visszaviheti</p>
+      <h4>2 év törvényes garancia</h4>
+      <p>30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</p>
     </div>
   </div>
 </div>
@@ -186,7 +198,7 @@ window.SITE_CONFIG = {
   <div class="mid-cta-note">
     <span>💵 Utánvét</span>
     <span>🚚 Szállítás 24/48 óra</span>
-    <span>↩️ 30 napos próba</span>
+    <span>↩️ 30 napos visszaküldés</span>
   </div>
 </div>
 
@@ -227,7 +239,7 @@ window.SITE_CONFIG = {
         <li>1× magyar használati útmutató</li>
         <li>Hozzáférés az apphoz okostelefonos vezérléshez</li>
         <li>Ingyenes szállítás 24–48 óra</li>
-        <li>2 év meghosszabbított garancia</li>
+        <li>2 év törvényes garancia</li>
       </ul>
       <a href="#order-form" class="cta-btn">Igen, kérem a Clima PRO-t 39 900 Ft →</a>
     </div>
@@ -251,7 +263,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Hogyan működik a fizetés?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Készpénzzel fizet a futárnak, amikor a csomag megérkezik. Nincs előleg, nincs kártya.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>És ha nem győz meg?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>30 napja van a visszaküldésre és a teljes visszatérítésre. Kérdés nélkül, komplikáció nélkül.</p></div></div>
+    <div class="faq-a"><p>30 napos visszaküldés; a visszaküldés szállítási költsége a vásárlót terheli, kivéve, ha a termék hibás.</p></div></div>
 </section>
 
 <div class="wrap bottom-trust">

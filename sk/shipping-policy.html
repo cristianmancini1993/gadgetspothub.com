@@ -2,6 +2,18 @@
 
 <html lang="sk">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Pravidlá prepravy | gadgetspothub.com</title>
-<meta content="Doprava zdarma do 24-48 hodín, na dobierku po celej Európe. Všetky podrobnosti o našich dodacích lehotách a spôsoboch." name="description"/>
+<meta content="Doprava zdarma do 24-48 hodín, na dobierku do 18 európskych krajín. Všetky podrobnosti o našich dodacích lehotách a spôsoboch." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -36,20 +48,11 @@
 <p class="policy-page__updated">Posledná aktualizácia: 2026</p>
 <p>Na <a href="/">gadgetspothub.com</a> je doprava vždy bezplatná a rýchla. Tu sú všetky podrobnosti o našej politike doručenia.</p>
 <h2>1. Dodacie lehoty</h2>
-<p>Dodávky sú realizované do 24-48 pracovných hodín po telefonickom potvrdení objednávky. Na menších ostrovoch a odľahlých oblastiach môže doručenie trvať až 3-5 pracovných dní.</p>
+<p>Zvyčajne doručujeme do 24–48 pracovných hodín po telefonickom potvrdení objednávky; v závislosti od miesta určenia to môže trvať dlhšie.</p>
 <h2>2. Prepravné náklady</h2>
 <p>Poštovné je úplne zadarmo pre všetky objednávky, kdekoľvek v našich 18 európskych krajinách, v ktorých slúžime, bez minimálnej hodnoty objednávky.</p>
 <h2>3. Partnerskí kuriéri</h2>
-<p>Spolupracujeme s najspoľahlivejšími európskymi kuriérmi:</p>
-<ul>
-<li>BRT (Bartolini)</li>
-<li>GLS</li>
-<li>DHL</li>
-<li>DPD</li>
-<li>Royal Mail (Spojené kráľovstvo)</li>
-<li>InPost</li>
-</ul>
-<p>Kuriér je vybraný na základe oblasti doručenia a oznámený zákazníkovi.</p>
+<p>Doručenie zabezpečuje kuriér pridelený podľa cieľovej krajiny; názov kuriéra a číslo zásielky oznámime zákazníkovi.</p>
 <h2>4. Sledovanie objednávky</h2>
 <p>Keď bude váš balík odoslaný, dostanete SMS alebo e-mail s číslom zásielky, takže zásielku môžete sledovať v reálnom čase na webovej stránke kuriéra.</p>
 <h2>5. Na dobierku</h2>
@@ -66,7 +69,7 @@
 <h2>8. Nedosiahnuteľné adresy</h2>
 <p>Ak kuriér nemôže dokončiť doručenie z dôvodu nesprávnej adresy alebo neprítomnosti príjemcu, budete kontaktovaní, aby sme si termín presunuli. Ak nie je dohodnuté vyzdvihnutie do 7 dní, balík sa vráti odosielateľovi a objednávka je zrušená.</p>
 <h2>9. Medzinárodná preprava</h2>
-<p>Dodávame do 18 európskych krajín: Taliansko, Španielsko, Francúzsko, Nemecko, Portugalsko, Grécko, Bulharsko, Rumunsko, Česká republika, Poľsko, Estónsko, Lotyšsko, Litva, Chorvátsko, Maďarsko, Slovinsko, Slovensko a Spojené kráľovstvo. Časy a podmienky sa môžu mierne líšiť v závislosti od cieľovej krajiny.</p>
+<p>Dodávame do 18 európskych krajín.Časy a podmienky sa môžu mierne líšiť v závislosti od cieľovej krajiny. (Taliansko, Španielsko, Francúzsko, Nemecko, Portugalsko, Grécko, Bulharsko, Rumunsko, Česko, Poľsko, Estónsko, Lotyšsko, Litva, Chorvátsko, Maďarsko, Slovinsko, Slovensko a Spojené kráľovstvo)</p>
 <h2>10. Kontakt na prepravnú podporu</h2>
 <p>V prípade akýchkoľvek problémov súvisiacich s dodaním: info@gadgetspothub.com</p>
 </div>

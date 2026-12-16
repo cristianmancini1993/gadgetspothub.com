@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -13,7 +25,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact us | gadgetspothub.com</title>
-<meta name="description" content="Get in touch with gadgetspothub.com (Netmart LLC): email info@gadgetspothub.com, headquarters in Lewes, Delaware, United States, native-language support Mon-Sat.">
+<meta name="description" content="Get in touch with gadgetspothub.com (Netmart LLC): email info@gadgetspothub.com, headquarters in Lewes, Delaware, United States.">
 <meta name="contact" content="info@gadgetspothub.com">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap">
@@ -64,27 +76,18 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
   <div class="container policy-page__inner">
     <h1>Contact us</h1>
-    <p class="policy-page__updated">Need help with an order, shipping, or refund? Drop us a line — we typically respond within 1 hour on weekdays.</p>
+    <p class="policy-page__updated">Need help with an order, shipping, or refund? Drop us a line by email.</p>
 
     <div class="contact-grid">
       <div class="contact-card">
         <div class="contact-card__icon">📧</div>
         <h3>Email</h3>
         <p>For any inquiry, write to:</p>
-        <p><a href="mailto:info@gadgetspothub.com" style="font-size:1.125rem;font-weight:700;color:var(--color-primary)">info@gadgetspothub.com</a></p>
-        <p style="font-size:0.875rem">We respond within 1 hour on weekdays, within 24 hours on weekends.</p>
-      </div><div class="contact-card">
+        <p><a href="mailto:info@gadgetspothub.com" style="font-size:1.125rem;font-weight:700;color:var(--color-primary)">info@gadgetspothub.com</a></p>      </div><div class="contact-card">
         <div class="contact-card__icon">📍</div>
         <h3>Headquarters</h3>
         <p><strong>Netmart LLC</strong></p>
         <p>County of Sussex 16192 Coastal Hwy<br>Lewes, DE 19958-3608<br>United States</p>
-      </div>
-
-      <div class="contact-card">
-        <div class="contact-card__icon">💬</div>
-        <h3>Frequently asked questions</h3>
-        <p>Before reaching out, take a look at the FAQs — you might find an immediate answer:</p>
-        <p><a href="/en/hypertrimmer/landing.html#faq" style="color:var(--color-primary);text-decoration:underline">Go to FAQ →</a></p>
       </div>
     </div>
 

@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -74,8 +86,8 @@ window.SITE_CONFIG = {
   <div class="trust-grid">
     <div class="trust-card"><div class="ico">🚚</div><h4>Rychlé doručení</h4><p>Balíček dorazí k vám domů do 24–48 hodin.</p></div>
     <div class="trust-card"><div class="ico">💰</div><h4>Platíte při převzetí</h4><p>Žádná platba předem: zaplatíte, až balíček obdržíte</p></div>
-    <div class="trust-card"><div class="ico">🔒</div><h4>Nákup pod ochranou</h4><p>Vaše osobní údaje jsou 100% chráněny</p></div>
-    <div class="trust-card"><div class="ico">🛡️</div><h4>Záruka 2 roky</h4><p>Můžete ho vrátit bez starostí do 30 dnů</p></div>
+    <div class="trust-card"><div class="ico">🔒</div><h4>Nákup pod ochranou</h4><p>Vaše údaje zpracováváme podle Zásad ochrany osobních údajů</p></div>
+    <div class="trust-card"><div class="ico">🛡️</div><h4>Záruka 2 roky</h4><p>Vrácení do 30 dnů: náklady na vrácení hradí zákazník, pokud není výrobek vadný</p></div>
   </div>
 </div>
 
@@ -184,7 +196,6 @@ window.SITE_CONFIG = {
     <h2>Všechno v krabici.<br>Žádné další nákupy. Žádná překvapení.</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/climaair/kit.webp" alt="ClimaAir přenosný odpařovací ochlazovač vzduchu 4 v 1" loading="lazy">
     <div class="kit-content">
       <p style="margin-bottom:16px;color:var(--color-text-muted);">Otevřete krabici, postavíte ho na zem, naplníte nádržku vodou a zapojíte šňůru. A to je vše.</p>
       <div class="price-block" style="margin-bottom:16px;">
@@ -221,7 +232,7 @@ window.SITE_CONFIG = {
   <div class="faq-item"><button class="faq-q" type="button"><span>Jak funguje platba?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Zaplatíte v hotovosti kurýrovi, až balíček dorazí domů. Žádná platba předem, žádná karta.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>A když mě to nepřesvědčí?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Máte 30 dní na vrácení a plnou náhradu. Bez otázek, bez komplikací.</p></div></div>
+    <div class="faq-a">30 dní na vrácení; náklady na vrácení hradí zákazník, pokud není výrobek vadný.</div></div>
 </section>
 
 <div class="wrap bottom-trust">

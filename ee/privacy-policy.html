@@ -2,6 +2,18 @@
 
 <html lang="et">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -35,34 +47,36 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Privaatsuspoliitika</h1>
 <p class="policy-page__updated">Viimati värskendatud: 2026</p>
-<p>See privaatsuspoliitika kirjeldab, kuidas Netmart LLC (vastutav töötleja) kogub, kasutab ja kaitseb veebisaidi <a href="/">gadgetspothub.com</a> kasutajate isikuandmeid kooskõlas määrusega (EL) 2016/679 ("GDPR") ja kohaldatavate riiklike andmekaitseseadustega.</p>
+<p>See privaatsuspoliitika kirjeldab, kuidas Netmart LLC (vastutav töötleja) kogub, kasutab ja kaitseb veebisaidi <a href="/">gadgetspothub.com</a> kasutajate isikuandmeid kooskõlas määrusega (EL) 2016/679 ("GDPR") .</p>
 <h2>1. Vastutav andmetöötleja</h2>
 <p>Netmart LLC — County of Sussex 16192 Coastal Hwy, Lewes, DE 19958-3608, United States</p>
 <h2>2. Meie kogutavad andmed</h2>
-<p>Tellimuse esitamisel kogume järgmisi isikuandmeid: täisnimi, telefoninumber, tarneaadress. Samuti kogume turvalisuse ja analüüsi eesmärgil automaatselt tehnilisi andmeid (IP-aadress, brauseri tüüp, külastatud lehed).</p>
+<p>Tellimuse esitamisel kogume järgmisi isikuandmeid: täisnimi, telefoninumber, tarneaadress. Samuti kogume turvalisuse eesmärgil ning teie nõusolekul reklaamide mõõtmiseks automaatselt tehnilisi andmeid (IP-aadress, brauseri tüüp, külastatud lehed).</p>
 <h2>3. Töötlemise eesmärk</h2>
 <p>Teie andmeid töödeldakse ainult:</p>
 <ul>
 <li>töödelda oma tellimust ja korraldada kohaletoimetamine</li>
 <li>tellimuse kinnitamiseks ühendust võtma</li>
 <li>tegeleda tagastus- või klienditeenindustaotlustega</li>
-<li>täitma Itaalia ja ELi õigusest tulenevaid maksu- ja raamatupidamiskohustusi</li>
+<li>täita ettevõttele ja tellimusele kohaldatavaid maksu- ja raamatupidamiskohustusi</li>
+<li>mõõta reklaamide tulemuslikkust (Google Ads), ainult teie nõusolekul</li>
 </ul>
 <h2>4. Õiguslik alus</h2>
-<p>Töötlemine põhineb müügilepingu täitmisel (GDPR art 6.1.b) ja juriidiliste kohustuste täitmisel (GDPR art 6.1.c).</p>
+<p>Töötlemine põhineb müügilepingu täitmisel (GDPR art 6.1.b) , juriidiliste kohustuste täitmisel (GDPR art 6.1.c) ning reklaamiküpsiste puhul teie nõusolekul (GDPR art 6.1.a).</p>
 <h2>5. Andmete säilitamine</h2>
-<p>Tellimustega seotud andmeid säilitatakse vastavalt Itaalia maksukohustustele 10 aastat. Tehnilisi sirvimisandmeid säilitatakse maksimaalselt 12 kuud.</p>
+<p>Tellimustega seotud andmeid säilitatakse aja jooksul, mida nõuavad ettevõttele ja tellimusele kohaldatavad maksu- ja raamatupidamisseadused. Tehnilisi sirvimisandmeid säilitatakse maksimaalselt 12 kuud.</p>
 <h2>6. Andmete saajad</h2>
 <p>Teie andmeid võidakse jagada:</p>
 <ul>
-<li>saatmise partnerkullerid (nt BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>sihtriigile vastavad kullerid</li>
+<li>Google (Google Ads), ainult teie nõusolekul</li>
 <li>maksu- ja haldusasutused, kui seadus seda nõuab</li>
 <li>IT-teenuse pakkujad, kes haldavad saidi infrastruktuuri (spetsiifilise andmetöötluslepingu alusel vastavalt GDPR-i artiklile 28)</li>
 </ul>
 <h2>7. Teie õigused (GDPR)</h2>
-<p>Saate igal ajal kasutada oma juurdepääsu-, parandamis-, kustutamis-, töötlemise piiramise, andmete teisaldatavuse ja vastuväidete õigust, kirjutades aadressile info@gadgetspothub.com. Samuti on teil õigus esitada kaebus Itaalia andmekaitseametile ( www.garanteprivacy.it ) või oma riiklikule järelevalveasutusele.</p>
+<p>Saate igal ajal kasutada oma juurdepääsu-, parandamis-, kustutamis-, töötlemise piiramise, andmete teisaldatavuse ja vastuväidete õigust, kirjutades aadressile info@gadgetspothub.com. Samuti on teil õigus esitada kaebus selle ELi riigi andmekaitseasutusele, kus te elate.</p>
 <h2>8. Ülekanded väljapoole EL-i</h2>
-<p>Teie andmeid hoitakse Euroopa Liidus asuvates serverites. Mis tahes ülekandmine väljapoole EL-i toimub ainult riikidesse, kus on tehtud piisavuse otsus või lepingu tüüptingimuste alusel.</p>
+<p>Vastutav töötleja asub Ameerika Ühendriikides, seega võidakse teie andmeid töödelda Ameerika Ühendriikides ja Euroopa Liidus, kasutades kaitsemeetmeid, näiteks lepingu tüüptingimusi.</p>
 <h2>9. Muudatused käesolevas privaatsuspoliitikas</h2>
 <p>Netmart LLC jätab endale õiguse seda privaatsuspoliitikat igal ajal muuta. Värskendused avaldatakse sellel lehel koos muudatuse kuupäevaga.</p>
 <h2>10. Kontakt</h2>
@@ -87,7 +101,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Kõik õigused kaitstud. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="et" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Mõned sellel lehel olevad pildid on loodud või muudetud tehisintellekti abil ja neid kasutatakse üksnes illustratiivsel eesmärgil. Need ei pruugi täpselt kajastada toote tegelikku välimust, suurust, värve, omadusi ega jõudlust.</p></footer>
 </body>
 </html>

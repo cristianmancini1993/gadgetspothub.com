@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -43,7 +55,6 @@
         <li class="lang-index__item"><a href="/it/hypertrimmer/landing.html">HyperTrimmer™ 3000</a></li>
         <li class="lang-index__item"><a href="/it/orvyn/landing.html">Orvyn™</a></li>
         <li class="lang-index__item"><a href="/it/signalix/landing.html">Signalix™</a></li>
-        <li class="lang-index__item"><a href="/it/sprayvex/landing.html">SprayVex™</a></li>
         <li class="lang-index__item"><a href="/it/steamix/landing.html">Steamix™</a></li>
       </ul>
     </div>

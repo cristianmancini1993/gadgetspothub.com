@@ -2,6 +2,18 @@
 
 <html lang="pt">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -34,26 +46,26 @@
 <div class="container container--narrow policy-page__inner">
 <h1>Política de reembolso e devolução</h1>
 <p class="policy-page__updated">Última atualização: 2026</p>
-<p>Sua satisfação é nossa prioridade. Você tem 30 dias para devolver um produto caso não fique satisfeito, com reembolso total do valor pago.</p>
+<p>30 dias para devolução; os portes de devolução são a cargo do cliente, salvo produto com defeito.</p>
 <h2>1. Direito de retirada</h2>
-<p>De acordo com a Diretiva de Direitos do Consumidor da UE (2011/83/UE) e o Decreto Legislativo Italiano 206/2005, o Consumidor tem 14 dias a partir do recebimento para rescindir o contrato. Netmart LLC estende voluntariamente este período para 30 dias.</p>
+<p>De acordo com a Diretiva dos Direitos dos Consumidores da UE (2011/83/UE), o Consumidor tem 14 dias a partir da receção para resolver o contrato. A Netmart LLC estende voluntariamente este prazo para 30 dias.</p>
 <h2>2. Como solicitar reembolso</h2>
-<p>To start the return process, contact us <strong>within 30 days of delivery</strong> by writing to <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a>. Please include:</p>
+<p>Para iniciar a devolução, contacte-nos até 30 dias após a entrega através de info@gadgetspothub.com. Indique:</p>
 <ul>
 <li>Número do pedido (você o encontrará na confirmação)</li>
 <li>Produto para devolver</li>
 <li>Motivo da devolução (opcional, mas útil para melhorar nosso serviço)</li>
-<li>IBAN para o reembolso</li>
+
 </ul>
 <p>Enviaremos a você as instruções detalhadas de devolução dentro de 24 horas.</p>
 <h2>3. Condição do produto</h2>
-<p>O produto deverá ser devolvido:</p>
+<p>Devolva o produto:</p>
 <ul>
-<li>em sua embalagem original</li>
+
 <li>completo com todos os acessórios (baterias, carregador, manual, etc.)</li>
-<li>em estado não danificado</li>
+
 </ul>
-<p>São aceites sinais normais de inspeção: o direito de rescisão permite “examinar” o artigo como faria numa loja física.</p>
+<p>Pode examinar o artigo como faria numa loja física; só responde pela depreciação resultante de um manuseamento que vá além disso.</p>
 <h2>4. Custos de envio de devolução</h2>
 <p>Os custos de envio da devolução são suportados pelo cliente, exceto nos seguintes casos em que Netmart LLC também cobre os custos de envio da devolução:</p>
 <ul>
@@ -62,14 +74,14 @@
 <li>Produto danificado durante o transporte</li>
 </ul>
 <h2>5. Cronograma de reembolso</h2>
-<p>O reembolso é emitido no prazo de 14 dias após a recepção do produto devolvido, por transferência bancária para o IBAN fornecido pelo cliente. O reembolso cobre o valor total pago, excluindo quaisquer custos de envio de devolução suportados pelo cliente.</p>
+<p>O reembolso é efetuado no prazo de 14 dias após a receção do produto devolvido, por transferência bancária; o IBAN é pedido apenas no momento do reembolso. Cobre o valor total pago, sem os portes de devolução a cargo do cliente.</p>
 <h2>6. Produto com defeito</h2>
 <p>No caso de um produto defeituoso ou não conforme, você tem o direito - à sua escolha - de:</p>
 <ul>
 <li>Substituição gratuita por um produto de funcionamento idêntico</li>
 <li>Reembolso total do valor pago</li>
 </ul>
-<p>A garantia legal de conformidade cobre os produtos durante 24 meses a partir da entrega, conforme estabelecido nos artigos 128-135 do Código do Consumidor italiano.</p>
+<p>A garantia legal de conformidade cobre os produtos durante 2 anos a partir da entrega (Diretiva (UE) 2019/771).</p>
 <h2>7. Itens não elegíveis para devolução</h2>
 <p>Por lei, determinados produtos não estão abrangidos pelo direito de rescisão (por exemplo, artigos personalizados, selados por razões de higiene depois de abertos, software/conteúdo digital não selados). Estes casos não se aplicam à maioria dos nossos produtos, mas serão sinalizados explicitamente na página do produto, se for relevante.</p>
 <h2>8. Procedimento simplificado</h2>
@@ -81,7 +93,7 @@
 <li>Processamos o reembolso em 14 dias</li>
 </ol>
 <h2>9. Contato para reembolsos e devoluções</h2>
-<p>For any information about refunds and returns: <a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></p>
+<p>Para informações sobre reembolsos e devoluções: info@gadgetspothub.com</p>
 </div>
 </main>
 <footer class="site-footer"><div class="container">

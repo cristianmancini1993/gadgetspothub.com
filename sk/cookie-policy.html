@@ -2,6 +2,18 @@
 
 <html lang="sk">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Zásady používania súborov cookie | gadgetspothub.com</title>
-<meta content="Zásady používania súborov cookie gadgetspothub.com: technické, analytické a marketingové súbory cookie. Ako spravovať svoje preferencie." name="description"/>
+<meta content="Zásady používania súborov cookie gadgetspothub.com: nevyhnutné úložisko a reklamné súbory cookie. Ako spravovať svoje preferencie." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -36,31 +48,20 @@
 <p class="policy-page__updated">Posledná aktualizácia: 2026</p>
 <p>Tieto zásady používania súborov cookie vysvetľujú, ktoré súbory cookie sa na <a href="/">gadgetspothub.com</a> používajú a ako môžete spravovať svoje preferencie v súlade so smernicou EÚ o elektronickom súkromí (2002/58/ES) a GDPR.</p>
 <h2>1. Čo sú cookies</h2>
-<p>Súbory cookie sú malé textové súbory, ktoré webové stránky ukladajú do vášho zariadenia, aby zlepšili váš zážitok z prehliadania, zapamätali si predvoľby a zhromaždili štatistické informácie.</p>
-<h2>2. Technické cookies (vždy aktívne)</h2>
-<p>Používame technické cookies nevyhnutné pre prevádzku webovej stránky (správa súhlasu, bezpečnosť, relácia). Tieto cookies nevyžadujú súhlas používateľa podľa platných predpisov.</p>
+<p>Súbory cookie sú malé textové súbory, ktoré webové stránky ukladajú do vášho zariadenia, aby zlepšili váš zážitok z prehliadania a zapamätali si predvoľby.</p>
+<h2>2. Nevyhnutné úložisko (vždy aktívne)</h2>
 <ul>
-<li>df_cookie_consent – ​​ukladá váš súhlas so súbormi cookie (trvanie: 12 mesiacov)</li>
-<li>df_countdown_end — časovač propagačnej ponuky (trvanie: 24 hodín)</li>
+<li>df_cookie_consent — vaša voľba týkajúca sa cookies, uložená v prehliadači, kým ju nevymažete.</li>
+<li>Parametre sledovania z kliknutia na reklamu (df_gclid, df_subid, df_utm_* a ďalšie) v lokálnom úložisku prehliadača, ktoré slúžia na priradenie objednávok.</li>
+<li>Cookie df_cashbolt_submit (2 hodiny) — potvrdzuje, že bol odoslaný objednávkový formulár.</li>
 </ul>
-<h2>3. Analytické a marketingové cookies (vyžaduje sa súhlas)</h2>
-<p>Iba s vaším výslovným súhlasom používame súbory cookie tretích strán na analýzu, marketing a remarketing prostredníctvom:</p>
-<ul>
-<li>Meta (Facebook) Pixel – na meranie efektivity našich reklamných kampaní a vytváranie remarketingových publík. Meta zásady ochrany osobných údajov: facebook.com/policy.php</li>
-<li>Google Analytics — pre anonymnú analýzu návštevnosti. Zásady ochrany osobných údajov: policies.google.com/privacy</li>
-<li>Google Ads – na sledovanie konverzií a remarketing</li>
-</ul>
-<p>Tieto súbory cookie sa inštalujú až po výslovnom súhlase používateľa prostredníctvom bannera súborov cookie, ktorý sa zobrazí pri vašej prvej návšteve.</p>
+<h2>3. Reklama (iba so súhlasom)</h2>
+<p>Používame Google Ads (značka AW-18358316754), a to iba po udelení súhlasu (Google Consent Mode v2, predvolene zamietnuté). Pred udelením súhlasu môže Google prijímať signály bez súborov cookie.</p>
+<p>Písma sa načítavajú zo služby Google Fonts, čo je požiadavka na server tretej strany.</p>
 <h2>4. Ako spravovať súbory cookie</h2>
-<p>Súbory cookie môžete prijať alebo odmietnuť prostredníctvom bannera, ktorý sa zobrazí pri vašej prvej návšteve. Svoje preferencie môžete kedykoľvek zmeniť aj prostredníctvom nastavení prehliadača:</p>
-<ul>
-<li>Google Chrome</li>
-<li>Mozilla Firefox</li>
-<li>Safari</li>
-<li>Microsoft Edge</li>
-</ul>
+<p>Banner ponúka možnosti „Prijať všetko“, „Odmietnuť všetko“ a „Predvoľby“. Svoju voľbu môžete kedykoľvek zmeniť tlačidlom „Nastavenia cookies“ v päte stránky.</p>
 <h2>5. Dôsledky odmietnutia</h2>
-<p>Odmietnutie netechnických súborov cookie neovplyvňuje použiteľnosť stránok ani vašu schopnosť dokončiť objednávku. Deaktivované budú iba analytické a marketingové funkcie.</p>
+<p>Odmietnutie netechnických súborov cookie neovplyvňuje použiteľnosť stránok ani vašu schopnosť dokončiť objednávku. Deaktivované budú iba reklamné funkcie.</p>
 <h2>6. Vaše práva</h2>
 <p>Všetky práva týkajúce sa osobných údajov zhromaždených prostredníctvom súborov cookie nájdete v našich Zásadách ochrany osobných údajov .</p>
 <h2>7. Kontakt</h2>

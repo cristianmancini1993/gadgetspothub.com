@@ -2,6 +2,18 @@
 
 <html lang="et">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Küpsiste poliitika | gadgetspothub.com</title>
-<meta content="Küpsiste poliitika gadgetspothub.com: tehnilised, analüütilised ja turundusküpsised. Kuidas oma eelistusi hallata." name="description"/>
+<meta content="Küpsiste poliitika gadgetspothub.com: vajalik salvestus ja reklaamiküpsised. Kuidas oma eelistusi hallata." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -37,30 +49,19 @@
 <p>See küpsisepoliitika selgitab, milliseid küpsiseid saidil <a href="/">gadgetspothub.com</a> kasutatakse ja kuidas saate oma eelistusi hallata kooskõlas EL-i e-privaatsusdirektiivi (2002/58/EÜ) ja GDPR-iga.</p>
 <h2>1. Mis on küpsised</h2>
 <p>Küpsised on väikesed tekstifailid, mille veebisaidid teie seadmesse salvestavad, et parandada teie sirvimiskogemust, meeles pidada eelistusi ja koguda statistilist teavet.</p>
-<h2>2. Tehnilised küpsised (alati aktiivsed)</h2>
-<p>Kasutame veebisaidi toimimiseks (nõusolekuhaldus, turvalisus, seanss) olulisi tehnilisi küpsiseid. Need küpsised ei vaja kehtivate määruste kohaselt kasutaja nõusolekut.</p>
+<h2>2. Vajalik salvestus (alati aktiivne)</h2>
 <ul>
-<li>df_cookie_consent – ​​salvestab teie nõusoleku küpsiste kasutamiseks (kestus: 12 kuud)</li>
-<li>df_countdown_end – sooduspakkumise taimer (kestus: 24 tundi)</li>
+<li>df_cookie_consent – teie küpsisevalik; salvestatakse brauseris, kuni te selle kustutate.</li>
+<li>Reklaamikliki jälgimisparameetrid (df_gclid, df_subid, df_utm_* jms) – salvestatakse brauseri kohalikus salvestusruumis (local storage) ja neid kasutatakse tellimuste seostamiseks reklaamiga.</li>
+<li>df_cashbolt_submit küpsis (2 tundi) – kinnitab, et tellimuse vorm saadeti.</li>
 </ul>
-<h2>3. Analüüsi- ja turundusküpsised (vajalik nõusolek)</h2>
-<p>Ainult teie selgesõnalisel nõusolekul kasutame kolmandate osapoolte küpsiseid analüüsiks, turunduseks ja uuesti turundamiseks:</p>
-<ul>
-<li>Meta (Facebook) Pixel – meie reklaamikampaaniate tõhususe mõõtmiseks ja uuesti turundamise vaatajaskondade loomiseks. Meta privaatsuspoliitika: facebook.com/policy.php</li>
-<li>Google Analytics – anonüümseks liiklusanalüüsiks. Privaatsuspoliitika: Policy.google.com/privacy</li>
-<li>Google Ads – konversioonide jälgimiseks ja uuesti turundamiseks</li>
-</ul>
-<p>Need küpsised installitakse ainult pärast kasutaja selgesõnalist nõusolekut küpsisebänneri kaudu, mis kuvatakse teie esimesel külastusel.</p>
+<p>Fondid laaditakse teenusest Google Fonts, mis tähendab päringut kolmandale osapoolele (Google).</p>
+<h2>3. Reklaam (ainult nõusolekul)</h2>
+<p>Kasutame Google Adsi (silt AW-18358316754) reklaamide mõõtmiseks. Reklaamiküpsiseid kasutatakse ainult pärast teie nõusolekut (Google Consent Mode v2, vaikimisi keelatud). Enne nõusolekut võib Google saada küpsisteta signaale.</p>
 <h2>4. Kuidas küpsiseid hallata</h2>
-<p>Küpsiseid saate nõustuda või tagasi lükata esimesel külastusel kuvatava bänneri kaudu. Samuti saate oma eelistusi igal ajal brauseri seadete kaudu muuta.</p>
-<ul>
-<li>Google Chrome</li>
-<li>Mozilla Firefox</li>
-<li>Safari</li>
-<li>Microsoft Edge</li>
-</ul>
+<p>Bänneril saate valida „Nõustu kõigiga“, „Keeldu kõigist“ või „Eelistused“. Valikut saate igal ajal muuta jaluses oleva nupuga „Küpsiste seaded“. Küpsiseid ja salvestatud andmeid saate kustutada ka brauseri seadetes.</p>
 <h2>5. Keeldumise tagajärjed</h2>
-<p>Mittetehnilistest küpsistest keeldumine ei mõjuta saidi kasutatavust ega teie võimet tellimust täita. Keelatakse ainult analüüsi- ja turundusfunktsioonid.</p>
+<p>Mittetehnilistest küpsistest keeldumine ei mõjuta saidi kasutatavust ega teie võimet tellimust täita. Keelatakse ainult reklaami ja selle mõõtmise funktsioonid.</p>
 <h2>6. Sinu õigused</h2>
 <p>Kõigi küpsiste kaudu kogutud isikuandmetega seotud õiguste kohta vaadake meie privaatsuspoliitikat .</p>
 <h2>7. Võtke ühendust</h2>
@@ -85,7 +86,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Kõik õigused kaitstud. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="et" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Mõned sellel lehel olevad pildid on loodud või muudetud tehisintellekti abil ja neid kasutatakse üksnes illustratiivsel eesmärgil. Need ei pruugi täpselt kajastada toote tegelikku välimust, suurust, värve, omadusi ega jõudlust.</p></footer>
 </body>
 </html>

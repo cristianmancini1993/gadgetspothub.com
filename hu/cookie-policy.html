@@ -2,6 +2,18 @@
 
 <html lang="hu">
 <head>
+<!-- Consent Mode v2: denied by default, before the Google tag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try {
+    if (localStorage.getItem('df_cookie_consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
+<script src="/assets/js/consent.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18358316754"></script>
 <script>
@@ -14,7 +26,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Cookie-szabályzat | gadgetspothub.com</title>
-<meta content="A gadgetspothub.com cookie-kra vonatkozó szabályzata: technikai, analitikai és marketing cookie-k. A preferenciák kezelése." name="description"/>
+<meta content="A gadgetspothub.com cookie-szabályzata: szükséges tárolás, hirdetési mérés (Google Ads) és a választás módosítása." name="description"/>
 <meta content="info@gadgetspothub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -36,31 +48,27 @@
 <p class="policy-page__updated">Utolsó frissítés: 2026</p>
 <p>Ez a Cookie-szabályzat elmagyarázza, hogy a <a href="/">gadgetspothub.com</a> mely cookie-kat használ, és hogyan kezelheti beállításait az EU elektronikus hírközlési adatvédelmi irányelvének (2002/58/EK) és a GDPR-nak megfelelően.</p>
 <h2>1. Mik azok a sütik</h2>
-<p>A cookie-k kis szöveges fájlok, amelyeket a webhelyek az Ön eszközén tárolnak, hogy javítsák a böngészési élményt, emlékezzenek a preferenciákra és statisztikai információkat gyűjtsenek.</p>
-<h2>2. Technikai cookie-k (mindig aktívak)</h2>
-<p>A weboldal működéséhez (beleegyezéskezelés, biztonság, munkamenet) elengedhetetlen technikai sütiket használunk. Ezekhez a sütikhez a vonatkozó szabályozás értelmében nincs szükség a felhasználó hozzájárulására.</p>
+<p>A cookie-k kis szöveges fájlok, amelyeket a webhelyek az Ön eszközén tárolnak, hogy javítsák a böngészési élményt és emlékezzenek a preferenciákra.</p>
+<h2>2. Szükséges tárolás (mindig aktív)</h2>
+<p>Az oldal működéséhez és a rendelések kezeléséhez az alábbiakat használjuk:</p>
 <ul>
-<li>df_cookie_consent – ​​eltárolja a cookie-hoz való hozzájárulását (időtartam: 12 hónap)</li>
-<li>df_countdown_end — promóciós ajánlat időzítője (időtartam: 24 óra)</li>
+<li>df_cookie_consent – a cookie-választását tárolja a böngészőben, amíg Ön nem törli</li>
+<li>a hirdetési kattintás követési paraméterei (df_gclid, df_subid, df_utm_* stb.) – a böngésző helyi tárhelyén, a rendelés hirdetéshez rendelésére</li>
+<li>df_cashbolt_submit cookie (2 óra) – jelzi, hogy egy megrendelési űrlapot elküldtek</li>
 </ul>
-<h2>3. Analytics és marketing cookie-k (beleegyezés szükséges)</h2>
-<p>Csak az Ön kifejezett beleegyezésével használunk harmadik féltől származó cookie-kat elemzési, marketing és remarketing célokra:</p>
-<ul>
-<li>Meta (Facebook) Pixel – hirdetési kampányaink hatékonyságának mérésére és remarketingközönségek létrehozására. Meta adatvédelmi szabályzat: facebook.com/policy.php</li>
-<li>Google Analytics – névtelen forgalomelemzéshez. Adatvédelmi irányelvek: policy.google.com/privacy</li>
-<li>Google Ads – a konverziókövetéshez és a remarketinghez</li>
-</ul>
-<p>Ezek a cookie-k csak akkor kerülnek telepítésre, ha a felhasználó kifejezett hozzájárulását adta az első látogatáskor megjelenő cookie-szalagon keresztül.</p>
-<h2>4. A cookie-k kezelése</h2>
-<p>A cookie-k elfogadását vagy elutasítását az első látogatáskor megjelenő banneren keresztül tudja elfogadni. A beállításokat a böngésző beállításaiban is bármikor módosíthatja:</p>
+<h2>3. Hirdetési cookie-k (csak hozzájárulással)</h2>
+<p>A Google Ads címkét (AW-18358316754) használjuk a hirdetéseink mérésére. A hirdetési cookie-kat csak az Ön hozzájárulása után engedélyezzük (Google Consent Mode v2, alapértelmezés szerint elutasítva); a hozzájárulás előtt a Google cookie nélküli jelzéseket kaphat.</p>
+<p>Az oldal betűtípusait a Google Fonts szolgáltatásból tölti be, ami harmadik félhez irányuló kérés.</p>
+<h2>4. A választás kezelése</h2>
+<p>A sávon az „Összes elfogadása”, az „Összes elutasítása” vagy a „Beállítások” lehetőséget választhatja. Döntését bármikor módosíthatja a láblécben található „Süti beállítások” gombbal. A cookie-kat a böngészője beállításaiban is törölheti:</p>
 <ul>
 <li>Google Chrome</li>
 <li>Mozilla Firefox</li>
-<li>Szafari</li>
+<li>Safari</li>
 <li>Microsoft Edge</li>
 </ul>
 <h2>5. Az elutasítás következményei</h2>
-<p>A nem technikai cookie-k visszautasítása nem befolyásolja a webhely használhatóságát vagy a rendelés teljesítésének képességét. Csak az elemzési és marketingfunkciók lesznek letiltva.</p>
+<p>A hirdetési cookie-k visszautasítása nem befolyásolja a webhely használhatóságát vagy a rendelés teljesítésének képességét. Csak a hirdetési mérés lesz korlátozva.</p>
 <h2>6. Az Ön jogai</h2>
 <p>A cookie-kon keresztül gyűjtött személyes adatokkal kapcsolatos minden jogról olvassa el Adatvédelmi szabályzatunkat.</p>
 <h2>7. Kapcsolat</h2>
@@ -85,7 +93,7 @@
 <li><a href="mailto:info@gadgetspothub.com">info@gadgetspothub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — All rights reserved. <a href="/">gadgetspothub.com</a></div>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>Netmart LLC</strong> — Minden jog fenntartva. <a href="/">gadgetspothub.com</a></div>
 </div><p class="ai-img-notice" lang="hu" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Az ezen az oldalon található egyes képek mesterséges intelligencia segítségével készültek vagy módosultak, és kizárólag szemléltető célt szolgálnak. Előfordulhat, hogy nem tükrözik hűen a termék tényleges megjelenését, méretét, színeit, tulajdonságait vagy teljesítményét.</p></footer>
 </body>
 </html>
